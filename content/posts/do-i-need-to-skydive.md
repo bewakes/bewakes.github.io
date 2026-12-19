@@ -17,7 +17,7 @@ But you know what's the problem with all of that?
 
 **It's super expensive.**
 
-100 dollars is not a small amount for someone like me living in Nepal. Also, it's not even for 24/7 users. It shares the usage with Codex and other work ChatGPT does, and even if you just use it as Jarvis, by my rough estimation, you would be able to use it for around 15 to 20 hours in a month. That might sound reasonable, but not for $100.
+100 dollars is not a small amount for someone like me living in Nepal. Also, it's not even for 24/7 usage. It shares the usage with Codex and other work ChatGPT does, and even if you just use it as Jarvis, by my rough estimation, you would be able to use it for around 15 to 20 hours in a month. That might sound reasonable, but not for $100.
 
 So, I decided to do what I usually do whenever some cool, expensive software comes out: try to build something similar on my own. There's no way I can build an LLM as good from scratch on my computer, so I resorted to what I normally do these days for authentic stuff: turn to DeepSeek.
 
