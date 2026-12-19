@@ -172,51 +172,101 @@
         <p>These days, the internet has been set ablaze by the posts and reels sharing the
 abilities of GPT 6.3 Astra and OpenAI Skydive. I was pretty amazed too, and I
 think OpenAI has achieved a major feat in getting agents to use the computer.
-At least from the demo video, naturally with some edit elements, I
-could feel &quot;Wow! Jarvis is finally here!&quot;. The responsiveness was super
-fast and sleek.</p>
+Looking at the demo video, I was like &quot;Wow! Jarvis is finally here!&quot;. The
+responsiveness was super fast and sleek.</p>
 <p>But you know what's the problem with all of that?</p>
 <p><strong>It's super expensive.</strong></p>
-<p>100 dollars is not a small amount for someone like me living in Nepal. Also, it's not even for 24/7 usage. It shares the usage with Codex and other work ChatGPT does, and even if you just use it as Jarvis, by my rough estimation, you would be able to use it for around 15 to 20 hours in a month. That might sound reasonable, but not for $100.</p>
-<p>So, I decided to do what I usually do whenever some cool, expensive software comes out: try to build something similar on my own. There's no way I can build an LLM as good from scratch on my computer, so I resorted to what I normally do these days for authentic stuff: turn to DeepSeek.</p>
-<p>If you don't know, DeepSeek is another family of LLMs, and it's what I am using to power my agent. It's much cheaper than the frontier models. And for usual, normal, daily coding, there is no reason to use the frontier models like ChatGPT or Claude, at least for me.</p>
+<p>100 dollars is not a small amount for someone like me living in Nepal. Also,
+it's not even for 24/7 usage. It shares the usage with Codex and other work
+ChatGPT does, and even if you just use it as Jarvis, by my rough estimation,
+you would be able to use it for around 15 hours in a month. That might
+sound reasonable enough, but not for $100.</p>
+<p>So, I decided to do what I usually do whenever some cool, expensive software
+comes out: try to build something similar on my own, for my usecase. There's no
+way I can build an LLM as good from scratch on my computer, so I resorted to
+what I normally do these days for AI stuffs: turn to DeepSeek.</p>
+<p>If you don't know, DeepSeek is another family of LLMs(or AIs so to speak), and it's what I am using
+to power my agent. It's much cheaper than the frontier models. And for usual,
+normal daily coding, there is no reason for me to use the frontier models like
+ChatGPT or Claude.</p>
 <p>Let's get back to what I did. I made a step-by-step plan:</p>
 <ol>
 <li>I can have a good enough speech-to-text model running on my computer. $0.</li>
 <li>I can have a good enough text-to-speech model running on my computer. $0.</li>
 </ol>
-<p>And one more thing: I really don't like these models always hearing what I am saying, because I might be talking naughty to my girlfriend, or I might be yelling at my boss, both of which the AI doesn't need to spy on.</p>
-<p>So, I decided to use my TV remote's mic button as a trigger to record what I am saying. This way, I can speak whatever I want when I am not pressing that button. But I need to get my TV to agree to this because I'd be hijacking its remote. Fortunately, I had already done that.</p>
-<p>Okay, I digress too much. Back to the list.</p>
+<p>Oh, and one more thing. I really don't like these models always hearing what I am
+saying, because I might be talking naughty to my girlfriend, or I might be
+yelling at my boss, both of which the AI doesn't need to hear.</p>
+<p>So, I decided to use my TV remote's mic button as a trigger to record what I am
+saying. This way, I don't have to be cautious speaking at my own home. But I
+need to get my TV to agree to this because I'd be hijacking its remote.
+Fortunately, I had already done that.</p>
+<p>Coming back to the list.</p>
 <ol start="3">
-<li>Already built the TV remote hijacking program — about $1.5 using DeepSeek.</li>
-<li>A program that directs commands from the remote to DeepSeek's computer-use program — estimated $1.</li>
-<li>The rest is the usage of DeepSeek — estimated 20 to 30 dollars a month, without having to worry about the same usage constraints as ChatGPT.</li>
+<li>Already built the TV remote hijacking program - about $1.5 using DeepSeek.</li>
+<li>A program that directs commands from the remote to DeepSeek's computer-use program - estimated $1.</li>
+<li>The rest is the usage of DeepSeek - estimated 20 to 30 dollars a month, without having to worry about the same usage constraints as ChatGPT.</li>
 </ol>
-<p>Remember that, at this point, most of this is still a plan and estimation. So, how did it go? What did I end up building?</p>
-<p>This all started with a desire to prove to my friends, and perhaps to myself, that, look, you don't need 100 dollars to get your computer to do things for you with your voice. Actually, this went pretty good. After spending a couple of hours, I was able to ask it to:</p>
+<p>So far so good. Plan laid out. <em>But how did it go? What did I end up building?</em></p>
+<p>This all started with a desire to prove to my friends, and to myself:
+&quot;look, you don't need 100 dollars to get your computer to do things for
+you with your voice&quot;. In fact, this pursuit was fruitful. After spending a couple
+of hours, I was able to ask my computer it to:</p>
 <ol>
-<li>Open Firefox, open my club's website, and create a new meeting.</li>
-<li>Open Google Drive and, in the BTM folder, create a new doc and write a poem on it.</li>
+<li>Open browser, open my club's website, and create a new meeting.</li>
+<li>Open Google Drive and, in the random folder I specified, create a new doc and write a poem on it.</li>
 <li>Delete that document.</li>
+<li>Work on my multiple software projects simultaneously. This one is truly important to me.</li>
 </ol>
-<p><strong>All by my voice</strong>.</p>
-<p>Now, I am not claiming that what I built is capable of doing everything Skydive does. But then again, do I need everything it does?</p>
-<p>What I didn't try was to do more fancy tasks, like open Calendar and add an event, design something in Blender or Photoshop, or whatever. If you are wondering why I didn't bother doing those, this actually brings us to the title of this post: Do I have to try and be a skydiver if I am a hiking person?</p>
-<p>For me, having a good enough local speech-to-text and text-to-speech system, backed by a good enough LLM, is more than enough. Because, like many people, I mostly use tools like Gmail, Google, and Google Drive, and those drive most of our communications, planning, and everyday use cases.</p>
-<p>And I can ask an LLM to write a program that much more quickly and cheaply does many of the fancy updates or summarization as demonstrated by Skydive. And I really don't care if it drags that pointer here and there or not. I just want to command it, and that's it. My agent will let me know when it's done.</p>
-<p>I mean, if I ask my agent to create an event in my calendar, why does it need to open the calendar, look for a button, click on it, fill in the details, and click on another button? All of these steps are there because that's how we humans interact with the software. The agent can simply communicate with the calendar software and get the same thing done.</p>
-<p>And now, for designs that require meticulous mouse movements and inputs, I believe many software applications, including the ones I use, like Blender and OpenScad, have script support. Meaning, one can just write and run scripts to create designs.
-Of course, scripts are tedious to write for complicated designs, but that's what LLMs are good for. You don't necessarily need to keep streaming your audio and screen, exposing more of your personal data than is needed for the task. The cheaper agents can look at the design, perhaps an exported image of it, which is again much cheaper than continuously streaming screenshots, and work on improving it.
-This doesn't mean that all my data stays on my computer. The agent might still need to send images or other information to the LLM. But why send more than what is actually needed to get the task done?</p>
+<p><strong>All by my voice, without having to be close to my computer.</strong></p>
+<p>Now I am not claiming that what I built is capable of doing everything Skydive
+does. What I didn't try was to do more fancy tasks, like open Calendar and add an
+event, design something in Blender or Photoshop.</p>
+<p><em>Why didn't I try those?</em></p>
+<p>This actually brings us to the title of this post: Do I have to try and
+be a skydiver if I am a hiking person?</p>
+<p>Like many people, I mostly use tools like Gmail, Google, and Google Drive, and
+those drive most of our communications, planning, and everyday use cases. As I
+said above, working on multiple software projects simultaneously without having
+to touch my computer is already more than enough for me.</p>
+<p>With the usecases I have, I can ask an LLM to write and run programs that
+much more quickly and cheaply do many of the fancy stuffs demonstrated by
+Skydive, for example updating and moving calendar events. I really don't care
+if it drags mouse pointer here and there or not, and what steps it takes. As long
+as it lets me know when a task is done and I can verify that, I am golden.</p>
+<p>What about designs that require meticulous mouse movements and inputs? Many
+software applications like Blender(it's something I heavily use) support scripting. Which
+means one can just write and run scripts to create designs. Scripts are indeed
+tedious to write for complicated designs, but that's what LLMs are good for!
+Just tell your little voice agent to write a script and show you the end
+result(an image or even video if it's animation). You don't necessarily have to
+keep streaming your audio and screen, exposing more of your personal data than
+is needed for the task. Note that I am not claiming that all data stays in my
+computer, the cheaper agent still needs to send images or other
+information to the LLM. But there's no need to send more than what is actually needed to get
+the task done.</p>
 <p>Same goes for Sheets, Google Docs, etc.</p>
-<p>Now, what about the software that doesn't support any of these things? I think this is where it gets even more interesting. With LLMs, it is becoming much cheaper to write the programs that allow different software applications to communicate with one another. Things that we previously didn't bother integrating because of the development effort involved might not require as much effort anymore. We could have some really interesting and complicated communication happening underneath, between multiple software applications, without us having to see any of it happen on the screen.</p>
-<p>Having said all this, I want to make one thing clear. I am not demeaning these big, awesome software products. I truly admire what's been achieved and how they are pushing the frontier to the next level. And there will be software with which the only way an agent can interact is through its graphical interface. Having an agent that can do that is wonderful.
-I just don't think that needs to be the default way for agents to interact with computers.</p>
-<p>I think now the world will move more towards software that can interact with one another via internal commands - more technically, APIs, MCPs, and CLIs. And with LLMs themselves helping us build these interfaces, I think we will see a lot more of this happening.
-We don't need to watch the agents do each step. We can just look at the end result and refine or act on it. Of course, we can have control over each step if we want to. We can look at the commands that were executed, ask the agent to get our approval before doing certain things, or inspect the intermediate results. But having control over each step doesn't necessarily mean having to visually watch each step happen.
-We never really felt the need to watch every operation happening underneath when we ran a program on our computer. I wonder why we feel the need to do so now that the program is being run by an agent.</p>
-<p>Perhaps I don't need to become a skydiver after all. Not because skydiving isn't impressive, but because hiking gets me where I want to go.</p>
+<p>Having said all this, I want to make one thing clear that I am not demeaning these
+super applications like Skydive. I truly admire what's been achieved and how
+frontier is being pushed to the next level. And for sure there will be software
+with which the only way an agent can interact is through its graphical
+interface. Having an agent that can do that is wonderful. I just don't think
+that(by which I mean constantly sharing your screen and audio) needs to be the
+default way for agents to interact with computers.</p>
+<p>The way I see it, the world will move more towards software that can interact
+with one another under the hood - with APIs, MCPs, and CLIs especially. This
+was tedious to build and maintain in the past, but LLMs are very good at doing
+these kind of things and we will see a lot more of this happening. Applications
+interacting internally with each other doesn't mean we won't have control over
+each step. It's just that we don't need to visually watch each step happen. We
+never really felt the need to watch every operation happening underneath when
+we ran a program on our computer, unless it's for amusement - we just want
+things to get done.</p>
+<p>As for me, I am very happy with what I've built by spending around 4 dollars to be
+able to use my TV remote to effectively communicate to my computer. It seems like I don't
+need to become a skydiver after all. Not because skydiving isn't impressive,
+but because hiking gets me where I want to go.</p>
+<p><em>[2026 December 19, Bhaisepati]</em></p>
 
     </article>
 </div>
@@ -259,7 +309,7 @@ We never really felt the need to watch every operation happening underneath when
 
   <!-- Footer -->
   <footer class="border-t border-gray-200 dark:border-gray-700 mt-16 py-6 text-center text-sm text-gray-500 dark:text-gray-400">
-    &copy; 2017 - 2025 bewakes.
+    &copy; 2017 - 2026 bewakes.
   </footer>
 
   <script async src="https://cusdis.com/js/cusdis.es.js"></script>
