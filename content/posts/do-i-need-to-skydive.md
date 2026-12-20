@@ -57,7 +57,7 @@ So far so good. Plan laid out. *But how did it go? What did I end up building?*
 This all started with a desire to prove to my friends, and to myself:
 "look, you don't need 100 dollars to get your computer to do things for
 you with your voice". In fact, this pursuit was fruitful. After spending a couple
-of hours, I was able to ask my computer it to:
+of hours, I was able to ask my computer to:
 
 1. Open browser, open my club's website, and create a new meeting.
 2. Open Google Drive and, in the random folder I specified, create a new doc and write a poem on it.
