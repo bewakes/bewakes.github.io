@@ -621,9 +621,52 @@ mjx-container[jax="CHTML"][display="true"] {
   text-transform: uppercase;
 }
 
-#cusdis_thread iframe {
-  width: 100%;
-  border: 0;
+.waline {
+  --waline-font-size: 0.95rem;
+  --waline-theme-color: var(--link);
+  --waline-active-color: var(--link-hover);
+  --waline-color: var(--text);
+  --waline-bg-color: transparent;
+  --waline-bg-color-light: var(--code-bg);
+  --waline-bg-color-hover: var(--hover-bg);
+  --waline-border-color: var(--border);
+  --waline-border: 1px solid var(--border);
+  --waline-disable-bg-color: var(--code-bg);
+  --waline-disable-color: var(--muted);
+  --waline-light-grey: var(--muted);
+  --waline-dark-grey: var(--muted);
+  --waline-info-bg-color: var(--code-bg);
+  --waline-info-color: var(--muted);
+  --waline-bq-color: var(--code-bg);
+  --waline-box-shadow: none;
+  font-family: var(--font-sans);
+}
+
+.waline .wl-meta-head {
+  display: none;
+}
+
+.waline .wl-editor,
+.waline .wl-input {
+  font-family: inherit;
+}
+
+html.dark .waline {
+  --waline-white: #000;
+  --waline-theme-color: var(--link);
+  --waline-active-color: var(--link-hover);
+  --waline-color: var(--text);
+  --waline-bg-color: transparent;
+  --waline-bg-color-light: var(--code-bg);
+  --waline-bg-color-hover: var(--hover-bg);
+  --waline-border-color: var(--border);
+  --waline-disable-bg-color: var(--code-bg);
+  --waline-disable-color: var(--muted);
+  --waline-light-grey: var(--muted);
+  --waline-dark-grey: var(--muted);
+  --waline-info-bg-color: var(--code-bg);
+  --waline-info-color: var(--muted);
+  --waline-bq-color: var(--code-bg);
 }
 
 /* Footer */

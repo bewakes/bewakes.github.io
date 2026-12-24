@@ -6,3 +6,4 @@ template_dir: templates
 content_dir: content
 other_pages: ["now", "about"]
 raw_pages: ["constitution/constitution.html"]
+waline_server_url: "https://bewakes-comments.vercel.app"

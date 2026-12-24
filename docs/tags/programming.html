@@ -137,16 +137,6 @@
         }
       }
 
-      function updateCusdisTheme() {
-        var thread = document.getElementById('cusdis_thread');
-        if (thread) {
-          thread.setAttribute('data-theme', isDark() ? 'dark' : 'light');
-          if (window.CUSDIS && typeof window.CUSDIS.reload === 'function') {
-            window.CUSDIS.reload();
-          }
-        }
-      }
-
       function syncToggle() {
         var dark = isDark();
         toggle.setAttribute('aria-pressed', String(dark));
@@ -159,19 +149,41 @@
         root.classList.toggle('dark', dark);
         localStorage.setItem('theme', dark ? 'dark' : 'light');
         syncToggle();
-        updateCusdisTheme();
       });
 
       syncToggle();
 
-      // Comments are only present on post pages.
-      var thread = document.getElementById('cusdis_thread');
-      if (thread) {
-        thread.setAttribute('data-theme', isDark() ? 'dark' : 'light');
-        var cusdisScript = document.createElement('script');
-        cusdisScript.async = true;
-        cusdisScript.src = 'https://cusdis.com/js/cusdis.es.js';
-        document.body.appendChild(cusdisScript);
+      // Comments are only loaded on post pages when a Waline server is configured.
+      var walineContainer = document.getElementById('waline');
+      var walineServerURL = 'https://bewakes-comments.vercel.app';
+      if (walineContainer && walineServerURL) {
+        var walineCss = document.createElement('link');
+        walineCss.rel = 'stylesheet';
+        walineCss.href = 'https://unpkg.com/@waline/client@v3/dist/waline.css';
+        document.head.appendChild(walineCss);
+
+        import('https://unpkg.com/@waline/client@v3/dist/waline.js').then(function (waline) {
+          waline.init({
+            el: '#waline',
+            serverURL: walineServerURL,
+            lang: 'en',
+            locale: {
+              nick: 'Name',
+              nickError: 'Please enter your name.'
+            },
+            dark: 'html.dark',
+            login: 'disable',
+            meta: ['nick'],
+            requiredMeta: ['nick'],
+            commentSorting: 'oldest',
+            pageSize: 20,
+            emoji: false,
+            search: false,
+            imageUploader: false,
+            texRenderer: false,
+            noRss: true
+          });
+        });
       }
 
       // Prism is only needed on pages with code blocks.
