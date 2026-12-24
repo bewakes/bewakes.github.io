@@ -1,20 +1,46 @@
-<div class="markdown-content">
-    <header>
-      <h1 class="title text-4xl text-center">{{meta.title}}</h1>
-      <p class="post-date text-base text-gray-600 dark:text-gray-400">{{meta.formatted_full_date}}</p>
-    </header>
-    <section class="pt-0 mt-2 mb-8">
-      <div class="flex flex-wrap gap-3">
+<div class="markdown-content post">
+  <header class="post-header">
+    <h1 class="title">{{meta.title}}</h1>
+    <div class="post-meta">
+      <time datetime="{{meta.iso_date}}">{{meta.formatted_full_date}}</time>
+      {{#if post.metadata.tags}}
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <ul class="post-tags">
         {{#each post.metadata.tags}}
-            <a href="/tags/{{this}}.html" class="text-sm px-3 py-1 rounded-full bg-gray-100 text-gray-700 hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700 transition">
-                {{this}}
-            </a>
+        <li><a href="/tags/{{this}}.html">#{{this}}</a></li>
         {{/each}}
-      </div>
-    </section>
+      </ul>
+      {{/if}}
+    </div>
+  </header>
 
+  <article class="article-body">
+    {{{post.html_content}}}
+  </article>
 
-    <article class="prose text-xl/8 dark:prose-invert lg:prose-lg max-w-none">
-        {{{post.html_content}}}
-    </article>
+  {{#if prev_post}}
+  <nav class="post-nav" aria-label="Post navigation">
+    {{#if prev_post}}
+    <a class="post-nav-link post-nav-older" href="/posts/{{prev_post.slug}}.html">
+      <span class="post-nav-label">← Older</span>
+      <span class="post-nav-title">{{prev_post.title}}</span>
+    </a>
+    {{/if}}
+    {{#if next_post}}
+    <a class="post-nav-link post-nav-newer" href="/posts/{{next_post.slug}}.html">
+      <span class="post-nav-label">Newer →</span>
+      <span class="post-nav-title">{{next_post.title}}</span>
+    </a>
+    {{/if}}
+  </nav>
+  {{else}}
+  {{#if next_post}}
+  <nav class="post-nav" aria-label="Post navigation">
+    <a class="post-nav-link post-nav-newer" href="/posts/{{next_post.slug}}.html">
+      <span class="post-nav-label">Newer →</span>
+      <span class="post-nav-title">{{next_post.title}}</span>
+    </a>
+  </nav>
+  {{/if}}
+  {{/if}}
 </div>

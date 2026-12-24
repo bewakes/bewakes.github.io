@@ -1,0 +1,1655 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>bewakes</title>
+  <subtitle>Personal blog</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://bewakes.com/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://bewakes.com/"/>
+  <id>https://bewakes.com/</id>
+  <updated>2026-12-19T00:00:00Z</updated>
+  <author><name>bewakes</name></author>
+  <entry>
+    <title>Do I really need to skydive if I am a hiking person?</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/do-i-need-to-skydive.html"/>
+    <id>https://bewakes.com/posts/do-i-need-to-skydive.html</id>
+    <published>2026-12-19T00:00:00Z</published>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <category term="AI"/>
+    <summary>These days, the internet has been set ablaze by the posts and reels sharing the abilities of GPT 6.3 Astra and OpenAI Skydive. I was pretty amazed too, and I think OpenAI has…</summary>
+    <content type="html">&lt;p&gt;These days, the internet has been set ablaze by the posts and reels sharing the
+abilities of GPT 6.3 Astra and OpenAI Skydive. I was pretty amazed too, and I
+think OpenAI has achieved a major feat in getting agents to use the computer.
+Looking at the demo video, I was like &amp;quot;Wow! Jarvis is finally here!&amp;quot;. The
+responsiveness was super fast and sleek.&lt;/p&gt;
+&lt;p&gt;But you know what&apos;s the problem with all of that?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;It&apos;s super expensive.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;100 dollars is not a small amount for someone like me living in Nepal. Also,
+it&apos;s not even for 24/7 usage. It shares the usage with Codex and other work
+ChatGPT does, and even if you just use it as Jarvis, by my rough estimation,
+you would be able to use it for around 15 hours in a month. That might
+sound reasonable enough, but not for $100.&lt;/p&gt;
+&lt;p&gt;So, I decided to do what I usually do whenever some cool, expensive software
+comes out: try to build something similar on my own, for my usecase. There&apos;s no
+way I can build an LLM as good from scratch on my computer, so I resorted to
+what I normally do these days for AI stuffs: turn to DeepSeek.&lt;/p&gt;
+&lt;p&gt;If you don&apos;t know, DeepSeek is another family of LLMs(or AIs so to speak), and it&apos;s what I am using
+to power my agent. It&apos;s much cheaper than the frontier models. And for usual,
+normal daily coding, there is no reason for me to use the frontier models like
+ChatGPT or Claude.&lt;/p&gt;
+&lt;p&gt;Let&apos;s get back to what I did. I made a step-by-step plan:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;I can have a good enough speech-to-text model running on my computer. $0.&lt;/li&gt;
+&lt;li&gt;I can have a good enough text-to-speech model running on my computer. $0.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Oh, and one more thing. I really don&apos;t like these models always hearing what I am
+saying, because I might be talking naughty to my girlfriend, or I might be
+yelling at my boss, both of which the AI doesn&apos;t need to hear.&lt;/p&gt;
+&lt;p&gt;So, I decided to use my TV remote&apos;s mic button as a trigger to record what I am
+saying. This way, I don&apos;t have to be cautious speaking at my own home. But I
+need to get my TV to agree to this because I&apos;d be hijacking its remote.
+Fortunately, I had already done that.&lt;/p&gt;
+&lt;p&gt;Coming back to the list.&lt;/p&gt;
+&lt;ol start=&quot;3&quot;&gt;
+&lt;li&gt;Already built the TV remote hijacking program - about $1.5 using DeepSeek.&lt;/li&gt;
+&lt;li&gt;A program that directs commands from the remote to DeepSeek&apos;s computer-use program - estimated $1.&lt;/li&gt;
+&lt;li&gt;The rest is the usage of DeepSeek - estimated 20 to 30 dollars a month, without having to worry about the same usage constraints as ChatGPT.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;So far so good. Plan laid out. &lt;em&gt;But how did it go? What did I end up building?&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;This all started with a desire to prove to my friends, and to myself:
+&amp;quot;look, you don&apos;t need 100 dollars to get your computer to do things for
+you with your voice&amp;quot;. In fact, this pursuit was fruitful. After spending a couple
+of hours, I was able to ask my computer to:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Open browser, open my club&apos;s website, and create a new meeting.&lt;/li&gt;
+&lt;li&gt;Open Google Drive and, in the random folder I specified, create a new doc and write a poem on it.&lt;/li&gt;
+&lt;li&gt;Delete that document.&lt;/li&gt;
+&lt;li&gt;Work on my multiple software projects simultaneously. This one is truly important to me.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;All by my voice, without having to be close to my computer.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Now I am not claiming that what I built is capable of doing everything Skydive
+does. What I didn&apos;t try was to do more fancy tasks, like open Calendar and add an
+event, design something in Blender or Photoshop.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Why didn&apos;t I try those?&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;This actually brings us to the title of this post: Do I have to try and
+be a skydiver if I am a hiking person?&lt;/p&gt;
+&lt;p&gt;Like many people, I mostly use tools like Gmail, Google, and Google Drive, and
+those drive most of our communications, planning, and everyday use cases. As I
+said above, working on multiple software projects simultaneously without having
+to touch my computer is already more than enough for me.&lt;/p&gt;
+&lt;p&gt;With the usecases I have, I can ask an LLM to write and run programs that
+much more quickly and cheaply do many of the fancy stuffs demonstrated by
+Skydive, for example updating and moving calendar events. I really don&apos;t care
+if it drags mouse pointer here and there or not, and what steps it takes. As long
+as it lets me know when a task is done and I can verify that, I am golden.&lt;/p&gt;
+&lt;p&gt;What about designs that require meticulous mouse movements and inputs? Many
+software applications like Blender(it&apos;s something I heavily use) support scripting. Which
+means one can just write and run scripts to create designs. Scripts are indeed
+tedious to write for complicated designs, but that&apos;s what LLMs are good for!
+Just tell your little voice agent to write a script and show you the end
+result(an image or even video if it&apos;s animation). You don&apos;t necessarily have to
+keep streaming your audio and screen, exposing more of your personal data than
+is needed for the task. Note that I am not claiming that all data stays in my
+computer, the cheaper agent still needs to send images or other
+information to the LLM. But there&apos;s no need to send more than what is actually needed to get
+the task done.&lt;/p&gt;
+&lt;p&gt;Same goes for Sheets, Google Docs, etc.&lt;/p&gt;
+&lt;p&gt;Having said all this, I want to make one thing clear that I am not demeaning these
+super applications like Skydive. I truly admire what&apos;s been achieved and how
+frontier is being pushed to the next level. And for sure there will be software
+with which the only way an agent can interact is through its graphical
+interface. Having an agent that can do that is wonderful. I just don&apos;t think
+that(by which I mean constantly sharing your screen and audio) needs to be the
+default way for agents to interact with computers.&lt;/p&gt;
+&lt;p&gt;The way I see it, the world will move more towards software that can interact
+with one another under the hood - with APIs, MCPs, and CLIs especially. This
+was tedious to build and maintain in the past, but LLMs are very good at doing
+these kind of things and we will see a lot more of this happening. Applications
+interacting internally with each other doesn&apos;t mean we won&apos;t have control over
+each step. It&apos;s just that we don&apos;t need to visually watch each step happen. We
+never really felt the need to watch every operation happening underneath when
+we ran a program on our computer, unless it&apos;s for amusement - we just want
+things to get done.&lt;/p&gt;
+&lt;p&gt;As for me, I am very happy with what I&apos;ve built by spending around 4 dollars to be
+able to use my TV remote to effectively communicate to my computer. It seems like I don&apos;t
+need to become a skydiver after all. Not because skydiving isn&apos;t impressive,
+but because hiking gets me where I want to go.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;[2026 December 19, Bhaisepati]&lt;/em&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Why OIDC when there&apos;s OAuth?</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/oauth-vs-oidc.html"/>
+    <id>https://bewakes.com/posts/oauth-vs-oidc.html</id>
+    <published>2025-10-31T00:00:00Z</published>
+    <updated>2025-10-31T00:00:00Z</updated>
+    <category term="web"/>
+    <category term="standards"/>
+    <summary>One fine morning I was looking into how github actions can assume AWS roles to be able to publish built images to ECS. Turns out AWS roles can use an authentication mechanism…</summary>
+    <content type="html">&lt;p&gt;One fine morning I was looking into how github actions can assume AWS roles to
+be able to publish built images to ECS. Turns out AWS roles can use an
+authentication mechanism called
+&lt;a href=&quot;https://openid.net/developers/how-connect-works/&quot;&gt;OIDC&lt;/a&gt; to verify who is
+assuming the role. I was curious and looked into OIDC to find out that it is an
+&amp;quot;interoperable authentication protocol based on OAuth&amp;quot;.
+&lt;br/&gt;
+&lt;br/&gt;
+It shook my mental model about authentication and authorization.
+OAuth, by name, is an authorization protocol and authorization
+happens after authentication. Then came the question: &lt;em&gt;So why need a
+authentication protocol when we already have an open authorization protocol?&lt;/em&gt; I
+too have used OAuth countless times to log-in user to applications.
+&lt;br/&gt;
+&lt;br/&gt;
+After some digging and some conversations with Claude, I realized that the key
+lies in each of the protocol was originally designed to solve.
+&lt;br/&gt;
+&lt;br/&gt;
+I had overlooked the &amp;quot;interoperable&amp;quot; part of the OIDC definition and what
+problems OAuth exists to solve. What&apos;s happening with all those OAuth based
+logins was that, OAuth was being used for something it was not intended to. The
+purpose of OAuth was to allow third-party apps limited access for limited time
+to user&apos;s resources without actually sharing the password. Take for example,
+&lt;code&gt;draw.io&lt;/code&gt; accessing your Google Drive to store sketches. This misuse of access
+token created security vulnerabilities and huge inconsistency across identity
+providers because OAuth doesn&apos;t have standardized way to get user info. Even
+the token is just an opaque string, subject to be interpreted in many ways by
+many consumers.
+&lt;br/&gt;
+&lt;br/&gt;
+With OIDC(the full form is Open ID Connect by the way ;)), authentication
+finally became standardized and interoperable and OAuth could go back to do
+what it was designed for: authorization.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Hard realization that I don&apos;t know much about our constitution</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/hard-realization-about-constitution.html"/>
+    <id>https://bewakes.com/posts/hard-realization-about-constitution.html</id>
+    <published>2025-09-12T00:00:00Z</published>
+    <updated>2025-09-12T00:00:00Z</updated>
+    <category term="country"/>
+    <category term="nepal"/>
+    <summary>This week has been the wildest week I&apos;ve ever encountered as a citizen of Nepal.</summary>
+    <content type="html">&lt;p&gt;This week has been the wildest week I&apos;ve ever encountered as a citizen of Nepal.&lt;/p&gt;
+&lt;p&gt;It all began with the Gen-Z movement demanding good governance
+with an end to long-entrenched corruption that has plagued our country. Within just two days, a series of
+heart-wrenching events unfolded at a pace no one could have imagined. Many innocent
+teenagers died because of the reckless decision of government and some of the
+members of the police. Our &lt;em&gt;Singha Durbar&lt;/em&gt;, which had stood tall for generations,
+was burnt down -- with other national pillars like the parliament and Supreme Court.
+Eventually, the Prime Minister had to resign and flee, dissolving the government.&lt;/p&gt;
+&lt;p&gt;Amid the chaos, one fear haunted me: in this fragile moment, without any one to
+lead, what if might fall into the hands of corrupt and the cruel? What if India
+does something?
+Thankfully, that did not happen. After two tense days of holding our collective breath, we got
+the interim Prime Minister which we had asked for. Our first lady Prime Minister.&lt;/p&gt;
+&lt;p&gt;While anxiously waiting for the decision, I realized something that unsettled
+me even more: I knew so little about the constitution of my own country
+-- especially about the formation of interim government and what conditions
+allow it. And I am sure there&apos;s much more that I don&apos;t know about. After all,
+our constitution is vast and complex.&lt;/p&gt;
+&lt;p&gt;So I searched online.
+But all I found was a dry PDF — difficult to read, harder to follow.&lt;/p&gt;
+&lt;p&gt;I wished there was a version of our constitution that was clear, simple, and easy to navigate.&lt;/p&gt;
+&lt;p&gt;Then I thought: &lt;em&gt;Why only wish when you can build one?&lt;/em&gt;.&lt;/p&gt;
+&lt;p&gt;After spending some good amount of time and iterations on
+the look and feel of the web page, I created the tool that I
+wanted. Thanks Claude! It’s a simple but elegant viewer that displays the
+constitution’s text verbatim, with features like keyword search and easy
+navigation. There’s also a Q&amp;amp;A section with straightforward answers to common
+constitutional questions. You can explore it here: &lt;a href=&quot;https://bewakes.com/constitution.html&quot;&gt;bewakes.com/constitution.html&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Please check it out and share your feedback — it would mean a lot.&lt;/p&gt;
+&lt;p&gt;Recently, I have come to understand the power of information more deeply than
+ever before.
+I saw fear spreading like wildfire.
+I saw misinformation trying to manipulate people through social media and online platforms.&lt;/p&gt;
+&lt;p&gt;Information can shape a nation, information can spread faster in this age — but so can misinformation.&lt;/p&gt;
+&lt;p&gt;It&apos;s a long fight but I have
+decided to stand stronger: to help spread true, useful information and push back agains falsehoods. What we consume
+profoundly shapes where we go -- and where our nation goes.&lt;/p&gt;
+&lt;p&gt;Building this constitution viewer is my deliberate first step in that mission.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Performing division without division</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/performing-division-without-division.html"/>
+    <id>https://bewakes.com/posts/performing-division-without-division.html</id>
+    <published>2021-01-05T00:00:00Z</published>
+    <updated>2021-01-05T00:00:00Z</updated>
+    <category term="math"/>
+    <category term="computer-science"/>
+    <summary>Suppose we live in a world where there was no division operator like we have for addition, subtraction, and multiplication. In fact, we don&apos;t need to suppose this scenario,…</summary>
+    <content type="html">&lt;p&gt;Suppose we live in a world where there was no division operator like we have for addition, subtraction, and multiplication. In fact, we don&apos;t need to suppose this scenario, because in highly efficient computers such as supercomputers, using a division operator takes significantly more time than multiplication, addition, and subtraction. Fortunately, division can be done just by using multiplication and subtraction, and with proper initial guess, within 6 steps in general. Interesting isn&apos;t it?&lt;/p&gt;
+&lt;h2 id=&quot;enter-newton-raphson-method&quot;&gt;Enter Newton Raphson Method&lt;a class=&quot;heading-anchor&quot; href=&quot;#enter-newton-raphson-method&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;It is an iterative method to find out roots of an equation. For example, we can find the roots of the equation:&lt;/p&gt;
+&lt;p&gt;$$
+x^2 - 2x + 5 = 0
+$$&lt;/p&gt;
+&lt;p&gt;or,&lt;/p&gt;
+&lt;p&gt;$$
+f(x) = x^2 - 2x + 5 = 0
+$$&lt;/p&gt;
+&lt;p&gt;without performing analytical operations like factoring.&lt;/p&gt;
+&lt;h3 id=&quot;the-steps-are&quot;&gt;The steps are:&lt;a class=&quot;heading-anchor&quot; href=&quot;#the-steps-are&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Find the derivative of the function analytically. In the above case it is:
+$$
+f&apos;(x) = 2x - 2
+$$&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Start with a guess for ( x ).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The next value for ( x ) is given by:
+$$
+x_{i+1} = x_i - \frac{f(x_i)}{f&apos;(x_i)}
+$$
+where ( i ) is the iteration number, initially 0.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Repeat the above process until the values obtained for ( x ) seem to converge.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;but-how-does-this-help-our-division&quot;&gt;But how does this help our division?&lt;a class=&quot;heading-anchor&quot; href=&quot;#but-how-does-this-help-our-division&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;We can think of division ( a / b ) as ( a \cdot (1 / b) ), that is, multiplication of ( a ) and the inverse of ( b ). Hence our task is just to find out the inverse of ( b ).&lt;/p&gt;
+&lt;p&gt;If ( x ) is the inverse of ( b ), we have:&lt;/p&gt;
+&lt;p&gt;$$
+x = \frac{1}{b} \quad \text{or} \quad b = \frac{1}{x}
+$$&lt;/p&gt;
+&lt;p&gt;That is,&lt;/p&gt;
+&lt;p&gt;$$
+f(x) = \frac{1}{x} - b = 0
+$$&lt;/p&gt;
+&lt;p&gt;The derivative:&lt;/p&gt;
+&lt;p&gt;$$
+f&apos;(x) = -\frac{1}{x^2}
+$$&lt;/p&gt;
+&lt;p&gt;So far so good. Unless… You notice that the formula for ( x_{i+1} ) itself involves division: ( \frac{f(x_i)}{f&apos;(x_i)} ).&lt;/p&gt;
+&lt;p&gt;We&apos;ll simplify it!&lt;/p&gt;
+&lt;p&gt;Continuing with our inverse calculation, and using the formula for iteration we have:&lt;/p&gt;
+&lt;p&gt;$$
+x_{i+1} = x_i - \frac{f(x_i)}{f&apos;(x_i)}
+$$&lt;/p&gt;
+&lt;p&gt;$$
+= x_i - \frac{\frac{1}{x_i} - b}{-\frac{1}{x_i^2}}
+$$&lt;/p&gt;
+&lt;p&gt;$$
+= x_i + x_i^2 \left(\frac{1}{x_i} - b \right)
+$$&lt;/p&gt;
+&lt;p&gt;$$
+= x_i + x_i - b x_i^2
+$$&lt;/p&gt;
+&lt;p&gt;$$
+= 2x_i - b x_i^2
+$$&lt;/p&gt;
+&lt;p&gt;That&apos;s it. &lt;strong&gt;No division!&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id=&quot;seeing-it-in-action&quot;&gt;Seeing it in action&lt;a class=&quot;heading-anchor&quot; href=&quot;#seeing-it-in-action&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Let&apos;s find out the inverse of:&lt;/p&gt;
+&lt;p&gt;$$
+b = 5
+$$&lt;/p&gt;
+&lt;p&gt;Start with an initial guess ( x_0 = 0.1 )&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Note: There are lookup tables for finding out initial guess (And initial guess does matter!) But a general rule of thumb is that we can use 0.1 for single digit numbers, 0.01 for two digit numbers, 0.001 for 3 digit numbers and so on.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;So, with our initial guess of 0.1, the next values for ( x ) will be:&lt;/p&gt;
+&lt;p&gt;$$
+x_1 = 2x_0 - 5x_0^2 = 2 \cdot 0.1 - 5 \cdot 0.1^2 = 0.19
+$$&lt;/p&gt;
+&lt;p&gt;$$
+x_2 = 2x_1 - 5x_1^2 = 2 \cdot 0.19 - 5 \cdot 0.19^2 = 0.1995
+$$&lt;/p&gt;
+&lt;p&gt;$$
+x_3 = 2x_2 - 5x_2^2 = 2 \cdot 0.1995 - 5 \cdot 0.1995^2 = 0.2000
+$$&lt;/p&gt;
+&lt;p&gt;In just &lt;strong&gt;3 steps&lt;/strong&gt;! Without division.&lt;/p&gt;
+&lt;p&gt;I hope this was interesting.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Yet another Unicode demystification</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/yet-another-unicode-demystification.html"/>
+    <id>https://bewakes.com/posts/yet-another-unicode-demystification.html</id>
+    <published>2020-10-14T00:00:00Z</published>
+    <updated>2020-10-14T00:00:00Z</updated>
+    <category term="computer-science"/>
+    <summary>String is an array of characters. Each character is 1 byte.</summary>
+    <content type="html">&lt;blockquote&gt;
+&lt;p&gt;String is an array of characters. Each character is 1 byte.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;But there&apos;s more to texts.&lt;/p&gt;
+&lt;h3 id=&quot;binary-machines-and-ascii&quot;&gt;Binary machines and ASCII&lt;a class=&quot;heading-anchor&quot; href=&quot;#binary-machines-and-ascii&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Computer memories are binary: slots which can store just zeros and ones.
+Numbers and binaries get along pretty well. But for charecters and alphabets,
+we need some way of encoding them into binary sequences.&lt;/p&gt;
+&lt;p&gt;A widespread encoding for alphabetic characters is ASCII(American Standard Code
+for Information Interchange). It consists all the uppercase and lowercase
+English letters, numeric digits, some special characters like punctuations
+and some unprintable characters. We can see what the table looks like
+&lt;a href=&quot;https://en.wikipedia.org/wiki/Ascii&quot;&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;ASCII table basically maps each alphabet/character to a number which can then
+be stored in computer. There are 128 different ASCII characters which can be
+represented by 7 bits. So, the word &amp;quot;Tom&amp;quot; would be represented in ASCII as:
+&lt;code&gt;1010100 1101111 1101101&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Note that, when ASCII characters are represented as bytes then the first bit is
+always 0.&lt;/p&gt;
+&lt;p&gt;This representation was going all well in the past until computers were adopted
+world wide. Different parts of world used different encodings for their
+character sets.&lt;/p&gt;
+&lt;h3 id=&quot;mighty-unicode&quot;&gt;Mighty Unicode&lt;a class=&quot;heading-anchor&quot; href=&quot;#mighty-unicode&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;This unmoderated encodings being used all over the world produced many
+incompatible systems as a result of which &lt;a href=&quot;https://en.wikipedia.org/wiki/Unicode_Consortium&quot;&gt;The Unicode
+Consortium&lt;/a&gt; was established
+to collect and catalog all the alphabets of all spoken languages in the world.
+This was the first step towards a standard system for worldwide interchange,
+processing and display of texts in various languages.&lt;/p&gt;
+&lt;p&gt;Strictly speaking, the standard organizes characters into scripts instead of
+languages because different languages can use one script. For example, Latin
+script can be used by many European and American languages.&lt;/p&gt;
+&lt;p&gt;Now, every character in each script has a unique identifying number which we
+call a code point, usually written in hexadecimal and preceeded by U+. For
+example, Unicode Codepoint for the character &apos;A&apos;(&lt;code&gt;67 = 0x43&lt;/code&gt;) is &lt;code&gt;U+0043&lt;/code&gt;.
+Corresponding to each code point is a glyph, which is the graphic
+representation of the symbol. For example, the unicode value for the glyph क in
+Devnagari script is &lt;code&gt;U+0915&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;The range of Unicode code space is &lt;code&gt;0&lt;/code&gt; to &lt;code&gt;10FFFF&lt;/code&gt; which is 21 bits. Because
+computer memory is normally organized into 8-bit bytes, it would be possible to
+use 3 bytes to store each code point with leading 3 bits unused. However, most
+computers process information in chunks of 32 or 64 bits[as of 2020], it will
+be effective to store each code point in a 32 bit(4 bytes) chunk even if the
+leading 11 bits would useless and set to zero. This method of encoding is what
+we&apos;ve known or heard as UTF-32, UTF meaning Unicode Transfer Format.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;As an example, let&apos;s see how the letter z is stored in UTF-32. It&apos;s ASCII
+value is &lt;code&gt;0x7A&lt;/code&gt; which gives the code point U+007A. Now we just need to prefix
+the leading zeroes to get &lt;code&gt;0000 0000 0000 0000 0111 1010&lt;/code&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;But!!&lt;/p&gt;
+&lt;p&gt;While UTF-32 is effective for processing texts, it is inefficient for storing
+and transmitting them. If we have a file with mostly ASCII characters, three
+fourth of the file space will be occupied by zeros.&lt;/p&gt;
+&lt;h3 id=&quot;utf-8-to-the-rescue&quot;&gt;UTF-8 to the rescue&lt;a class=&quot;heading-anchor&quot; href=&quot;#utf-8-to-the-rescue&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;We must have seen utf-8 almost everywhere. This is a very popular encoding
+which can represent the unicode code points with one to 3 bytes, using a single
+byte for ASCII, without loosing compatibility with ASCII at all.&lt;/p&gt;
+&lt;p&gt;Here are the rules for UTF-8 encoding:&lt;/p&gt;
+&lt;p&gt;Code points from U+0000 to U+007F&lt;/p&gt;
+&lt;p&gt;These consist of our old ASCII friends. The first bit is 0 and the rest 7 bits
+represent the characters.&lt;/p&gt;
+&lt;p&gt;Code points over U+007F&lt;/p&gt;
+&lt;p&gt;These obviously require more than 1 byte. The first byte contains information
+about how many bytes will be used as well as some text data. The subsequent
+bytes, called as continuation bytes will have first two bits set as 10 meaning
+this is a continuation byte and last 6 bits to store codepoint data.&lt;/p&gt;
+&lt;p&gt;Now the first byte. If total of two bytes will be used, it will be prefixed by
+110, for 3 bytes it will be prefixed by 1110 and for 4 btes it will be prefixed
+by 11110. You can see the pattern here. The number of 1s in the prefix denote
+the number of bytes. The 1s are immediately followed by a 0 after which the
+remaining bits of the first byte are used for data. The remaining bits are
+distributed to subsequent continuation bytes.&lt;/p&gt;
+&lt;p&gt;The following table clarifies the concept. Note that the xs denote data bits
+for the codepoint. Source at the bottom&lt;/p&gt;
+&lt;h3 id=&quot;an-example-doesnt-hurt&quot;&gt;An Example doesn&apos;t hurt&lt;a class=&quot;heading-anchor&quot; href=&quot;#an-example-doesnt-hurt&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Now let&apos;s try it out with a code point U+1F923 whose corresponding emoticon is
+&apos;🤣&apos; [Laughing at programmer&apos;s misery].&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;First, note that it lies between U+10000 and U+1FFFFF.&lt;/li&gt;
+&lt;li&gt;So, we need 4 bytes to represent this code point.&lt;/li&gt;
+&lt;li&gt;The 21 bits are: 0 0001 1111 1001 0010 0011 each corresponding to 1, F, 9, 2 and 3.&lt;/li&gt;
+&lt;li&gt;The first byte becomes 11110 000. Note the four leading 1&apos;s followed by a zero. The last 3 zeros are first 3
+bits from above 21 bits.&lt;/li&gt;
+&lt;li&gt;Let&apos;s construct second byte which is a continuation by prefixing with 10. We get: 10 01 1111.&lt;/li&gt;
+&lt;li&gt;Similarly, the third byte becomes: 10 1001 00.&lt;/li&gt;
+&lt;li&gt;And the last byte: 10 10 0011.&lt;/li&gt;
+&lt;li&gt;Combining all of them, the UTF-8 bits are: 11110000 10011111 10100100 10100011 which, in hex, is: 0xF09F A4A3.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Pheww!! That was something. I hope Unicodes are now friendlier than before.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Summarized from Computer Systems, J. Stanley Warford: Chapter 3&lt;/em&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Implementing dictionaries as functions(Javascript)</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/implementing-dictionaries-as-functions.html"/>
+    <id>https://bewakes.com/posts/implementing-dictionaries-as-functions.html</id>
+    <published>2020-09-15T00:00:00Z</published>
+    <updated>2020-09-15T00:00:00Z</updated>
+    <category term="programming"/>
+    <category term="functional-programming"/>
+    <summary>Warning: Please don&apos;t try this at production. This is just for demonstration purpose.</summary>
+    <content type="html">&lt;blockquote&gt;
+&lt;p&gt;Warning: Please don&apos;t try this at production. This is just for demonstration purpose.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;This article was concieved when &lt;a href=&quot;https://gnikesh.com/&quot;&gt;my friend&lt;/a&gt; introduced me to the concept of dictionaries as functions.&lt;/p&gt;
+&lt;p&gt;Imagine a language very similar to javascript which did not have objects or say dictionaries in it. Dictionaries are the data structures that store key-value pairs and the values are accessed by specifying keys which we call lookup. Lookups in dictionary are constant time operations[not in the one we are implementing]. But we sure won&apos;t bother with hashing and all.
+Recap of JS arrow syntax&lt;/p&gt;
+&lt;p&gt;Arrow syntax comes with javascript es6. There are tons of articles about that. Let&apos;s just recap the basic notation here.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;// Traditional function
+function myFucntion(arg1, arg2) {
+    // do something
+    return 0;
+}
+
+// Equivalent to
+const myFunction = (arg1, arg2) =&amp;gt; {
+    // do something
+    return 0;
+}
+
+// Another traditional function
+function getInitialObject(arg1) {
+    return {
+        a: 1,
+        b: 2
+    };
+}
+
+// Equivalent to                   v------ Note the braces before object initialization
+const getInitialObject = (arg1) =&amp;gt; ({a: 1, b: 2});  // We don&apos;t need return statement
+
+// Function returning function
+function getArithmeticFunction(operation) {
+        reurn function(x, y) {  // This is an anonymous function
+            return operation == &apos;add&apos; ? x + y : x - y;
+        };
+}
+
+// Equivalent to
+//  Function argument -------------v           v--------- Returned function arguments
+const getArithmeticFunction = (operation) =&amp;gt; (x, y) =&amp;gt; operation == &apos;add&apos; ? x + y : x - y;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h3 id=&quot;our-dictionary-implementation&quot;&gt;Our Dictionary Implementation&lt;a class=&quot;heading-anchor&quot; href=&quot;#our-dictionary-implementation&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Our dictionary is just going to be a function that takes a key and returns the value if present else undefined. Let&apos;s create a constructor function that returns a new dictionary.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const newDict = () =&amp;gt; (key) =&amp;gt; undefined;
+
+let dict = newDict();
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;So far so easy. The function newDict returns another function, our dictionary, that returns undefined for any key because it does not have any entries in it now.&lt;/p&gt;
+&lt;p&gt;Lookup is very easy, just call the dictionary function.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const val = dict(key);
+// dict(&amp;quot;anykey&amp;quot;) --&amp;gt; undefined, because dictionary is empty
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Let&apos;s create a function that inserts some key value to our dictionary.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const insert = (dict, k, v) =&amp;gt; (x) =&amp;gt; x == k ? v : dict(x);
+
+dict = insert(dict, &amp;quot;newkey&amp;quot;, 5); // Now holds value for &amp;quot;newkey&amp;quot;
+dict = insert(dict, &amp;quot;anotherkey&amp;quot;, 10); // Now holds value for &amp;quot;another key&amp;quot;
+// dict(&amp;quot;newkey&amp;quot;) --&amp;gt; 5
+// dict(&amp;quot;anotherkey&amp;quot;) --&amp;gt; 10
+// dict(&amp;quot;any other key&amp;quot;) --&amp;gt; undefined
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;This insert function takes in a dictionary, key and a value and returns a dictionary(which should be another function). Note that the original dictionary is not modified at all. We completely return a new dictionary function.&lt;/p&gt;
+&lt;p&gt;There we go! A fully functional dictionary where we can insert and lookup values. Why not try popping keys out?&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const pop = (dict, k) =&amp;gt; (x) =&amp;gt; x == k ? undefined : dict(x);
+dict = pop(dict, &amp;quot;newkey&amp;quot;);
+// dict(&amp;quot;newkey&amp;quot;) --&amp;gt; undefined
+// dict(&amp;quot;anotherkey&amp;quot;) --&amp;gt; 10
+// dict(&amp;quot;any other key&amp;quot;) --&amp;gt; undefined
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h3 id=&quot;limitations&quot;&gt;Limitations&lt;a class=&quot;heading-anchor&quot; href=&quot;#limitations&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;It&apos;s highly important to be aware of the limitations though. Our dictionary cannot list out the keys and values present. To support that we need to modify the structure quite a bit. I don&apos;t think that&apos;s much fun though.&lt;/p&gt;
+&lt;h3 id=&quot;bonus&quot;&gt;Bonus&lt;a class=&quot;heading-anchor&quot; href=&quot;#bonus&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;What if we want to transform all the values of the dictionary by a function, say squaring the values(assuming number values)? Well that&apos;s pretty straightforward and cool!&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-javascript&quot;&gt;const mapDictionary = (dict, mapFunction) =&amp;gt; (x) =&amp;gt; {
+    const originalValue = dict(x);
+    return originalValue &amp;amp;&amp;amp; mapFunction(originalValue);
+}
+dict = insert(dict, &amp;quot;five&amp;quot;, 5);
+dict = insert(dict, &amp;quot;six&amp;quot;, 6);
+
+const square = (x) =&amp;gt; x * x;
+const squaredDictionary = mapDictionary(dict, square);
+squaredDictionary(&amp;quot;five&amp;quot;); // 25
+squaredDictionary(&amp;quot;bla&amp;quot;); // undefined because this key does not exist
+
+// One more example
+const isEven = (x) =&amp;gt; x % 2 == 0;
+const isEvenDictionary = mapDictionary(dict, isEven);
+isEvenDictionary(&amp;quot;five&amp;quot;); // false
+isEvenDictionary(&amp;quot;six&amp;quot;); // true
+isEvenDictionary(&amp;quot;bla&amp;quot;); // undefined
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;This, I think, is one of the many many beauties of functional programming.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>The division algorithm</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/the-division-algorithm.html"/>
+    <id>https://bewakes.com/posts/the-division-algorithm.html</id>
+    <published>2020-08-04T00:00:00Z</published>
+    <updated>2020-08-04T00:00:00Z</updated>
+    <category term="math"/>
+    <summary>Like many things in life, there are many little things in mathematics that we take for granted. We hardly take a moment to look at them, see the beauty that they contain and that…</summary>
+    <content type="html">&lt;p&gt;Like many things in life, there are many little things in mathematics that we take for granted. We hardly take a moment to look at them, see the beauty that they contain and that they create. The &lt;strong&gt;Division Algorithm&lt;/strong&gt;, I think, is one of those beautiful little pieces in mathematics that deserves to be mentioned.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Let $a$ and $b$ be integers with $b &amp;gt; 0$. Then there exist unique integers $q$ and $r$ such that&lt;/p&gt;
+&lt;p&gt;$$
+a = bq + r
+$$&lt;/p&gt;
+&lt;p&gt;where $0 \leq r &amp;lt; b$&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;This is so simple and obvious that we never bothered why is it even true.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2 id=&quot;existence-of-q-and-r&quot;&gt;Existence of $q$ and $r$&lt;a class=&quot;heading-anchor&quot; href=&quot;#existence-of-q-and-r&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;We deal with the uniqueness later on. Let&lt;/p&gt;
+&lt;p&gt;$$
+S = a - bk : k \in \mathbb{Z}, a - b \geq 0
+$$&lt;/p&gt;
+&lt;p&gt;Now if $0 \in S$ then $a - bk = 0$ and thus $a = bk \Rightarrow r = 0$.&lt;/p&gt;
+&lt;p&gt;But if $0 \notin S$ then we first show $S$ is non-empty. If $a$ is positive, $a - b \cdot 0 = a \in S$. If $a$ is negative,&lt;/p&gt;
+&lt;p&gt;$$
+a - b(2a) = a(1 - 2b) \in S
+$$&lt;/p&gt;
+&lt;p&gt;We see that $S$ is non-empty either way.&lt;/p&gt;
+&lt;p&gt;Let&apos;s recall the &lt;strong&gt;Well ordering principle&lt;/strong&gt; which states:
+&lt;em&gt;Every non-empty set of natural numbers contains a minimum element, that is, it is well ordered.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Following the principle, $S$ must have a minimum element, say $r$.
+Let,&lt;/p&gt;
+&lt;p&gt;$$
+r = a - bq \Rightarrow a = bq + r,\quad r \geq 0
+$$&lt;/p&gt;
+&lt;p&gt;We now show $r &amp;lt; b$. Suppose $r &amp;gt; b$, then:&lt;/p&gt;
+&lt;p&gt;$$
+r - b = a - bq - b = a - b(q + 1)
+$$&lt;/p&gt;
+&lt;p&gt;which is of the form $a - bk$. Thus, $r - b \in S$ and obviously $r - b &amp;lt; r$.&lt;/p&gt;
+&lt;p&gt;But this contradicts the fact that $r$ is the smallest in $S$, led by our assumption $r &amp;gt; b$. Thus, $r &amp;lt; b$. This proves the existence of $q$ and $r$ such that:&lt;/p&gt;
+&lt;p&gt;$$
+a = bq + r,\quad 0 \leq r &amp;lt; b
+$$&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2 id=&quot;uniqueness-of-q-and-r&quot;&gt;Uniqueness of $q$ and $r$&lt;a class=&quot;heading-anchor&quot; href=&quot;#uniqueness-of-q-and-r&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Suppose we have another pair $q&apos;$ and $r&apos;$ such that:&lt;/p&gt;
+&lt;p&gt;$$
+a = bq&apos; + r&apos;,\quad 0 \leq r&apos; &amp;lt; b
+$$&lt;/p&gt;
+&lt;p&gt;Then,&lt;/p&gt;
+&lt;p&gt;$$
+bq + r = bq&apos; + r&apos; \Rightarrow b(q - q&apos;) = r - r&apos;
+$$&lt;/p&gt;
+&lt;p&gt;Let $r &amp;gt; r&apos;$, then we have $b$ dividing $r - r&apos;$, but:&lt;/p&gt;
+&lt;p&gt;$$
+0 \leq r - r&apos; \leq r &amp;lt; b
+$$&lt;/p&gt;
+&lt;p&gt;This is possible only if $r - r&apos; = 0$. Thus, $r&apos; = r$ and $q&apos; = q$.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2 id=&quot;conclusion&quot;&gt;Conclusion&lt;a class=&quot;heading-anchor&quot; href=&quot;#conclusion&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;The seemingly &lt;em&gt;can-be-taken-for-granted&lt;/em&gt; statement involves pretty beautiful and not very straightforward proof. So much to learn from mathematics! I hope this was an interesting read.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;NOTE&lt;/strong&gt;: &lt;em&gt;The proof comes from&lt;/em&gt; &lt;em&gt;Abstract Algebra Theory and Applications&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Probability that any two numbers are prime</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/probability-any-two-numbers-prime.html"/>
+    <id>https://bewakes.com/posts/probability-any-two-numbers-prime.html</id>
+    <published>2019-07-03T00:00:00Z</published>
+    <updated>2019-07-03T00:00:00Z</updated>
+    <category term="math"/>
+    <summary>Two numbers are relatively prime if they have no common divisors except 1. It also means that the numbers have no prime factor in common.</summary>
+    <content type="html">&lt;p&gt;Two numbers are relatively prime if they have no common divisors except 1. It also means that the numbers have no prime factor in common.&lt;/p&gt;
+&lt;p&gt;The probability that a number is divisible by 2 is $1/2$.
+The probability that two numbers are both divisible by 2 is $(\frac{1}{2})^2 = \frac{1}{4} = \frac{1}{2^2}$.
+And thus, probability that neither of the two numbers are divisible by 2 is:&lt;/p&gt;
+&lt;p&gt;$$
+\left(1 - \frac{1}{2^2} \right)
+$$&lt;/p&gt;
+&lt;p&gt;Similarly, probability that neither of the two numbers are divisible by 3 is:&lt;/p&gt;
+&lt;p&gt;$$
+\left(1 - \frac{1}{3^2} \right)
+$$&lt;/p&gt;
+&lt;p&gt;Thus the probability that neither of the two numbers are divisible by any of the prime numbers is:&lt;/p&gt;
+&lt;p&gt;$$
+P(\text{RelativelyPrime}) = \left(1 - \frac{1}{2^2} \right)\left(1 - \frac{1}{3^2} \right)\left(1 - \frac{1}{5^2} \right)\left(1 - \frac{1}{7^2} \right)\cdots
+$$&lt;/p&gt;
+&lt;p&gt;However, this is the minimum probability limit for any two numbers being relatively prime.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;Wait, but that&apos;s an infinite product. What am I gonna do with that big product?&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;We&apos;ll see.&lt;/p&gt;
+&lt;p&gt;Let&apos;s introduce an infinite sum,&lt;/p&gt;
+&lt;p&gt;$$
+S = \frac{1}{1^2} + \frac{1}{2^2} + \frac{1}{3^2} + \frac{1}{4^2} + \frac{1}{5^2} + \cdots
+$$&lt;/p&gt;
+&lt;p&gt;Multiplying both sides by $\frac{1}{2^2}$:&lt;/p&gt;
+&lt;p&gt;$$
+\frac{1}{2^2} \cdot S = \frac{1}{2^2} + \frac{1}{4^2} + \frac{1}{6^2} + \frac{1}{8^2} + \frac{1}{10^2} + \cdots
+$$&lt;/p&gt;
+&lt;p&gt;Subtracting the last term from $S$:&lt;/p&gt;
+&lt;p&gt;$$
+\left(1 - \frac{1}{2^2} \right) \cdot S = 1 + \left(\frac{1}{3^2} + \frac{1}{5^2} + \frac{1}{7^2} + \frac{1}{9^2} + \cdots\right)
+$$&lt;/p&gt;
+&lt;p&gt;All the multiples of 2 are gone.&lt;/p&gt;
+&lt;p&gt;Now, multiply $S_1$ by $\frac{1}{3^2}$:&lt;/p&gt;
+&lt;p&gt;$$
+\frac{1}{3^2} \cdot S_1 = \frac{1}{3^2} + \frac{1}{9^2} + \frac{1}{15^2} + \frac{1}{21^2} + \cdots
+$$&lt;/p&gt;
+&lt;p&gt;Subtracting the last term from $S_1$:&lt;/p&gt;
+&lt;p&gt;$$
+\left(1 - \frac{1}{3^2} \right) \cdot S_1 = 1 + \frac{1}{5^2} + \frac{1}{7^2} + \frac{1}{11^2} + \cdots + \frac{1}{23^2} + \frac{1}{25^2} + \cdots
+$$&lt;/p&gt;
+&lt;p&gt;All the remaining multiples of 3 are gone.&lt;/p&gt;
+&lt;p&gt;If we continue this with all the prime numbers, all the terms on the right are gone except 1:&lt;/p&gt;
+&lt;p&gt;$$
+S \cdot \left(1 - \frac{1}{2^2} \right)\left(1 - \frac{1}{3^2} \right)\left(1 - \frac{1}{5^2} \right)\left(1 - \frac{1}{7^2} \right)\left(1 - \frac{1}{11^2} \right)\cdots = 1
+$$&lt;/p&gt;
+&lt;p&gt;So,&lt;/p&gt;
+&lt;p&gt;$$
+S = \frac{1}{\left(1 - \frac{1}{2^2} \right)\left(1 - \frac{1}{3^2} \right)\left(1 - \frac{1}{5^2} \right)\left(1 - \frac{1}{7^2} \right)\left(1 - \frac{1}{11^2} \right)\cdots}
+$$&lt;/p&gt;
+&lt;p&gt;At the beginning, we defined:&lt;/p&gt;
+&lt;p&gt;$$
+S = \frac{1}{1^2} + \frac{1}{2^2} + \frac{1}{3^2} + \frac{1}{4^2} + \frac{1}{5^2} + \cdots
+$$&lt;/p&gt;
+&lt;p&gt;This is a very famous sum defined as:&lt;/p&gt;
+&lt;p&gt;$$
+\zeta(s) = \frac{1}{1^s} + \frac{1}{2^s} + \frac{1}{3^s} + \frac{1}{4^s} + \frac{1}{5^s} + \cdots
+$$&lt;/p&gt;
+&lt;p&gt;Where $s$ is a complex number.&lt;/p&gt;
+&lt;p&gt;It might be surprising, but it is true that:&lt;/p&gt;
+&lt;p&gt;$$
+\zeta(2) = \frac{\pi^2}{6}
+$$&lt;/p&gt;
+&lt;p&gt;The proof to this fact is here.&lt;/p&gt;
+&lt;p&gt;So, going back to our original question,&lt;/p&gt;
+&lt;p&gt;$$
+P(\text{RelativelyPrime}) = \left(1 - \frac{1}{2^2} \right)\left(1 - \frac{1}{3^2} \right)\left(1 - \frac{1}{5^2} \right)\left(1 - \frac{1}{7^2} \right)\cdots
+$$&lt;/p&gt;
+&lt;p&gt;$$
+P(\text{RelativelyPrime}) = \frac{1}{\zeta(2)}
+$$&lt;/p&gt;
+&lt;p&gt;$$
+P(\text{RelativelyPrime}) = \frac{1}{\pi^2/6}
+$$&lt;/p&gt;
+&lt;p&gt;$$
+P(\text{RelativelyPrime}) = \frac{6}{\pi^2}
+$$&lt;/p&gt;
+&lt;p&gt;There we go!! Probability that any two numbers are relatively prime to each other is not a very complicated expression.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;July 04, 2019, Patan Dhoka&lt;/em&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Have you ever?</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/have-you-ever.html"/>
+    <id>https://bewakes.com/posts/have-you-ever.html</id>
+    <published>2019-05-10T00:00:00Z</published>
+    <updated>2019-05-10T00:00:00Z</updated>
+    <category term="humor"/>
+    <summary>Ohh the love songs and the lyrics!! Hey, have you ever loved a song so much that you really wish you could write one for your love? And then you suddenly realize that you have no…</summary>
+    <content type="html">&lt;p&gt;Ohh the love songs and the lyrics!! Hey, have you ever loved a song so much
+that you really wish you could write one for your love? And then you suddenly
+realize that you have no love, so there&apos;s no point in writing one. Then it
+strikes again that not today but some day you&apos;ll have your love by your side
+for whom you could sing that very song you will be writing now. You are again
+hit by a moment of realization that none of that is going to happen. With
+this ugly af face of yours, you are very unlikely to have any love and even
+if the God gets high and you have one, your voice is so very utterly
+bitterly awfully unpleasing that &amp;quot;love&amp;quot; won&apos;t be able to take any more
+of you singing anything, let alone the song that you&apos;ve not yet
+written.&lt;/p&gt;
+&lt;p&gt;But then, despite all those true but bitter realizations, have you ever been
+bold enough to yell &amp;quot;No! I am going to do it. I am writing a masterpiece!!&amp;quot;?
+And then you take a deep breath, gather all the energy and zeal, almost ready
+to write a song. Now, you just need to gather a paper and a pen. You run your
+eyes around the room and see a notebook at a corner. And by the time you&apos;ve
+looked for and found a pen to write your &amp;quot;masterpiece love song&amp;quot; your energy is
+fifty percent down already. With whatever left in you, you try to remember
+those fancy words from Hollywood and those romantic phrases from a &amp;quot;love
+quotes&amp;quot; page you follow in Instagram. But yes, your memory is as fucked up as
+your face, so nothing to shove into your creation. Grunting and panting, trying
+to express yourself, you finally scribble this for your love:&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Hey Babe, I get very high&lt;/em&gt;
+&lt;br/&gt;
+&lt;em&gt;when I see your beautiful eye&lt;/em&gt;
+&lt;br/&gt;
+&lt;em&gt;Oh yas, I want to make lots of love to you&lt;/em&gt;
+&lt;br/&gt;
+&lt;em&gt;on Sunday, Monday.. every day, not Friday&lt;/em&gt;
+&lt;br/&gt;
+&lt;em&gt;because Friday is partaayyy!!!&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;You try to get through the &amp;quot;intro&amp;quot; of the love song and after reading the first
+two words, your brain aches. You try to forcefully go through all of it and
+almost throw up. Then you look up in the sky to check if God has been reading
+what you&apos;ve just written. Thank God, the God is not reading this. Have you ever
+wanted to &apos;un-write&apos; what you&apos;ve written?&lt;/p&gt;
+&lt;p&gt;And my friend, have you ever badly failed in writing a song for your love and
+instead, written some bullshit which will probably be read by some person in
+the internet?&lt;/p&gt;
+&lt;p&gt;Well, I have.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>उमेर, कपाल र रन्काहरु</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/umer-kapal-rankaharu.html"/>
+    <id>https://bewakes.com/posts/umer-kapal-rankaharu.html</id>
+    <published>2019-04-14T00:00:00Z</published>
+    <updated>2019-04-14T00:00:00Z</updated>
+    <category term="humor"/>
+    <category term="life"/>
+    <summary>&quot;हेर त्यो कपाल!!&quot; आमा कराउन थाल्नुभो ।</summary>
+    <content type="html">&lt;p&gt;&amp;quot;हेर त्यो कपाल!!&amp;quot; आमा कराउन थाल्नुभो ।&lt;/p&gt;
+&lt;p&gt;&amp;quot;काट् त, ए काटिहाल्!! कती फोहोरी देख्खेको हो ।भर्खर गाँजा तानेर आएजस्तो!!&amp;quot; थप्दै हुनुहुन्थ्यो ।&lt;/p&gt;
+&lt;p&gt;&amp;quot;ह्या आमा, रहर लाग्यो त क गर्नु, नाइ पाल्ने हो पुरै, कपाल बानेर हिँड्ने हो ।&amp;quot; दिएँ मैले नि ।&lt;/p&gt;
+&lt;p&gt;&amp;quot;कस्तो नबुझेको होला, अनुहार हेर त । कती बैरागी देख्खेछ, ब्या गर्ने बेलामा नि ।&amp;quot; अझै कराउँदै थिइन् बुढी ।&lt;/p&gt;
+&lt;p&gt;बहिनी आइपुगी ।&lt;/p&gt;
+&lt;p&gt;&amp;quot;हो तनि, हि.... दाइ, केटिहरु नि भाग्छन के हजुर लाई देखेर । छ्या छ्या त्यो कपाल ।&amp;quot; कुर्लिन थाली त्यो पनि ।&lt;/p&gt;
+&lt;p&gt;एकैछिनमा नारा बाजी नै हुन थाल्यो । काका, काकि, छिमेकी अंकल अन्टि, भाईहरु, सबै थपिन थाले । ज्ञानेन्द्र जस्तो फील भैराथ्यो, जनान्दोलन २०६३ ।६४ ताकाको । डन्डा लिएर पुलिस आउन मात्र बाँकी थ्यो ।&lt;/p&gt;
+&lt;p&gt;तेसै हार मान्ने वाला त म छैन, कपाल नकाट्ने ढृढ संकल्पमा अटल रहँदै एक दुइ दिनमा फुत्केर काठमाडौं फर्किएँ । राजा हो र म, आन्दोलन देखेर तर्सिने ? जस्ट किडिङ् !!&lt;/p&gt;
+&lt;p&gt;हेर्नोस्, यो २४ कटेसी बहुत कठिन कोइ कोइ ठिटाहरुलाई । पैले इस्कुल्मा सरहरुले ठोक्छन् भनेर कपाल पाल्न पाइएन, अब अहिले केटिहरु भाग्छन् रे भनेर । तेती मात्र कहाँ हो र, बल्लतल्ल ब्यचेलोर सकेर एसो गोडा दुइ एक पैसो हात पर्न के थालेथ्यो, &amp;quot;अब त बेला भयो त, खोजेर राखेछस् कि हाम्ले खोज्नी हो ?&amp;quot; जस्ता नेपाली बिसयमा आउने लामो प्रश्न भन्दा नि गाह्रा कोईश्चन आउन थाल्छन् । छु भनम् भने, तेइ भएर दुब्लाको भन्लान् भन्ने पिर्, अब छैन भनम् भने ट्वेन्टी फर्स्ट सेन्चुरिले नै स्विकार नगर्ला भन्ने त्रास् । लौ हेर्नोस् त, नखाम् भने दिनभरिको सिकार, खाम त भने कान्छा बाबुको अनुहार ।&lt;/p&gt;
+&lt;p&gt;अर्को फेरी बहुतै मिठो खुल्दुली हुन्छ कसैको । &amp;quot;अब त रहर लाग्ने बेला भयो त केटो, मायाको फील गर्न परो, रमाउन परो नि उमेर छँदै ।&amp;quot; कुन्नी कता गर्नी हैच कुन्नी फील्, उता साइँला साइँली ४० कटेसी रमाउने भनिराछन्, मलाई के हतार २४ मै । तर गाह्रो छ हनुमान जि, गाह्रो छ ।&lt;/p&gt;
+&lt;p&gt;आजकल त काठमाडौंबाट त्यहिँ पल्तिर चितवन घर जाँदा नि अष्ट्रेलियाबाट फर्केको मान्छेझैँ लाग्छ । सबको डिमान्ड बाफ्रे । भाई बहिनिहरुलाई भाउजु, हजुरबा हजुर आमालाई नातीनी बुहारी, बाआमालाई बुहारी । सब भन्दा एक्स्साइटेड र डिमान्डिङ् त छिमेकी आन्टिहरु, मानौँ कि म साँच्चिकै अष्ट्रेलिया बाट सुट्केस का सुट्केस आईफोन र आइप्याड ल्याउँदै छु ।&lt;/p&gt;
+&lt;p&gt;आफुलाई यहाँ कैले कपाल लामो होला र जोन स्नो जस्तै लूक्स लिएर ट्याक ट्याक बाटो हिनम्ला जस्तो भैराछ ।
+&lt;br/&gt;
+कसैका रन्काहरु,
+&lt;br/&gt;
+ड !!!&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Glad they did it</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/glad-they-did-it.html"/>
+    <id>https://bewakes.com/posts/glad-they-did-it.html</id>
+    <published>2018-11-23T00:00:00Z</published>
+    <updated>2018-11-23T00:00:00Z</updated>
+    <category term="poem"/>
+    <summary>Neither early nor late To create my very fate In the perfect place and dire time They designed and created what I&apos;m It&apos;s high time that I admit I am very glad they did it.</summary>
+    <content type="html">&lt;p&gt;Neither early nor late
+&lt;br/&gt;
+To create my very fate
+&lt;br/&gt;
+In the perfect place and dire time
+&lt;br/&gt;
+They designed and created what I&apos;m
+&lt;br/&gt;
+It&apos;s high time that I admit
+&lt;br/&gt;
+I am very glad they did it.&lt;/p&gt;
+&lt;p&gt;And here I am almost happy always
+&lt;br/&gt;
+Though I&apos;ve been through sad days
+&lt;br/&gt;
+I&apos;m here to see, have already seen some
+&lt;br/&gt;
+Will see even more in the days to come
+&lt;br/&gt;
+It&apos;s high time that I admit
+&lt;br/&gt;
+I am very glad they did it.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>No wonder</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/no-wonder.html"/>
+    <id>https://bewakes.com/posts/no-wonder.html</id>
+    <published>2018-10-13T00:00:00Z</published>
+    <updated>2018-10-13T00:00:00Z</updated>
+    <category term="poem"/>
+    <summary>There&apos;s no wonder in</summary>
+    <content type="html">&lt;p&gt;There&apos;s no wonder in&lt;/p&gt;
+&lt;p&gt;Your eyes making me shiver.&lt;/p&gt;
+&lt;p&gt;Stars have always been there,&lt;/p&gt;
+&lt;p&gt;Summer always warmer,&lt;/p&gt;
+&lt;p&gt;Spring always greener.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>लूरेपना (मनोवाद)</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/lurepana.html"/>
+    <id>https://bewakes.com/posts/lurepana.html</id>
+    <published>2018-07-16T00:00:00Z</published>
+    <updated>2018-07-16T00:00:00Z</updated>
+    <category term="humor"/>
+    <category term="life"/>
+    <summary>(रातको १ बज्न करिब ३ घण्टा बाँकी छ । म मेरो ओछ्यान भन्दा अलि पर को कुर्सी मा बसेर फेसबूक च्याट गर्न खोज्दै छु । प्रगती हुने छाँटकाँट आएन । ल्याप्टप ढ्याप्प पारेर भित्तो तिर…</summary>
+    <content type="html">&lt;p&gt;(रातको १ बज्न करिब ३ घण्टा बाँकी छ । म मेरो ओछ्यान भन्दा अलि पर को कुर्सी मा बसेर फेसबूक च्याट गर्न खोज्दै छु । प्रगती हुने छाँटकाँट आएन । ल्याप्टप ढ्याप्प पारेर भित्तो तिर फर्किन्छु ।)&lt;/p&gt;
+&lt;p&gt;(मुख बिगार्दै)
+छ्या, लुरे पनि कती भैयो के! तर मैले भनेको हैन, अरु सबले भनेका । आफुलाई त आफु हिरो जस्तै लाग्छ नि । एसो ऐना हेर्यो, बोसो नै छैन(खासमा हड्डी मात्रै छ, अलि राम्रो सुनिने गरी भनेको), अनि दारी जुँगा नि छन्, ४-५ वटा, तेती भएसी त हिरै हो नि । (मक्ख पर्छु)&lt;/p&gt;
+&lt;p&gt;दुब्लो हुनु न त मेरो रहर हो, न त बाध्यता । जिबन त बस चलिरहन्छ, एक नास्, आफ्नो गतीमा । तौलको कुरा खासै नगरम् होला । जिन्दगीमा अब ५० कटेसी रमाइन्छ (किलो ) । ४० कटेसी त गीत मा मात्र रमाउँदा रैछन् ।&lt;/p&gt;
+&lt;p&gt;आफ्नो लागी के ठिक भन्दा पनि, साला समाजको लागी के ठिक भन्ने कुरो हुँदो रैछ । र तेही बाहानामा जिम नगको पनि हैन । ३ महिना पुरै डल्लाहरु उठाएँ । भुत्रो केहि हुनु, physics मा जस्तै, weight dx ले मात्र बढ्यो । अनि मजै आएन । अपशब्द बोल्न त नहुने, तर बाल हो, मनमनै त बोल्न पाइयो नि ।(लामो सास्) । अनि मजा नाआएपछी मैले पौडी खेल्न थालेँ । हरेक दिन बिहान जान्छु, अनि फ्रेश हुन्छु स्विइमिङ पूल मा । बडी को मतलब भएन अब, रमाउन ५० कट्न पर्दैन, पूल मा राम्रा केटी आए पुग्छ ।&lt;/p&gt;
+&lt;p&gt;हैन ठिक छ, मोटो नहूम्ला । T-Shirt लगाउँदा hanger मा झुन्ड्याकै जस्तो देखिएला । तर, &amp;quot;घरमा खान नै दिन्नन क्याहो&amp;quot;, &amp;quot;भाइले खाइदिन्छ क्याहो&amp;quot; त नभन्नु नि । बिचरा मेरो भाइ, ठ्याक्कै २ ले भाग गरेर बाँड्छम् हाम्ले । तेती ठ्याक्कै त computer ले नि भाग गर्न सक्दैन होला । अझ्, कोही बुद्धिजिबिहरु त के सम्म नि भन्न भ्याउँछन्, &amp;quot;लौन एसलाई त पढाई ले खायो&amp;quot; । बाघ हो पढाई, मुन्छे खानलाई ? कि लाम्खुट्टे हो ?? तोरिलाउरेहरु!(हल्का आक्रोशित)&lt;/p&gt;
+&lt;p&gt;(कुखुरे छाती फुलाउँदै)
+तर जोस्ले जती दुब्लो देखे नि मेरो बडी सेक्सी नै छ केरे ! सबै कुरा मज्जाले चलिराछ केरे ।&lt;/p&gt;
+&lt;p&gt;(छाती पुरै फुल्न नपाँउदै, सास फालिहाल्छु)
+कती ठुलो चिज के यो &apos;दुब्लो हुनु&apos; भनेको । फेरी जो मोटो छ, जोस्ले केहि खान भन्दा अगाडी दश चोटी सोच्छ कि यो खायो भने मेरो बोसो कतिले बड्छ, अनि जो दिन रात कसरी दुब्लो हुने भन्ने बारे मात्र सोच्च, तेही मान्छे सहानुभुती दिँदै भन्छ, &amp;quot;ओहो, कती दुब्लो के तिमी, अलि धेरै खाने गर न ।&amp;quot;(अनुहारमा असन्तुस्टी छाउँछ)&lt;/p&gt;
+&lt;p&gt;मलाई जाडो महिना निकै मन पर्छ । गर्मी नहुने र पसिना न आउने भएर मात्र हैन, ज्याकेट लगाउन पाइने भएर नि हो । अनि त्यो ज्याकेटले चिसो मात्र छेक्दैन, गर्मी महिना भरी सुनिने नचाहिने आवाज हरु पनि छेक्छ । कसैको &amp;quot;कती दुब्लो!!&amp;quot;, &amp;quot;अली धेरै खाउ के!&amp;quot;, &amp;quot;सुकेछौ त&amp;quot;, &amp;quot;gym जोइन गर न&amp;quot;, &amp;quot;पढाइ सकियो त, अब के ले खायो ? ?&amp;quot; जस्ता कुरा हरु सुन्नै पर्दैन । के गर्नु, गर्मी मा ज्याकेट लगाएर बस्न नसकिने! घरी घरी त हिमालतिर गएर बसम् झैँ हुन्छ ।&lt;/p&gt;
+&lt;p&gt;अझ पारा त तेतिबेला तात्छ जब अर्काथरी आएर भन्छन् &amp;quot;ब्या गर्ने बेला भैसक्यो, अब त मोटाउन पर्‍यो नि!&amp;quot; पारा ताते पनि एकछिन त झस्किन्छु पनि, कतै छोरी माग्न जाँदा भिटामिन र घिउ पो दिएर पठाउँछन कि भनेर ।&lt;/p&gt;
+&lt;p&gt;(लामो सुस्केरा फाल्दै) गाह्रो छ ।&lt;/p&gt;
+&lt;p&gt;(मुस्कुराउँदै)
+यहाँँ सजिलो कसलाई छ र ?
+काग कराउँदै गर्छ, पीना सुक्दै गर्छ । अरु किचकिच गर्दै गर्छन्, म मेरो सेक्सी जिरो फिगर भको बडी फ्ल्न्ट गर्दै हिन्छु ।&lt;/p&gt;
+&lt;p&gt;(तेइ पनि रिप्लाई आयो कि भनेर फेरी ल्यापटप खोल्छु :प )
+फुस्सा!&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Window</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/window.html"/>
+    <id>https://bewakes.com/posts/window.html</id>
+    <published>2018-06-27T00:00:00Z</published>
+    <updated>2018-06-27T00:00:00Z</updated>
+    <category term="random"/>
+    <summary>As usual, I am sitting by the window looking at the beautiful, white dove. It is the most beautiful thing I&apos;ve ever seen. I like the bird. And that&apos;s why I love the window so much.</summary>
+    <content type="html">&lt;p&gt;As usual, I am sitting by the window looking at the beautiful, white dove. It is the most beautiful thing I&apos;ve ever seen. I like the bird. And that&apos;s why I love the window so much.&lt;/p&gt;
+&lt;p&gt;Not a day passes by without me looking through it. The first and the last thing I see and the only thing I care to see is the dove and it&apos;s nest. Blue sky, clouds, and any other thing existing and can be seen, are just irrelevant through that window.&lt;/p&gt;
+&lt;p&gt;I don&apos;t even notice the door, which is waiting since long to be opened by me. I could open the door, make it happy and go up to that tree. But what if the dove flies away? I would have nowhere to go because I wouldn&apos;t be seeing it again through the window.&lt;/p&gt;
+&lt;p&gt;But then, maybe the blue sky, clouds and every other things would seem beautiful once more.&lt;/p&gt;
+&lt;p&gt;Maybe I would be opening the door again.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Remembering Physics Olympiad 2012</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/remembering-physics-olympiad-2012.html"/>
+    <id>https://bewakes.com/posts/remembering-physics-olympiad-2012.html</id>
+    <published>2018-03-14T00:00:00Z</published>
+    <updated>2018-03-14T00:00:00Z</updated>
+    <category term="experience"/>
+    <category term="life"/>
+    <summary>The International Contest had been my dream. But at that moment, I felt almost uneligible even for the regional contest.</summary>
+    <content type="html">&lt;blockquote&gt;
+&lt;p&gt;The International Contest had been my dream. But at that moment, I felt almost uneligible even for the regional contest.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;I got to know about the Physics Olympiad when I was in grade 12. When I heard about it, it had a really great impression and strong impact upon me. One of our senior brothers had got an Honorable Mention in the International Physics Olympaid(2011) and that paved his path into MIT. The news touched me so much that the brother became my role model and International Physics Olympaid, my dream. Like &apos;Love at the First Sight&apos;, it was &apos;Dream at the First Hearing&apos;.&lt;/p&gt;
+&lt;p&gt;There&apos;s this contest which is held every year. The International Physics Olympiad(IPhO). Students upto High School can take part in it. I don&apos;t know which countries can&apos;t, but Nepal can.
+In Nepal, it works like this. We have Nepal Physics Society which conducts Nepal Physics Olympiad(NePhO) every year, to select 5 students who can then take part in the international contest. But before the NePhO around 20 students are selected from various regional physics contests under Nepal Physics Society.&lt;/p&gt;
+&lt;p&gt;Back to the story.&lt;/p&gt;
+&lt;p&gt;Just like a lover goes after his/her love, I started chasing my dream. That means I started spending times in library instead of college playground. And almost all the time spent in library, it used to be studying physics. I remember a book named &amp;quot;ABC of Physics&amp;quot; which used to have good concepts and challenging problems/solutions. Chasing dream felt so great.&lt;/p&gt;
+&lt;p&gt;Now that almost all of our friends knew about the contest, and our physics teacher had also mentioned about it, &apos;physics ehthusiast&apos; group was formed. Not a formal group, but we used to go to the library, read and discuss physics. It was fun. Time passed by and, at around March that year(2011) we got a notice from our Physics Sir that regional exam was going to be held soon. We were all excited, but quite nervous as well.&lt;/p&gt;
+&lt;p&gt;I continued studying University Physics. Let me tell you, University Physics is a huge book. Perhaps it weighed more than me then.&lt;/p&gt;
+&lt;p&gt;The regional exam was in Birendra Campus, Bharatpur, Chitwan. I, along with a couple of other friends went there for the exam. There were other guys, brilliant and excited. As I heard them talking about how much they had practiced the questions, the old questions and the questions from the actual contests in the past as well, I was getting quite nervous and frustrated. I hadn&apos;t even looked into a single question from the past, nor from any other contests. I had only studied University Physics and some bits of ABC of Physics. No questions solving practiced, not even thought about the past questions.&lt;/p&gt;
+&lt;p&gt;The International Contest had been my dream. But at that moment, I felt almost uneligible even for the regional contest.&lt;/p&gt;
+&lt;p&gt;But dreams are dreams. You have to get it. Try or die.&lt;/p&gt;
+&lt;p&gt;So, I went to a place far from those guys where I couldn&apos;t hear them. Felt a bit better. At the very least, I have studied University Physics.&lt;/p&gt;
+&lt;p&gt;Past Questions? I&apos;ll deal with the present ones.&lt;/p&gt;
+&lt;p&gt;Practices? Legends practice directly in exam hall.&lt;/p&gt;
+&lt;p&gt;Just kidding! I was still afraid because I hadn&apos;t done much practice.&lt;/p&gt;
+&lt;p&gt;As soon as the question papers were distributed in the exam hall, everyone was silent. Not only because it was exam hall but because the questions were way tougher than we used to have in our physics tests in college. Soon we were all biting pens and scratching our heads.&lt;/p&gt;
+&lt;p&gt;After a quite nice period of struggling and scratching of head, I finally managed to attempt a question. I calculated the answer. And that made me derive my confidence. Soon I was attempting other questions, one after another. I don&apos;t know if my solutions were correct, but I did them. No exam had been so fun. Non-stop thinkings and logics, mathematics and physics. What a satisfying exam!!&lt;/p&gt;
+&lt;p&gt;The exam was over, results were not out yet and things were getting normal. Then one day, while I was in the examination hall for our test exam in college, one of our physics teacher came and announced that I had been selected among the top 20 students from regional contests from all over Nepal.&lt;/p&gt;
+&lt;p&gt;Oh. My. God!!&lt;/p&gt;
+&lt;p&gt;I was like this:&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://media.giphy.com/media/cADZZzv8ZgpkQ/giphy.gif&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;So happy that I almost dropped the test examination. And you know, only two had been selected from Chitwan. The other friend was from Orchid College.&lt;/p&gt;
+&lt;p&gt;Then I thought I need to buy University Physics of my own. A couple of days later I went to Kathmandu with my father to buy the book. Happiness was in the air.&lt;/p&gt;
+&lt;p&gt;Okay, FAST FORWARD... I took my Higher Secondary(+2) exam and came to Kathmandu, to prepare for Engineering Entrance Examination(I wanted to be a Computer Engineer, which I am now).&lt;/p&gt;
+&lt;p&gt;The 20 students, who had been selected from regional contests, are given training and coaching by Nepal Physics Society to prepare them for NePhO. I never missed a day in the training. Great physics professors used to teach us. We felt very previleged and lucky to be their students for that short period of time. I used to go to my entrance preparation classes as well. But my focus was on IPhO.&lt;/p&gt;
+&lt;p&gt;And finally, NePhO had arrived. Now, among the 20, only 5 were going to be selected for the International Contest(IPhO). Almost all of the 20 appeared. Needless to say, this exam would be way more difficult than the previous one. New concepts, and we even studied some of General Relativity(you know, Albert Einstein).&lt;/p&gt;
+&lt;p&gt;I attempted most of the questions, wrote as much as I could think. I did my best. I was not fully satisfied though. However, I had the feeling that I should be selected among the 5. A small voice from the core of my heart said so. Fingers Crossed.&lt;/p&gt;
+&lt;p&gt;Sadly enough, I did not get any calls from Nepal Physics Society saying I was selected, even after many days passed after the exam and the deadline for result had passed. Perhaps the voice was wrong. Perhaps I was not meant to pass the NePhO exam. Perhaps I was not be going to be one to represent my country. Time to move on son.&lt;/p&gt;
+&lt;p&gt;One day, I got a call. From Nepal Physics Society. The voice said, &amp;quot;Congratulations Bibek!! You have been selected among the 5 for IPhO.&amp;quot; Totally shocked, I was like:&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Is he calling the right Bibek?&lt;/em&gt;
+&lt;br/&gt;
+&lt;em&gt;Is even my name Bibek?&lt;/em&gt;
+&lt;br/&gt;
+&lt;em&gt;Am I even breathing? Even alive?&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Don&apos;t ask me how happy I was. It felt like the universe was created for that very phone call. Boundless happiness.&lt;/p&gt;
+&lt;p&gt;Then, five of us were given next level of trainings. We were taught how to use equipments in lab. Even newer concepts. The host for the IPhO was Estonia, a country in Northern Europe, close to Russia. We would be in Estonia in around a month or two, competing with the brilliants from all over the world, swaggering the most unique flag in the world, the sun and the moon. Long live Nepal.&lt;/p&gt;
+&lt;p&gt;And you know what was the most exciting part?
+&amp;quot;Estonia is called the land of beautiful ladies&amp;quot;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://i.pinimg.com/564x/e6/bb/e0/e6bbe0c0834cb6788a9a537b2f16fa74.jpg&quot; alt=&quot;&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;Afterwards, my days were more devoted to preparing for IPhO than for engineering. I knew I had to get into engineering too, but I couldn&apos;t miss this once in a lifetime opportunity and partial achievement as well. I was quite hopeful that I would pass the Entrance with what I&apos;d been preparing till then.&lt;/p&gt;
+&lt;p&gt;We were having fun time together. Physics study, preparation, looking at the Contest&apos;s Schedule and getting excited, and talking about those beautiful ladies soon to be seen. We would also dream about the gold/silver medals, honorary mentions, MIT, Harvard and so on. We would also discuss how talented the Chinese and Russian kids are in Physics and how they always receive gold medals. We talked about the bitter truth, how we are way backward than thay are, especially in Physics and Mathematics.&lt;/p&gt;
+&lt;p&gt;The day was nearing by and it was then high time we perpared other things like visa, collecting funds and other management things. We could not see anyone of the Physics Society mention about such things seriously. One of the teachers seemed to be active, but with him alone, things were not progressing. We had already got our passports made. I had stood in queue for eight straight hours to get my passport.&lt;/p&gt;
+&lt;p&gt;We had started to feel cold inside. It seemed like we might not be able to attend the contest. Nothing was in our hands. We could bear majority of our expenses, but that would not mean anything unless we had visa and had properly registered in the contest. The Physics Society was in charge of this. But somehow, they were not able to do it. And, to be honest, we didn&apos;t find them too serious this time. This had been the first time nobody from the society was so active about the issue. We used to roam here and there, one office to another, TU(Tribhuwan University) Kirtipur to Physics Society office near Ghantaghar, sometimes to Embassy. Engineering and Medical Entrance Preparations had long been forgotten.&lt;/p&gt;
+&lt;p&gt;Just a couple of days for the event now. We had somehow managed to register for the event because one of the physics professor was in Estonia that time. But Visa and funding, we had not progressed at all. No member from Physics Society was taking the lead actively. We even used to have loud arguements with some of the members. They used to say &amp;quot;We are trying&amp;quot;. We didn&apos;t even know what was causing the issue.&lt;/p&gt;
+&lt;p&gt;When just about two days left, we little five were not alone. Our parents joined us in the quest. We used to go together to Physiics Society, talk with the members, go to the embassy. Afterall, dreams are dreams. And hopes never die. We used to have long discussions. One reason showed to us was lack of funds. But every year, five students were representing Nepal in IPhO.&lt;/p&gt;
+&lt;p&gt;With all those hassles about getting visa, talking to Embassy, trying to collect funds and so on for quite a long, we now had a single day left. We were still hoping with every bit of our heart that if embassy would understand our situation and we could get visa, we could still attend the contest. Waiting outside the Embassy while a couple of the Physics Society&apos;s members were inside, we could see some despair and some faint hope in each other&apos;s face. We couldn&apos;t even smile. In fact, we didn&apos;t feel like smiling.&lt;/p&gt;
+&lt;p&gt;Well, this story has a sad ending. We could not go. Life is not always sugar and honey.&lt;/p&gt;
+&lt;p&gt;We could not go. And I don&apos;t know what made things wrong. I just think that Nepal Physics Society could have felt more responsible. Maybe they had their own reasons. God knows. But we could not go.&lt;/p&gt;
+&lt;p&gt;The Estonian ladies could not see us.&lt;/p&gt;
+&lt;p&gt;I couldn&apos;t get into MIT, Harvarad or Princeton. But I had my greatest moments in Pulchowk Engineering Campus. I really mean it. I am a computer engineer now, a proud and a happy one. I had fallen in love with computers since I was in grade 2. Now I spend almost all my time doing what I love, Programming and studying Mathematics.&lt;/p&gt;
+&lt;p&gt;There is always some way for us to do what we love.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Decoration with Decorators(Python)</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/decoration-in-python.html"/>
+    <id>https://bewakes.com/posts/decoration-in-python.html</id>
+    <published>2018-03-12T00:00:00Z</published>
+    <updated>2018-03-12T00:00:00Z</updated>
+    <category term="programming"/>
+    <category term="python"/>
+    <summary>Decorators let us decorate and make things beautiful. So does python. It lets us decorate functions and classes. Let&apos;s see how.</summary>
+    <content type="html">&lt;p&gt;Decorators let us decorate and make things beautiful. So does python. It lets us decorate functions and classes. Let&apos;s see how.&lt;/p&gt;
+&lt;h3 id=&quot;functions-are-first-class-citizens&quot;&gt;Functions are &apos;first class citizens&apos;&lt;a class=&quot;heading-anchor&quot; href=&quot;#functions-are-first-class-citizens&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;First class citizens is just a fancy name for things in a computer program that can be treated as &apos;values&apos;, assigned to, passed around functions, returned from function and so on. The easiest and the most basic first class citizen that we can think of in python is an integer. Consider 5, which is an integer and can be assigned to variables, sent to functions or returned from functions.&lt;/p&gt;
+&lt;p&gt;To understand why functions are first class citizens, let&apos;s create some functions:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;def add(x, y):
+    return x + y
+
+def subtract(x, y):
+    return x - y
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;I know, I know. There&apos;s nothing new with them. Everybody knows how to define functions. Let&apos;s define another function:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;def apply(function, x, y):
+    return function(x, y)
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Now this is something. With the apply function, we can do things like:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;apply(add, 3, 4)
+# &amp;gt;&amp;gt;&amp;gt; 7
+apply(subtract, 2018, 1994)
+# &amp;gt;&amp;gt;&amp;gt; 24
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;See, we&apos;ve passed our functions add and subtract to the function apply just like we&apos;ve passed in 3, 4 and 2018, 1994. One reason why functions are first class citizens.&lt;/p&gt;
+&lt;p&gt;Let&apos;s write some more functions.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;def get_function(name):
+    if name == &apos;add&apos;:
+        return add
+    elif name == &apos;subtract&apos;:
+        return subtract
+    elif name == &apos;multiply&apos;:
+        f = lambda x, y: x*y
+        # Congratulations! we&apos;ve just assigned a function(lambda) to a value(f)
+        # The lambda expression is equivalent to:
+        # def f(x, y)
+        #  return x*y
+        # The values before &apos;:&apos; are arguments and after &apos;:&apos; is the return value.
+        return f
+    elif name == &apos;divide&apos;:
+        def divide(x, y):  # Yes, we can define a function inside a function.
+            return x/y
+        # However, we can&apos;t call &apos;divide&apos; outside &apos;get_function&apos;, but we can return &apos;divide&apos;. Of course!!
+        return divide
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Contratulations!! we&apos;ve returned function from a function. Next reason why functions are first class citizens. Why not see it in action?&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;add_function = get_function(&apos;add&apos;)
+add_function(5, 6)
+# &amp;gt;&amp;gt;&amp;gt; 11
+get_function(&apos;subtract&apos;)(3, 4)
+# This evaluates to: subtract(3, 4)
+# &amp;gt;&amp;gt;&amp;gt; -1
+get_function(&apos;multiply&apos;)(8, 11)
+# &amp;gt;&amp;gt;&amp;gt; 88
+&lt;/code&gt;&lt;/pre&gt;
+&lt;h3 id=&quot;decorators&quot;&gt;Decorators&lt;a class=&quot;heading-anchor&quot; href=&quot;#decorators&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Decorators are functions, which return another function. It often happens in python that we want to add some common but extra functionality to python functions. Let&apos;s say we want to print how long a function took to execute. We can do this:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;def my_function_to_be_tracked(value):
+    print(&apos;The value passed is {}&apos;.format(value))
+
+# code to track time for our function
+import time
+start = time.time()
+my_function_to_be_tracked(&amp;quot;hello there&amp;quot;)
+end = time.time()
+print(&amp;quot;elapsed time: &amp;quot;, start - end)
+# &amp;gt;&amp;gt;&amp;gt; hello there
+# &amp;gt;&amp;gt;&amp;gt; elapsed time: 123.33 ms
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Yukk!! It works, but I am not going to write this mess for every function I am going to time track.&lt;/p&gt;
+&lt;p&gt;A better approach would be:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;def tracker(func_to_be_tracked):
+    def wrapper(value):
+        start = time.time()
+        function_to_be_tracked(value)
+        end = time.time()
+        print(&amp;quot;elapsed time: &amp;quot;, start - end, &amp;quot;ms&amp;quot;)
+    return wrapper
+
+# now we can do this
+tracked_func = tracker(my_function_to_be_tracked)
+tracked_func(&amp;quot;hello there&amp;quot;)  # This works!!
+# &amp;gt;&amp;gt;&amp;gt; hello there
+# &amp;gt;&amp;gt;&amp;gt; elapsed time: 123.33 ms
+another_tracked_function = tracker(another_function_with_single_arg)  # This works like charm as well.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Quite clean, right? Python lets even cleaner code:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;@tracker  # this is actually decorator syntax
+def my_function_to_be_tracked(value):
+    print(&apos;The value passed is {}&apos;.format(value))
+
+# it will be equivalent to
+my_function_to_be_tracked = tracker(my_function_to_be_tracked)
+# and we can now call it as
+my_function_to_be_tracked(&apos;hello&apos;)
+# &amp;gt;&amp;gt;&amp;gt; hello
+# &amp;gt;&amp;gt;&amp;gt; elapsed time: 123.11 ms
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;That&apos;s all about decorators. Just a syntactic sugar to the wrapper function and renaming the returned function to the wrapped function&apos;s name.
+However, the tracker wrapper can wrap only the functions with single argument. It is because the wrapper function inside takes only single parameter. We can generalize this to function taking any parameters using the sweet python constructs *args and **kwargs as:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;def tracker(func_to_be_tracked):
+    def wrapper(*args, **kwargs):
+        start = time.time()
+        function_to_be_tracked(*args, **kwargs)
+        end = time.time()
+        print(&amp;quot;elapsed time: &amp;quot;, start - end, &amp;quot;ms&amp;quot;)
+    return wrapper
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Cool!! Now we&apos;re ready to write codes with decorators. I&apos;ll write about decorators taking arguments next time.
+Till then, keep decorating !!&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;This article is inspired by &lt;a href=&quot;https://realpython.com/blog/python/primer-on-python-decorators/&quot;&gt;this article&lt;/a&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Divisibility test for 9: How and why is it so?</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/divisibility-test-for-9.html"/>
+    <id>https://bewakes.com/posts/divisibility-test-for-9.html</id>
+    <published>2017-10-31T00:00:00Z</published>
+    <updated>2017-10-31T00:00:00Z</updated>
+    <category term="math"/>
+    <summary>We have studied in our 4th or 5th grade that that if the sum of the digits of a number is divisible by 9 then the number is divisible by nine.</summary>
+    <content type="html">&lt;p&gt;We have studied in our 4th or 5th grade that that if the sum of the digits of a number is divisible by 9 then the number is divisible by nine.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;For example:&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;72 is divisible by 9 because, $7 + 2 = 9$ which is divisible by 9.&lt;/p&gt;
+&lt;p&gt;198 is divisible by 9 because, $1 + 9 + 8 = 18$ which is divisible by 9.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Now, why is it so??&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Any number can be written terms powers of 10:&lt;/p&gt;
+&lt;p&gt;$1234 = 1 \times 1000 + 2 \times 100 + 3 \times 10 + 4 \times 1$&lt;/p&gt;
+&lt;p&gt;$32 = 3 \times 10 + 2 \times 1$&lt;/p&gt;
+&lt;p&gt;In similar fashion, any number can be written as,&lt;/p&gt;
+&lt;p&gt;$$n = a_1 \times 1 + a_2 \times 10 + a_3 \times 100 + \ldots$$&lt;/p&gt;
+&lt;p&gt;And,&lt;/p&gt;
+&lt;p&gt;$100 = 99 + 1$, and so on.&lt;/p&gt;
+&lt;p&gt;So,&lt;/p&gt;
+&lt;p&gt;$$n = a_1 \times (0 + 1) + a_2 \times (9 + 1) + a_3 \times (99 + 1) \ldots$$&lt;/p&gt;
+&lt;p&gt;Separating the sums (using associativity),&lt;/p&gt;
+&lt;p&gt;$$n = (a_1 \times 0 + a_2 \times 9 + a_3 \times 99 + \ldots) + (a_1 \times 1 + a_2 \times 1 + a_3 \times 1 + \ldots)$$&lt;/p&gt;
+&lt;p&gt;$$n = 9 \times (a_1 \times 0 + a_2 \times 1 + a_3 \times 11 + \ldots) + (a_1 + a_2 + a_3 + \ldots)$$&lt;/p&gt;
+&lt;p&gt;$$n = 9 \times X + \text{Sum of digits}$$&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Now comes the reason.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;If $n$ is divisible by 9, the right hand side should also be divisible by 9. It is obvious that $9 \times X$ is divisible by 9. And thus, $\text{Sum of digits}$ is forced to be divisible by 9.&lt;/p&gt;
+&lt;p&gt;That&apos;s where divisibility test for 9 came from.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>A letter to my future wife/girlfriend</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/a-letter-to-my-future-wife-girlfriend.html"/>
+    <id>https://bewakes.com/posts/a-letter-to-my-future-wife-girlfriend.html</id>
+    <published>2017-08-19T00:00:00Z</published>
+    <updated>2017-08-19T00:00:00Z</updated>
+    <category term="humor"/>
+    <category term="love"/>
+    <summary>Dear Lady,</summary>
+    <content type="html">&lt;p&gt;Dear Lady,&lt;/p&gt;
+&lt;p&gt;With the good graces of Lord Pashupatinath, I am safe, sound and healthy here. And I hope that you are also good, sound and happy wherever you are. However, there is still a very very little chance that you are not even born yet. As you know, love sees/says no age and it might take a very long time before a boy like me falls in love ;).&lt;/p&gt;
+&lt;h3 id=&quot;intro&quot;&gt;Intro&lt;a class=&quot;heading-anchor&quot; href=&quot;#intro&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;I don’t know you yet, but let me introduce myself in brief. Name is Bibek. I love my surname ‘Pandey’ which you’ll inherit when time comes. I am a Computer Engineer by profession, but I love to say I am just a ‘programmer’. I love mathematics, and I think I’ll go with it for my further studies. I am a simple ‘boy’ struggling through his way to becoming a ‘man’.&lt;/p&gt;
+&lt;p&gt;Academic introductions are boring, no more deep talks. Let me describe how I look(now excited!! aren’t you?).&lt;/p&gt;
+&lt;p&gt;There is no need to be excited though. I don’t have that much of dimensions, but trust me, your eyes won’t hurt. I have an almost fair complexion, if that’s going to console you a little. I have black hair, black mustache and beards which you will be able to see and play with if we meet not very late(or they’ll grow grey, which is not much fun I guess). My eyes are black too, which I can wink very well and my eybrows not very thick which I’ve mastered twitching.&lt;/p&gt;
+&lt;p&gt;Okay, by this point, you’ve perhaps figured out that, summing up, I am quite a ‘hot’ guy. ;) Lucky girl!&lt;/p&gt;
+&lt;h3 id=&quot;my-habits&quot;&gt;My habits&lt;a class=&quot;heading-anchor&quot; href=&quot;#my-habits&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;I (try to) wake up early in the morning. I make my bed and take shower every morning. Yes, I brush my teeth twice, daily. And I love and do exercises, though nothing such is reflected in my dimensions. But I am way stronger than I look(good for you). I don&apos;t drink much; only with my friends very occassionally. I love beer. I don’t smoke. I can’t be lazy however hard I try.&lt;/p&gt;
+&lt;p&gt;I love laughters and humors. I don’t listen to serious songs and too slow music. And I rarely dive into lyrics. I sing and dance, only when I’m full of beer. Other times, I am a very good listener and an observer. I am a kind person, but there are some rules and believes which I can’t compromise, so I might seem rude and stubborn(which I am). But you’ll be much more than okay, that I promise.&lt;/p&gt;
+&lt;p&gt;Hope you are not dozing by now. I think I’ve said too much about me. I’ll keep some for the times after we meet.&lt;/p&gt;
+&lt;h3 id=&quot;my-expectations&quot;&gt;My Expectations&lt;a class=&quot;heading-anchor&quot; href=&quot;#my-expectations&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;My dear lady, now it’s time that I mention what I expect of you. Don’t worry, there are not much; you don’t require as much qualities as I have.
+I hope you are a funny girl with a smile on your face almost all the time. I want to LOL on your jokes and humors. I’ll make you LOL as well, we’ll LOL and LOL together, till we ROFL. Laughter is of very high priority to me.&lt;/p&gt;
+&lt;p&gt;I have imagined you to be an independent hardworking girl who is sure about what she wants in life, no matter how simple the thing is. How much or what you’ve studied won’t matter. And I hope you are not too much into your looks. You’ll be mine and that’ll all matter.&lt;/p&gt;
+&lt;p&gt;I expect you to be plain, simple and clear. Please don’t expect me to ‘automagically’ understand what you’ve been thinking or wanting. I know we need to understand each other but I really find such things magical and beyond my capacity. And please, don’t try to test me or my love. I have no words how bad that would make me feel.&lt;/p&gt;
+&lt;h3 id=&quot;your-looks&quot;&gt;Your Looks&lt;a class=&quot;heading-anchor&quot; href=&quot;#your-looks&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Not very high expectations. Assuming above expectations are met(means we have dated for a while and I will be proposing you), I wish you will be not less than ‘okay’; ‘okayer’ and ‘okayest’ will work as well. Assuming above expectations are not met(means I could not find you and my parents will have to do it), I expect you to be at least ‘okayer’. In either of the cases, I really hope you will be slim; I need to be able to lift you and move you around, you know.&lt;/p&gt;
+&lt;p&gt;These are my only expectations from you. Bonus features will be fine. And yes, you don’t need to be a better cook. That I am. It will be great if you have a habit of ‘early to bed and early to rise’(we could go jogging together).&lt;/p&gt;
+&lt;p&gt;So, finally, if we ever get married, we will then create a history( along with one little ‘Pandey’ and one little ‘Pandeyi’).&lt;/p&gt;
+&lt;p&gt;Okay, this much for now. I’ll keep writing to you. Miss me!!&lt;/p&gt;
+&lt;p&gt;With some hopes,
+&lt;br/&gt;
+Your Sincerely,
+&lt;br/&gt;
+Bibek Pandey.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>That day I went to another exam center</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/i-went-to-another-exam-center.html"/>
+    <id>https://bewakes.com/posts/i-went-to-another-exam-center.html</id>
+    <published>2017-08-14T00:00:00Z</published>
+    <updated>2017-08-14T00:00:00Z</updated>
+    <category term="life"/>
+    <category term="experience"/>
+    <summary>Not by choice!</summary>
+    <content type="html">&lt;p&gt;Not by choice!&lt;/p&gt;
+&lt;p&gt;It was my cerebrum messing with me, which it still does every now and then.&lt;/p&gt;
+&lt;p&gt;5 years ago, it was the time when I was appearing the second IOE Entrance Examination. I am from the lucky batch who got chance to take Entrance Examination twice. Twice, because some &amp;quot;great&amp;quot; and &amp;quot;brave&amp;quot; people had leaked question paper of the first entrance exam.&lt;/p&gt;
+&lt;p&gt;Now into the real event.&lt;/p&gt;
+&lt;p&gt;After having some sleepless nights(I am insomniac sometimes) and re-preparations after the first exam, on the day of second exam, I collected my admit card, pen, pencil, calculator and went to the examination centre in Dhapakhel.&lt;/p&gt;
+&lt;p&gt;A bit nervous, a bit excited and a bit happy(because I would be free from preparations that day), I reached the exam centre which was Kantipur Engineering College, a beautiful place. I met my friends, excited and happy. We had some talks about how we were quite nervous and excited and how we had prepared for that exam.&lt;/p&gt;
+&lt;p&gt;Afterwards, 10 minutes to exam, we went to check our room and seat numbers. I checked for my admit number 2963. My eyes scanned the list on the wall from top to bottom. But I could not find my admit number.&lt;/p&gt;
+&lt;p&gt;I was cool, and was thinking that the number must be in another list. So I went for another list. I scanned it from top to bottom and from bottom to top. I really could not find my number.&lt;/p&gt;
+&lt;p&gt;I started feeling a bit cold. I took out my admit card to check for my admit number.&lt;/p&gt;
+&lt;p&gt;Holy Shit !! The number in my admit card was 2693 !!&lt;/p&gt;
+&lt;p&gt;I was never so much shocked before in my life. My friends said that the center for number 2693 was Himalayan College of Engineering, Chyasal.&lt;/p&gt;
+&lt;p&gt;I could have run. But I did not run. Because I knew it was far and I did not have any idea where exactly it lies and how exactly I would reach there.&lt;/p&gt;
+&lt;p&gt;I could have caught a bus, taxi, tempo, aeroplane, or even a rocket!! There were none around.&lt;/p&gt;
+&lt;p&gt;And I stood there, completely panicked and hopeless. There was hardly 10 minutes before the exam would begin.&lt;/p&gt;
+&lt;p&gt;Suddenly I came to picture my future(I had planned to become a Computer Engineer). And literally, I pictured it black. The future that I had been dreaming seemed completely dark and black that moment. I got a feeling about what people meant when &amp;quot;somebody&apos;s future is dark&amp;quot;.&lt;/p&gt;
+&lt;p&gt;Then I remembered my father. All these years, my parents worked tirelessly so that I could study well the subject of my choice. I was heart broken.&lt;/p&gt;
+&lt;p&gt;Not knowing how to go to my &amp;quot;actual exam centre&amp;quot; but knowing about the clock which was saying &amp;quot;Oh little boy, there are just a couple of minutes left for the exam to begin!!&amp;quot;, I was standing there with short but heavy breaths, while other had already been seated in their exam halls.&lt;/p&gt;
+&lt;p&gt;But I controlled myself. I looked around, panting a little less.&lt;/p&gt;
+&lt;p&gt;I saw some people in a nearby tea shop(I actually don&apos;t remember what the shop was). I went near a man, and asked him &amp;quot;Dai, I am on the wrong centre. The examination is starting in very short time and my actual centre is in Chyasal, which I don&apos;t know how to reach and there is nothing around that can take me there. Can you please help me get there?&amp;quot;.&lt;/p&gt;
+&lt;p&gt;There are good people in this Earth. Without any questions and queries, he replied &amp;quot;Sure Bhai. I don&apos;t exactly know where it is, but I&apos;ll take you there.&amp;quot;&lt;/p&gt;
+&lt;p&gt;My happiness had no bounds. That was the first time in a while when I inhaled a good amount of air. All those darkness started to fade out.&lt;/p&gt;
+&lt;p&gt;He quickly started his bike, and I quickly got onto it. Within some seconds, we were rocketing in the streets. On the way, he asked me questions. I don&apos;t remember what things exactly he asked me( obviously because, had I a good memory I would not be on his bike). But I do remember him asking my name, home and about the preparation. He told me he was also an engineering student in third year. And he also told me not to worry, that I would do well in the exam, and that we would reach there in time. I was relieved by those words.&lt;/p&gt;
+&lt;p&gt;So, after querying some people and making some guesses, we reached Himalayan College of Engineering after around 20-25 minutes. I got off the bike, thanked him so much. He smiled and said, &amp;quot;I am also an engineering student, I understand a to-be-engineer&apos;s sorrow. All the very best Bhai.&amp;quot; Before running towards examination hall, I asked his name.&lt;/p&gt;
+&lt;p&gt;His name was &lt;strong&gt;Sailesh Dhakal&lt;/strong&gt;. No matter how bad my memory is, there was no chance I could forget that name.&lt;/p&gt;
+&lt;p&gt;So he went back, and I went running towards hall. I don&apos;t remember which floor it was, but I had to climb stairs. I met some teachers on my way whom I asked where my room was. They, instead of not letting me through, told me &amp;quot;It is not much late, about 25 minutes have passed. You can go and do it well. Your room is that way Babu.&amp;quot;&lt;/p&gt;
+&lt;p&gt;By this time, my future had already started brightening up, at least in my thoughts.&lt;/p&gt;
+&lt;p&gt;I went into my exam hall and looking at the expressions of the students, I guessed they too hadn&apos;t done much of the paper. The questions were perhaps harder. But who cares!! I was finally on the examination hall.&lt;/p&gt;
+&lt;p&gt;I sat, and started solving. The questions were indeed harder than the first examination. Taking deep breaths and being happy about being &amp;quot;rescued&amp;quot;, I attemped all the questions.
+Somehow the middle 69 of my actual admit number 2693 was replaced by 96 resulting in &lt;strong&gt;2963&lt;/strong&gt;. This is where I blame my cerebrum. Mathematics says, 2963 is greater than &lt;strong&gt;2693&lt;/strong&gt;. Not much greater but in my case, it was great enough to change the examination centre.&lt;/p&gt;
+&lt;p&gt;And yes, I am now a computer engineer who is, was and will be very very grateful to Sailesh Dai for what he did for me.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Do you still write &apos;for loops&apos; and &apos;if elses&apos;?</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/do-you-still-write-for-loops.html"/>
+    <id>https://bewakes.com/posts/do-you-still-write-for-loops.html</id>
+    <published>2017-08-10T00:00:00Z</published>
+    <updated>2017-08-10T00:00:00Z</updated>
+    <category term="life"/>
+    <category term="programming"/>
+    <category term="random"/>
+    <summary>&quot;Bibek, do you sometimes write for loops and if else conditions in your office?&quot;, asks my friend, who has been writing computer programs for a while now.</summary>
+    <content type="html">&lt;p&gt;&amp;quot;Bibek, do you sometimes write for loops and if else conditions in your office?&amp;quot;, asks my friend, who has been writing computer programs for a while now.&lt;/p&gt;
+&lt;p&gt;&amp;quot;Yes, that&apos;s all I do.. All the code consists of for loops, if-elses and variable assignments. Additions, subtractions, multiplications..&amp;quot;&lt;/p&gt;
+&lt;p&gt;With his eyes wide open, he questions me again, &amp;quot;The same for and if statements that I use?&amp;quot;&lt;/p&gt;
+&lt;p&gt;&amp;quot;And, just like a = 1 or a= b+5 that I wrote in my last program??&amp;quot;, comes another query before I had even answered the previous one.&lt;/p&gt;
+&lt;p&gt;&amp;quot;OF COURSE!!&amp;quot; I say with a smile.&lt;/p&gt;
+&lt;p&gt;Then there was a strange look in his face, confused, eyebrows displaced downwards from their usual position. Perhaps he was thinking,&lt;/p&gt;
+&lt;p&gt;&amp;quot;I thought programmers did awesome things. I might be so wrong about them.&amp;quot;&lt;/p&gt;
+&lt;p&gt;Or maybe, he still thinks programmers are awesome(good for me!!), but there really was a perplexed look in his face.&lt;/p&gt;
+&lt;p&gt;Programmers do not do extra ordinary things(at least I don&apos;t do). And you don&apos;t need any extra-terrestrial knowledge to be one. Just use your brain and logical powers that your brain gives you, and you are set to go.&lt;/p&gt;
+&lt;p&gt;But, I think programmers are God; in a sense that, with their fingers and a computer to bang on, they have their own universe to create, explore, modify and experiment on.&lt;/p&gt;
+&lt;p&gt;Of course, being a good programmer takes time and experience. But you&apos;ll eventually get there. Just keep amusing yourself and the world with your sweet little &apos;if&apos;s and &apos;for&apos;s.&lt;/p&gt;
+&lt;p&gt;And that&apos;s what I&apos;ve been doing for last 5 years, amusing myself and never getting bored.. :D&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Bottomline&lt;/strong&gt;: Why be a human while you can be a GOD?? Cheers!!&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>What linking actually is</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/what-linking-actually-is.html"/>
+    <id>https://bewakes.com/posts/what-linking-actually-is.html</id>
+    <published>2017-07-27T00:00:00Z</published>
+    <updated>2017-07-27T00:00:00Z</updated>
+    <category term="computer-science"/>
+    <summary>program.. C program.. compiler.. gcc.. library.. object file.. linker.. linking.. linkinpark.. In the end.. it doesn&apos;t even matter.. and now, I&apos;ve become so numb..(cries)</summary>
+    <content type="html">&lt;p&gt;&lt;em&gt;program.. C program.. compiler.. gcc.. library.. object file.. linker.. linking.. linkinpark.. In the end.. it doesn&apos;t even matter.. and now, I&apos;ve become so numb..(cries)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;It&apos;s very easy to get carried away and frustrated while &apos;thinking&apos; about &apos;linking&apos;.
+&lt;br/&gt;
+NOTE: I am a great fan of LinkinPark.&lt;/p&gt;
+&lt;p&gt;If you have once been a beginner C programmer or are one now, then you must have once been confused by the concept of &apos;linking&apos; and &apos;compiling&apos;. &apos;Compiling&apos; does not bug as much as &apos;linking&apos; does(at least for me) because, simply speaking, it is a process of converting the code that we have written in high level languages into the code(binary) that the computer understands.&lt;/p&gt;
+&lt;h3 id=&quot;libraries&quot;&gt;Libraries&lt;a class=&quot;heading-anchor&quot; href=&quot;#libraries&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;It often happens that, for many programs that we write, some of the functionalities are common(like mathematical functions used during computational programs, graphics functionalities used during making games or user interfaces, etc). These common functionalities are also implemented as code, but we call them libraries which can be used by different people without having to rewrite themselves.&lt;/p&gt;
+&lt;h3 id=&quot;object-files&quot;&gt;Object files&lt;a class=&quot;heading-anchor&quot; href=&quot;#object-files&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;So, for libraries we just include and use them; rest is handled by compiler and linker. A library is available as an object file. An object file is a compiled file that contain the definition of library functions that we use in our programs.&lt;/p&gt;
+&lt;h3 id=&quot;linking&quot;&gt;Linking&lt;a class=&quot;heading-anchor&quot; href=&quot;#linking&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Now, when we compile our code, it is compiled by compiler to object file. The object file in our case has references to the library functions that we have used(of course, we have not written definitions for the library functions so there&apos;s no way the definitions are available in our object file). Thus, our program&apos;s object file contains void space(not literally, but you got the point..) to be filled by the definitions of library functions. The linker then fills in the void i.e. combines our object file and the object files of the library and finally an executable is created which is complete and can be run. Note that, linker is also a program like a compiler.&lt;/p&gt;
+&lt;p&gt;That&apos;s all that is happening between the time we write our code and finally run it.&lt;/p&gt;
+&lt;h3 id=&quot;some-more&quot;&gt;Some more..&lt;a class=&quot;heading-anchor&quot; href=&quot;#some-more&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;h4&gt;Static and dynamic linking&lt;/h4&gt;
+&lt;p&gt;I won&apos;t dwell into details about static and dynamic linking. In static linking, the library object file is merged with our object file into a single executable. The executable is fast and it does not require the presence of the library on the system where it is run. But the executable size is large. And also, if there are different programs using the library, same copy of library object is merged into all of the programs, which is quite redundant. The .a files in linux/unix and .lib files in windows are static libraries.&lt;/p&gt;
+&lt;p&gt;In dynamic linking, library object file is not merged with our object file. Instead, it is directly loaded into memory together with our object file and library function definition is referenced within the memory. This allows multiple programs to share the library and also keeps our executable file size smaller and upgrading of code easier. However, the library needs to be present wherever our executable file is moved. Dynamic linking is slower than static linking. Also, it can cause compatibility issues if versions do not match. The .so files in linux/unix and .dll in windows are dynamic libraries.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Well ordering Principle</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/well-ordering-principle.html"/>
+    <id>https://bewakes.com/posts/well-ordering-principle.html</id>
+    <published>2017-07-13T00:00:00Z</published>
+    <updated>2017-07-13T00:00:00Z</updated>
+    <category term="math"/>
+    <summary>&quot;Well Ordering Principle&quot; is a very simple concept. It just says,</summary>
+    <content type="html">&lt;p&gt;&amp;quot;Well Ordering Principle&amp;quot; is a very simple concept. It just says,&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Every non-empty subset of Natural Numbers is well ordered i.e. every such subset of Natural Numbers contains a least element.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;See, nothing could be more trivial. And if you are wondering is this even
+useful? Believe me, I did that the first time I heard about it and now I am its
+fan. Another trivial looking principle is Pigeonhole Principle which I won&apos;t
+talk in detail about here though. It says, If there are N holes and N+1
+pigeons then the pigeons cannot have a hole for each, two pigeons must share a single hole.&lt;/p&gt;
+&lt;p&gt;Now let&apos;s prove a theorem using well ordering principle.
+(Theorem) Let n be a positive integer such that n&amp;gt;1 then $n=p_1 p_2...p_k$ where all $p_i$s are prime numbers.&lt;/p&gt;
+&lt;h3 id=&quot;proof&quot;&gt;Proof&lt;a class=&quot;heading-anchor&quot; href=&quot;#proof&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Let S be a set of positive integers that cannot be written as product of
+primes. By the well ordering principle S has a least element, say a. Now, if
+the factors of a are a and 1 then a is a prime number and thus, this is a
+contradiction(since S consists of elements which don&apos;t have prime factors).&lt;/p&gt;
+&lt;p&gt;Next, if $a$ is not prime, let $a_1$ and $a_2$ are the factors of $a$. If both of them
+are prime then it again results in contradiction because $a$ can be written as
+product of primes.&lt;/p&gt;
+&lt;p&gt;Now, it is obvious $a_1&amp;lt;a$ and $a_2&amp;lt;a$. If either of $a_1$ or $a_2$ can
+not be written as product of primes then, either $a_1 \in S$ or $a_2 \in S$. But we already
+said that $a$ is the smallest element in $S$. So, $a_1$ and $a_2$ must be product of
+primes i.e. $a_1=p_1p_2...p_r$ and $a_2=q_1q_2...q_s$. Thus, $a=a_1.a_2=p_1...p_r.q_1...q_s$ which
+is a prime product.&lt;/p&gt;
+&lt;p&gt;This again created a contradiction that $a \in S$. Thus, it can
+be concluded that there is no positive integer &amp;gt; 1 that can not be written as
+prime products.&lt;/p&gt;
+&lt;p&gt;Well Ordering Principle is pretty cool, right?&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>First days as Computer Engineering Student</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/first-days-as-computer-engineering-student.html"/>
+    <id>https://bewakes.com/posts/first-days-as-computer-engineering-student.html</id>
+    <published>2017-06-08T00:00:00Z</published>
+    <updated>2017-06-08T00:00:00Z</updated>
+    <category term="life"/>
+    <summary>friends used to talk about using &apos;SDL&apos; and graphics, making games and stuffs, when I was just learning about &apos;for loops&apos; and &apos;if conditions&apos;</summary>
+    <content type="html">&lt;blockquote&gt;
+&lt;p&gt;friends used to talk about using &apos;SDL&apos; and graphics, making games and stuffs, when I was just learning about &apos;for loops&apos; and &apos;if conditions&apos;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;It was the first year of my engineering studies when I used to stay on my college&apos;s hostel with friends. I joined the college because I wanted to know about computers, my love since I was a little child. Those days were wonderful, but sometimes quite frustrating. Wonderful because I got to learn new concepts and ideas in computer programming. And frustrating because friends used to talk about using &apos;SDL&apos; and graphics, making games and stuffs, when I was just learning about &apos;for loops&apos; and &apos;if conditions&apos;. Of course, that was some initial days of first year.&lt;/p&gt;
+&lt;p&gt;No matter how much fun I used to have with friends and studying, I must say, initial days were quite hard for me. There used to be some technical terms which were so confusing to me. I really could not get the exact meaning of what those meant. One of them was &apos;console&apos;. Oh my god!! What in the whole world did that mean??&lt;/p&gt;
+&lt;p&gt;&amp;quot;I made a game and it runs in console.&amp;quot; some used to say.&lt;/p&gt;
+&lt;p&gt;&amp;quot;Oh, did you do that in console??&amp;quot; others used to react (Probably they knew what it meant).&lt;/p&gt;
+&lt;p&gt;And I used to smile, saying to myself &amp;quot;Boy, you need to work really hard, just to be able to converse well with the guys&amp;quot;. Oh Console!!.&lt;/p&gt;
+&lt;p&gt;Then comes another conversation, which happened in hostel during first year. &amp;quot;What are you doing today?&amp;quot; I asked a friend, who still is among my bests. &amp;quot;I think I&apos;ll code today. Need to code so much.&amp;quot; he replied.&lt;/p&gt;
+&lt;p&gt;&apos;Coding&apos; sounded quite an advanced term. At least for me. I used to wonder what he would be doing when he was &amp;quot;coding&amp;quot;.&lt;/p&gt;
+&lt;p&gt;This used to go on in my mind, &amp;quot;I don&apos;t &apos;code&apos;. I just try to write programs to sort elements in array or something very trivial. I don&apos;t think what I do is called &apos;coding&apos;. It&apos;s just sorting elements.&amp;quot;&lt;/p&gt;
+&lt;p&gt;Even though many things went on in my mind out of my curiosity and the peculiarity of the word &apos;coding&apos;, I again used to smile and say, &amp;quot;That&apos;s cool yaar. I think I&apos;ll do the same.&amp;quot;&lt;/p&gt;
+&lt;p&gt;Four years have passed since those moments. It feels good remembering them and that always puts smile on my face.&lt;/p&gt;
+&lt;p&gt;And the important thing is that now I think I know what those terms meant then.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Deriving Poisson Equation</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/deriving-poisson-equation.html"/>
+    <id>https://bewakes.com/posts/deriving-poisson-equation.html</id>
+    <published>2017-05-21T00:00:00Z</published>
+    <updated>2017-05-21T00:00:00Z</updated>
+    <category term="math"/>
+    <summary>Poisson distribution is defined as,</summary>
+    <content type="html">&lt;p&gt;Poisson distribution is defined as,&lt;/p&gt;
+&lt;p&gt;$$P(x; \lambda) = \frac{e^{-\lambda} \lambda^x}{x!}$$&lt;/p&gt;
+&lt;p&gt;Where,&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;$P(x; \lambda)$ is the probability that an event occurs $x$ times in the given interval,&lt;/li&gt;
+&lt;li&gt;$\lambda$ is the expected rate/probability of an event occurring.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In Binomial distribution, probability that one of the two events ($p$ and $q$) occurs $x$ times out of $n$ trials is,&lt;/p&gt;
+&lt;p&gt;$$P(X = x) = \binom{n}{x} p^x q^{n-x}$$&lt;/p&gt;
+&lt;p&gt;where $q = 1 - p$. Now, if $\lambda$ is the expected number of successes then, $p = \lambda/n$.&lt;/p&gt;
+&lt;p&gt;Substituting value of $p$ in (1), we obtain&lt;/p&gt;
+&lt;p&gt;$$P(X = x) = \binom{n}{x} \frac{\lambda^x}{n^x} (1 - \frac{\lambda}{n})^{n-x}$$&lt;/p&gt;
+&lt;p&gt;Expanding $\binom{n}{x}$,&lt;/p&gt;
+&lt;p&gt;$$P(X = x) = \frac{n \cdot (n-1) \cdots (n-x+1) \lambda^x}{x!} \cdot \frac{1}{n^x} (1 - \frac{\lambda}{n})^n (1 - \frac{\lambda}{n})^{-x}$$&lt;/p&gt;
+&lt;p&gt;As $n \to \infty$, it&apos;s obvious that $(1 - \lambda/n) \to 1$ and by definition, $(1 - \lambda/n)^n = e^{-\lambda}$. So,&lt;/p&gt;
+&lt;p&gt;$$P(X = x) = \frac{n \cdot (n-1) \cdots (n-x+1) \lambda^x}{n^x} \cdot \frac{1}{x!} e^{-\lambda}$$&lt;/p&gt;
+&lt;p&gt;$$= \frac{n}{n} \cdot \frac{n-1}{n} \cdots \frac{n-x+1}{n} \cdot \frac{\lambda^x}{x!} e^{-\lambda}$$&lt;/p&gt;
+&lt;p&gt;Thus, as $n \to \infty$ we obtain,&lt;/p&gt;
+&lt;p&gt;$$P(X = x) = \frac{\lambda^x e^{-\lambda}}{x!}$$&lt;/p&gt;
+&lt;p&gt;And hence, our Poisson equation.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Happiness</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/happiness.html"/>
+    <id>https://bewakes.com/posts/happiness.html</id>
+    <published>2017-05-15T04:45:00Z</published>
+    <updated>2017-05-15T04:45:00Z</updated>
+    <category term="misc"/>
+    <category term="life"/>
+    <summary>It is always the case that simple is beautiful. Be it a design, object, writing, story, food or even life, there&apos;s nothing pleasing and satisfying like simplicity.</summary>
+    <content type="html">&lt;p&gt;It is always the case that simple is beautiful. Be it a design, object,
+writing, story, food or even life, there&apos;s nothing pleasing and satisfying like
+simplicity.&lt;/p&gt;
+&lt;p&gt;Okay, now if you are feeling that this article is going to be something deep
+and serious, let me tell you, its a disappointment. It is just an excerpt from
+an article that I liked very much.&lt;/p&gt;
+&lt;p&gt;Today, I was going through some of the articles in Medium. I got into this very
+beautiful article, which I did not read all of(you know, I am very very lazy).
+But there was a story like beginning which I could not stop copying here.&lt;/p&gt;
+&lt;p&gt;Here it goes, the story from &lt;a href=&quot;https://medium.com/personal-growth/stop-chasing-happiness-and-realize-you-already-have-it-77ed23bd37f7&quot;&gt;the article&lt;/a&gt; that I really loved and I think is
+worth reading.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;There was once a businessman who was sitting by the beach in a small Brazilian village. As he sat, he saw a Brazilian fisherman rowing a small boat towards the shore having caught quite few big fish.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The businessman was impressed and asked the fisherman, “How long does it take you to catch so many fish?” The fisherman replied, “Oh, just a short while.”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;“Then why don’t you stay longer at sea and catch even more?” The businessman was astonished. “This is enough to feed my whole family,” the fisherman said.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The businessman then asked, “So, what do you do for the rest of the day?”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The fisherman replied, “Well, I usually wake up early in the morning, go out to sea and catch a few fish, then go back and play with my kids. In the afternoon, I take a nap with my wife, and evening comes, I join my buddies in the village for a drink — we play guitar, sing and dance throughout the night.”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The businessman offered a suggestion to the fisherman.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;quot;I am a PhD in business management. I could help you to become a more successful person. From now on, you should spend more time at sea and try to catch as many fish as possible. When you have saved enough money, you could buy a bigger boat and catch even more fish. Soon you will be able to afford to buy more boats, set up your own company, your own production plant for canned food and distribution network. By then, you will have moved out of this village and to Sao Paulo, where you can set up HQ to manage your other branches.&amp;quot;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The fisherman continues, “And after that?”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The businessman laughs heartily, “After that, you can live like a king in your own house, and when the time is right, you can go public and float your shares in the Stock Exchange, and you will be rich.”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The fisherman asks, “And after that?”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The businessman says, “After that, you can finally retire, you can move to a house by the fishing village, wake up early in the morning, catch a few fish, then return home to play with kids, have a nice afternoon nap with your wife, and when evening comes, you can join your buddies for a drink, play the guitar, sing and dance throughout the night!”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;The fisherman was puzzled, “Isn’t that what I am doing now?”&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Nothing more needs to be said now, I think.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Minimum Spanning Tree using Kruskal&apos;s Algorithm</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/minimum-spanning-tree-kruskal.html"/>
+    <id>https://bewakes.com/posts/minimum-spanning-tree-kruskal.html</id>
+    <published>2017-05-06T00:00:00Z</published>
+    <updated>2017-05-06T00:00:00Z</updated>
+    <category term="algorithm"/>
+    <category term="graph"/>
+    <category term="python"/>
+    <summary>Hey there!! Now we are heading off to finding a minimal spanning tree for an undirected graph. It is recommended to go through my previous post on Disjoint Set Data Structure</summary>
+    <content type="html">&lt;p&gt;Hey there!! Now we are heading off to finding a minimal spanning tree for an
+undirected graph. It is recommended to go through my previous post on &lt;a href=&quot;/posts/disjoint-set-data-structure.html&quot;&gt;Disjoint
+Set Data Structure&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;It is assumed that the reader knows about Graph, a very important data
+structure in computer science with lots of applications(social networks,
+computer networks, digital circuits, and many more).&lt;/p&gt;
+&lt;p&gt;An undirected graph has no sense of directions in edges. For example, if we
+have an edge connecting two vertices A and B, that edge can be called as
+connecting A to B or B to A. The adjacency matrix for the graph is symmetric.
+graph&lt;/p&gt;
+&lt;p&gt;Above is a simple small graph(hand made by me, no wonder why the graph edges
+are zig-zagged). The adjacency matrix for the graph is thus,&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;# the infinity
+INF = 99999999
+# our adjacency matrix
+adjacency = \
+[[INF,7,2,5],
+[7,INF,4,1],
+[2,4,INF,4],
+[5,1,4,INF]]
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;I have chosen adjacency matrix for graph representation here. And as mentioned
+earlier, the adjacency matrix is symmetric because it is an undirected graph.
+INF means infinity and is the weight of the vertices that are not connected.
+Ignore the blue edges for now.&lt;/p&gt;
+&lt;p&gt;Kruskal&apos;s algorithm goes like this:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;List out the edges of the graph.&lt;/li&gt;
+&lt;li&gt;For each edge, make a set containing only the edge. If there are n edges then, there will be n sets(partitions) at this step.&lt;/li&gt;
+&lt;li&gt;Take an edge with smallest weight value and check if the vertices connected by it are in same set. If not, union them, else continue with the next smallest edge.&lt;/li&gt;
+&lt;li&gt;Repeat till all vertices are contained in a single set.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;code&quot;&gt;Code&lt;a class=&quot;heading-anchor&quot; href=&quot;#code&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;Lets directly go into the code for the implementation is very very easy.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;# number of vertices
+v = len(adjacency)
+
+# now get the edges
+# an edge is a tuple (vertex 1, vertex 2, weight)
+edges = [(i, j, adjacency[i][j]) for i in range(v) for j in range(i, v) if adjacency[i][j]!=INF]
+
+# sort edges
+# because we need to take out smallest edges first.
+edges.sort(key=lambda x: x[2])
+
+# CREATE a disjoint set datastructure
+# The constructor will automaticall create separate set for each vertex
+disset = DisjointSet(v) # v is number of vertices
+
+c = 0 # counter
+wts = 0 # total weight of the final spanning treee
+final_edges = []
+while c &amp;lt; len(edges):
+    edge = edges[c]
+    i,j, w = edge[0], edge[1], edge[2]
+    if disset.find(i) != disset.find(j):
+        wts+=w
+        disset.union(i, j)
+        final_edges.append(edge)
+    c+=1
+
+print(final_edges)
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Running the above code for the graph shown above, we get the output: &lt;code&gt;[(1, 3, 1), (0, 2, 2), (1, 2, 4)]&lt;/code&gt; which are the blue edges in the figure.
+That&apos;s all about the Kruskal&apos;s Algorithm. Easy, ain&apos;t it??&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Disjoint Set Data Structure</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/disjoint-set-data-structure.html"/>
+    <id>https://bewakes.com/posts/disjoint-set-data-structure.html</id>
+    <published>2017-05-05T00:00:00Z</published>
+    <updated>2017-05-05T00:00:00Z</updated>
+    <category term="computer-science"/>
+    <summary>As the name suggests, it is a data structure to keep track of the disjoint partitions formed in a set. In case the data structure sounds like &apos;WAT??&apos; or &apos;I have not heard about…</summary>
+    <content type="html">&lt;p&gt;As the name suggests, it is a data structure to keep track of the disjoint partitions formed in a set. In case the data structure sounds like &apos;WAT??&apos; or &apos;I have not heard about it. Is it useful?&apos;, rest assured, we&apos;ll be seeing the practical application of disjoint set in the next post: &lt;a href=&quot;/posts/minimum-spanning-tree-kruskal.html&quot;&gt;finding a Minimal Spanning Tree for an undirected graph&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Here, we will be seeing its implementation in Python which is my favourite language(I kind of had love at first sight with python :D ). It is assumed that the reader knows basics of python, and what set, partition, tree, array and list mean.&lt;/p&gt;
+&lt;p&gt;Okay, now into the technicality of the data structure. It basically provides the following three functions:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;make_set(e)&lt;/code&gt;: It adds a partition to the set. The partition consists of a single element e. For example, consider a set A={a,b,c,d}
+with partitions {a,b} and {c,d}. After the operation, A={a,b,c,d,e} and a new partition {e}.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;find(e)&lt;/code&gt;: It finds/returns the identification of the partition that e lies in. For example, if the set is A={a,b,c}
+, and partitions are B={a} and C={b,c}
+, &lt;code&gt;find(b)&lt;/code&gt; will return C [We will have some very easy ways to identify a set. Don&apos;t worry about it now.]&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;union(a, b)&lt;/code&gt;: And this wonderful operation will union the sets that contain elements a and b. For example, if the given set is A={a,b,c,d,e}
+and the partitions are {a,b}, {c} and {d,e}, union(c, e) will result in the partitions {a,b} and {c,d,e}.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&quot;implementation&quot;&gt;Implementation&lt;a class=&quot;heading-anchor&quot; href=&quot;#implementation&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;We will implement the data structure using tree(implemented as array, relax!! ). A tree represents a set. The root of the tree is the identification of the set. Now, two elements are in same set if they have same root element.&lt;/p&gt;
+&lt;p&gt;Let&apos;s begin with the basic list to hold the sets. We call it &lt;code&gt;parents_array&lt;/code&gt; which holds the parent of an element. Let n be the total number of elements in our set.&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;parents_array = [x for x in range(n)]&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;For example, if &lt;code&gt;parents_array = [2 0 2 2 4]&lt;/code&gt;, this means that there are 5 elements and:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;2 is parent of 0,
+0 is parent of 1,
+2 is parent of 2 and is the root,
+2 is parent of 3,
+4 is parent of 4 and is the root and the only element.
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Okay, now let&apos;s implement make_set() function. Since the function is supposed to make a single set of an element, it takes a number as parameter.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;def make_set(i):
+    parents_array[i] = i
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;That&apos;s it. What this does is, sets the parent of an element to itself, which means, that is the set consisting of only that element.&lt;/p&gt;
+&lt;p&gt;Now, &lt;code&gt;find()&lt;/code&gt; function, which finds the parent of an element.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;def find(e):
+    while parents_array[e] != e:
+        e = parents_array[e]
+    return e
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Here, the tree is traversed until the root element is found (an element is root if its parent is itself).&lt;/p&gt;
+&lt;p&gt;We&apos;re almost there, only &lt;code&gt;union()&lt;/code&gt; remains which unions the sets containing the
+input elements. The idea is that, we find the root elements of both elements.
+Union means both elements having same root. So, we make one root the parent of
+other. Here&apos;s the basic implementation:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;def union(i, j):
+    ir = find(i) # root(set id) of element i
+    jr = find(j) # root(set id) of element j
+
+    if ir == jr:
+        return # same roots means they are in same set
+
+    # set one element as parent of other
+    parents_array[ir] = jr
+    # or parents_array[jr] = ir, we&apos;ll talk about efficincy later
+    # that&apos;s it
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;However, we would like to make our data structure and operations on it as optimal as possible, right? First thing we need to be clear is that, we want the find() operation to be as fast as possible. This is obtained when the height of tree is low i.e, reaching the root element from child requires as less steps as possible.&lt;/p&gt;
+&lt;h2 id=&quot;optimization&quot;&gt;Optimization&lt;a class=&quot;heading-anchor&quot; href=&quot;#optimization&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Now, imagine a situation in which we are doing union. We append one set(tree)
+as the child of the other so that both have same root. Appending a shorter tree
+to the longer one will result in a tree with height same as the initial height
+of the longer tree. If we did otherwise, the height of the shorter tree would
+be increased by 1.&lt;/p&gt;
+&lt;p&gt;So, to keep track of the heights(also called ranks) of the trees, we introduce
+another array ranks_array which is initialized as:&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;ranks_array = [0 for x in range(n)] # initial height is zero&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;Now, &lt;code&gt;make_set()&lt;/code&gt; becomes,&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;def make_set(i):
+   parents_array[i] = i
+   ranks_array[i] = 0 # height of single element tree is zero, of course
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;In &lt;code&gt;union()&lt;/code&gt;, we append shorter tree to the longer one and if they have same
+&lt;code&gt;rank(height)&lt;/code&gt; we can append in any way. But, we need to be careful to increase
+the height of the parent tree by 1(You guess why). Changed implementation of
+&lt;code&gt;union()&lt;/code&gt; will be included in the full code below, which implements Disjoint Set
+as class.&lt;/p&gt;
+&lt;h2 id=&quot;full-code&quot;&gt;Full code&lt;a class=&quot;heading-anchor&quot; href=&quot;#full-code&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;pre&gt;&lt;code class=&quot;language-python&quot;&gt;class DisjointSet:
+&amp;quot;&amp;quot;&amp;quot;
+Implementation of disjoint sets
+&amp;quot;&amp;quot;&amp;quot;
+
+    def __init__(self, n):
+        &amp;quot;&amp;quot;&amp;quot;
+        n is the number of elements
+        &amp;quot;&amp;quot;&amp;quot;
+        # create different sets where each is a unique set
+        self.parents_array = [x for x in range(n)]
+        self.ranks_array = [0 for x in range(n)] # initial rank is zero for all
+
+    def find(self, p):
+        &amp;quot;&amp;quot;&amp;quot;
+        find the parent of the element (0 indexed)
+        &amp;quot;&amp;quot;&amp;quot;
+        while self.parents_array[p] != p:
+            p = self.parents_array[p]
+        return p
+
+    def make_set(self, i):
+        &amp;quot;&amp;quot;&amp;quot;
+        assign element i to its own set
+        &amp;quot;&amp;quot;&amp;quot;
+        self.parents_array[i] = i
+        self.ranks_array[i] = 0
+
+    def union(self, i, j):
+        &amp;quot;&amp;quot;&amp;quot;
+        i and j are 0 indexed elements which are to be unioned
+        &amp;quot;&amp;quot;&amp;quot;
+        i_root = self.find(i)
+        j_root = self.find(j)
+
+        if i_root == j_root:
+            # nothing to be done already in same set
+            return
+
+        if self.ranks_array[i_root] &amp;lt; self.ranks_array[j_root]:
+            self.parents_array[i_root] = j_root
+        else:
+            self.parents_array[j_root] = i_root
+            if self.ranks_array[i_root] == self.ranks_array[j_root]:
+                self.ranks_array[i_root]+=1
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;I hope that was helpful. Feel free to contact me if there are any problems.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Project Euler problem 25 solution</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/project-euler-25.html"/>
+    <id>https://bewakes.com/posts/project-euler-25.html</id>
+    <published>2017-02-25T00:00:00Z</published>
+    <updated>2017-02-25T00:00:00Z</updated>
+    <category term="math"/>
+    <summary>What is the index of the first term in the Fibonacci sequence to contain 1000 digits?</summary>
+    <content type="html">&lt;blockquote&gt;
+&lt;p&gt;What is the index of the first term in the Fibonacci sequence to contain 1000 digits?&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The question actually asks to find the first fibonacci term, whose number of digits crosses 1000.&lt;/p&gt;
+&lt;p&gt;An obvious way to solve it is to brute force all the way to find Fn
+(nth Fibonacci number) such that $log_10(F_n)$ is 1000.
+The solution becomes too easy if we use the Golden ratio $\phi=1.61803398875$&lt;/p&gt;
+&lt;p&gt;After some research on Golden ratio and Fibonacci numbers, we can find out an important fact that&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;$\phi^{n-2} \leq F_n$&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Now, if a number N has n digits in it then, $log_{10}N=n−1$
+. For example, $log_{10}100=2$ and $log_{10}999=2.999$.
+So, for 1000 digits, its logarithm is 999
+because both 100 and 999 have 3 digits.&lt;/p&gt;
+&lt;p&gt;Using this fact in the above inequality(greater than sign is omitted as we are concerned with the first number to have 1000 digits),&lt;/p&gt;
+&lt;p&gt;$log(ϕ^{n−2})=999$&lt;/p&gt;
+&lt;p&gt;$or, (n−2)∗log(ϕ)=999$&lt;/p&gt;
+&lt;p&gt;$or,(n−2)∗0.2089=999$&lt;/p&gt;
+&lt;p&gt;which gives $n= 4782$, our answer.
+Cheers!!&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Snow</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/snow.html"/>
+    <id>https://bewakes.com/posts/snow.html</id>
+    <published>2014-03-30T00:00:00Z</published>
+    <updated>2014-03-30T00:00:00Z</updated>
+    <category term="poem"/>
+    <summary>This is probably the first poem I ever wrote. And I highly doubt that I&apos;ll write one again.</summary>
+    <content type="html">&lt;blockquote&gt;
+&lt;p&gt;This is probably the first poem I ever wrote. And I highly doubt that I&apos;ll write one again.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Snow,&lt;/p&gt;
+&lt;p&gt;I&apos;d never seen it so close before,
+&lt;br/&gt;
+I&apos;ve always wanted to see
+&lt;br/&gt;
+And this winter was so beautiful,
+&lt;br/&gt;
+so special, bright and white,
+&lt;br/&gt;
+it was snowfall and I,
+&lt;br/&gt;
+felt and touched every flakes
+&lt;br/&gt;
+that fell upon me.
+&lt;br/&gt;
+It was so special,
+&lt;br/&gt;
+for it never snowed here
+&lt;br/&gt;
+nor will it snow again
+&lt;br/&gt;
+for THIS winter is never coming back.&lt;/p&gt;
+&lt;p&gt;But now,
+&lt;br/&gt;
+the winter has gone,
+&lt;br/&gt;
+gone far away towards South.
+&lt;br/&gt;
+And the snow has melted.
+&lt;br/&gt;
+But I lay here frozen,
+&lt;br/&gt;
+Frozen than I was ever before,
+&lt;br/&gt;
+unable to move, shivering with cold
+&lt;br/&gt;
+the winter has left within me.
+&lt;br/&gt;
+no more brightness,
+&lt;br/&gt;
+no more whiteness, that I see now.
+&lt;br/&gt;&lt;/p&gt;
+&lt;p&gt;Frozen,
+&lt;br/&gt;
+but dragging myself to north.
+&lt;br/&gt;
+North, where there are mountains,
+&lt;br/&gt;
+at the peak I will stand,
+&lt;br/&gt;
+from where I will look at this land,
+&lt;br/&gt;
+where it snowed once.
+&lt;br/&gt;&lt;/p&gt;
+&lt;br/&gt;
+Yes, thats where i will be,
+&lt;br/&gt;
+SNOW everywhere, bright and white,
+&lt;br/&gt;
+I will feel every bit of them.
+&lt;br/&gt;
+and it won&apos;t melt, never!!
+&lt;br/&gt;
+neither will i freeze again,
+&lt;br/&gt;
+as there will be warmth
+&lt;br/&gt;
+for i will be standing,
+&lt;br/&gt;
+closest to the sun...
+&lt;br/&gt;</content>
+  </entry>
+</feed>
