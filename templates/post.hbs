@@ -3,11 +3,13 @@
     <h1 class="title">{{meta.title}}</h1>
     <div class="post-meta">
       <time datetime="{{meta.iso_date}}">{{meta.formatted_full_date}}</time>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span class="reading-time">{{meta.reading_time}} min read</span>
       {{#if post.metadata.tags}}
       <span class="meta-sep" aria-hidden="true">·</span>
       <ul class="post-tags">
         {{#each post.metadata.tags}}
-        <li><a href="/tags/{{this}}.html">#{{this}}</a></li>
+        <li><a href="/tags/{{this}}.html">{{this}}</a></li>
         {{/each}}
       </ul>
       {{/if}}

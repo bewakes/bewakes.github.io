@@ -207,10 +207,14 @@ html.dark .theme-toggle .icon-moon {
   color: var(--border-strong);
 }
 
+.reading-time {
+  white-space: nowrap;
+}
+
 .post-tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.55rem;
+  gap: 0.4rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -218,17 +222,24 @@ html.dark .theme-toggle .icon-moon {
 
 .markdown-content .post-tags a,
 .post-tags a {
+  display: inline-block;
+  padding: 0.12rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
   color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  line-height: 1.45;
   text-decoration: none;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
 }
 
 .markdown-content .post-tags a:hover,
 .post-tags a:hover {
+  border-color: var(--border-strong);
+  background: var(--hover-bg);
   color: var(--text);
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-decoration-color: var(--border-strong);
-  text-underline-offset: 0.15em;
+  text-decoration: none;
 }
 
 /* Prose */
