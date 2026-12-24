@@ -211,31 +211,43 @@ html.dark .theme-toggle .icon-moon {
   white-space: nowrap;
 }
 
-.post-tags {
+.markdown-content .post-tags {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.4rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.markdown-content .post-tags a,
-.post-tags a {
-  display: inline-block;
-  padding: 0.12rem 0.5rem;
+.markdown-content .post-tags li {
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  list-style: none;
+}
+
+.markdown-content .post-tags li::marker {
+  content: none;
+}
+
+.markdown-content .post-tags a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.16rem 0.5rem;
   border: 1px solid var(--border);
   border-radius: 6px;
   color: var(--muted);
   font-family: var(--font-sans);
-  font-size: 0.76rem;
-  line-height: 1.45;
+  font-size: 0.74rem;
+  line-height: 1.4;
+  white-space: nowrap;
   text-decoration: none;
   transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
 }
 
-.markdown-content .post-tags a:hover,
-.post-tags a:hover {
+.markdown-content .post-tags a:hover {
   border-color: var(--border-strong);
   background: var(--hover-bg);
   color: var(--text);
