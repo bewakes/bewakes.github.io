@@ -368,15 +368,6 @@ A phone that I had almost forgotten existed, with a dysfunctional power button
 and a partially working touchscreen, was making a phone call on my command
 from another computer.
 
-I could see the "Calling Bibek" screen on that old boy, which was lying
-5 meters away from me.
-
-And there it was. My other phone was ringing.
-
-A phone that I had almost forgotten existed, with a dysfunctional power button
-and a partially working touchscreen, was making a phone call on my command
-from another computer.
-
 I wonder how many other things lying around in my house have capabilities
 that I have absolutely no idea about.
 
