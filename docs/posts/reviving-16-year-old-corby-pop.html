@@ -72,7 +72,7 @@
     <div class="post-meta">
       <time datetime="2026-12-25">Dec 25, 2026</time>
       <span class="meta-sep" aria-hidden="true">·</span>
-      <span class="reading-time">8 min read</span>
+      <span class="reading-time">10 min read</span>
       <span class="meta-sep" aria-hidden="true">·</span>
       <ul class="post-tags">
         <li><a href="/tags/tinker.html">tinker</a></li>
@@ -183,11 +183,80 @@ got what's called a MAC address - an identifier for the Bluetooth interface of
 the phone - which looked something like this:</p>
 <pre><code>XX:XX:XX:XX:XX:XX
 </code></pre>
+<details>
+<summary>For the fellow nerds - Pairing the devices</summary>
+<p>I used <code>bluetoothctl</code>, a command-line utility for managing Bluetooth devices
+on Linux. The pairing process looks something like this:</p>
+<pre><code class="language-bash">bluetoothctl
+</code></pre>
+<pre><code class="language-text">power on
+agent on
+default-agent
+scan on
+</code></pre>
+<p>Once the phone shows up, you can use its Bluetooth address to pair with
+and trust it.</p>
+<pre><code class="language-text">pair XX:XX:XX:XX:XX:XX
+trust XX:XX:XX:XX:XX:XX
+info XX:XX:XX:XX:XX:XX
+scan off
+exit
+</code></pre>
+</details>
+<br/>
 <p>Then I asked for the services supported by that old Bluetooth. As expected,
 HFP was one of them.</p>
+<details>
+<summary>What else could this little guy do?</summary>
+<p>I used <code>sdptool</code> to discover the services advertised by the phone.</p>
+<pre><code class="language-bash">sdptool browse XX:XX:XX:XX:XX:XX
+</code></pre>
+<p>Here's a stripped-down version of what I got:</p>
+<div class="table-wrap"><table><thead><tr><th>Service</th><th>RFCOMM Channel</th></tr></thead><tbody>
+<tr><td>Dial-up Networking</td><td>1</td></tr>
+<tr><td>Voice Gateway</td><td>2</td></tr>
+<tr><td>Object Push</td><td>3</td></tr>
+<tr><td>OBEX File Transfer</td><td>4</td></tr>
+<tr><td>SIM Access</td><td>10</td></tr>
+<tr><td>Phonebook Access PSE</td><td>11</td></tr>
+<tr><td>Serial Port</td><td>12</td></tr>
+<tr><td>Handsfree Audio Gateway</td><td>14</td></tr>
+</tbody></table></div>
+<p>Quite a lot of things for a 16-year-old phone, eh?</p>
+</details>
+<br/>
 <p>I did spend some time tinkering with HFP but at some point I felt like this
-was getting unnecessarily complicated for what I wanted to achieve. I just
-wanted to make a damn phone call!</p>
+was getting unnecessarily complicated for what I wanted to achieve.</p>
+<details>
+<summary>How complicated are we talking about?</summary>
+<p>I captured some of the Bluetooth communication using a tool called <code>btmon</code>.
+Here's a trimmed-down version of some of the conversations between my
+Raspberry Pi and the phone during my HFP experiment.</p>
+<pre><code class="language-text">Pi      → AT+BRSF=144
+Samsung → +BRSF: 481
+
+Pi      → AT+CIND=?
+Samsung → +CIND: (&quot;servi...
+
+Pi      → AT+CIND?
+Samsung → +CIND: 1,0,0,0...
+
+Pi      → AT+CMER=3,0,0,1
+Samsung → OK
+
+Pi      → AT+VGS=15
+</code></pre>
+<p>Some of the things they were discussing:</p>
+<div class="table-wrap"><table><thead><tr><th>Command</th><th>Purpose</th></tr></thead><tbody>
+<tr><td><code>AT+BRSF</code></td><td>Exchange supported features</td></tr>
+<tr><td><code>AT+CIND=?</code></td><td>Discover available status indicators</td></tr>
+<tr><td><code>AT+CIND?</code></td><td>Read current indicator values</td></tr>
+<tr><td><code>AT+CMER</code></td><td>Enable status change notifications</td></tr>
+<tr><td><code>AT+VGS</code></td><td>Set speaker volume</td></tr>
+</tbody></table></div>
+<p>And I was just trying to make a phone call!</p>
+</details>
+<br/>
 <p>Fortunately, there was another service that this little guy supported,
 called Dial-up Networking (DUN). Back in those days, you could actually use
 your phone as a modem to connect your computer to the Internet.</p>
@@ -197,6 +266,20 @@ without having to go through all the hands-free shenanigans.</p>
 lets two devices communicate over Bluetooth as if they were connected with a
 physical serial cable.</p>
 <p>So I decided to give DUN a shot.</p>
+<details>
+<summary>Connecting to the modem over Bluetooth</summary>
+<p>From the service discovery earlier, I knew that Dial-up Networking was
+available on RFCOMM channel 1.</p>
+<pre><code class="language-bash">sudo rfcomm connect 0 XX:XX:XX:XX:XX:XX 1
+</code></pre>
+<p>This gave me a serial device at <code>/dev/rfcomm0</code>.</p>
+<p>Leaving this running, I opened another terminal and used <code>picocom</code> to
+communicate with the phone.</p>
+<pre><code class="language-bash">sudo picocom -b 115200 /dev/rfcomm0
+</code></pre>
+<p>And now I could actually type things to my phone!</p>
+</details>
+<br/>
 <p>Now it was time to try and say hello from Raspberry Pi to the phone. In a text
 interface provided by a tool called <code>picocom</code>, I entered:</p>
 <pre><code>AT
@@ -214,8 +297,24 @@ AT+CSQ
 AT+CBC
 AT+CLAC
 </code></pre>
-<p>Not all had to have an affirmative answer because what I wanted was there:
-making a phone call.</p>
+<details>
+<summary>What did the phone have to say?</summary>
+<p>Well, I was particularly interested in the response to <code>AT+CLAC</code>, which
+basically asks the phone to list all the AT commands it supports.</p>
+<pre><code class="language-text">AT+CLAC
++CME ERROR: 3
+</code></pre>
+<p>Which translates to &quot;Operation not allowed&quot;.</p>
+<p>I also tried a couple of other commands.</p>
+<div class="table-wrap"><table><thead><tr><th>Command</th><th>Purpose</th><th>Response</th></tr></thead><tbody>
+<tr><td><code>AT+CLCC</code></td><td>List current calls</td><td>Operation not permitted</td></tr>
+<tr><td><code>AT+CREG?</code></td><td>Check network registration status</td><td>Operation not permitted</td></tr>
+</tbody></table></div>
+<p>Apparently, this little guy wasn't very fond of being interrogated.</p>
+</details>
+<br/>
+<p>Well, not all my questions were entertained. But the one thing I was
+really interested in was whether I could make a phone call.</p>
 <p>Finally, it was time.</p>
 <p>I entered my current phone number:</p>
 <pre><code>ATD98XXXXXXXX;
@@ -237,9 +336,8 @@ from another computer.</p>
 that I have absolutely no idea about.</p>
 <p>Anyways, if you remember, I had started all this because I wanted to take a
 break from my laptop, the Internet and AI agents.</p>
-<p>Well.</p>
-<p>My room is still a mess.</p>
-<p>Lots of flying kisses to AI.</p>
+<p>Well.
+My room is still a mess.</p>
 <p>~ <em>[Bhaisepati - 25th December]</em></p>
 
   </article>

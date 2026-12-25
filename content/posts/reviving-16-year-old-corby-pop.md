@@ -150,12 +150,110 @@ the phone - which looked something like this:
 XX:XX:XX:XX:XX:XX
 ```
 
+<details>
+<summary>For the fellow nerds - Pairing the devices</summary>
+
+I used `bluetoothctl`, a command-line utility for managing Bluetooth devices
+on Linux. The pairing process looks something like this:
+
+```bash
+bluetoothctl
+```
+
+```text
+power on
+agent on
+default-agent
+scan on
+```
+
+Once the phone shows up, you can use its Bluetooth address to pair with
+and trust it.
+
+```text
+pair XX:XX:XX:XX:XX:XX
+trust XX:XX:XX:XX:XX:XX
+info XX:XX:XX:XX:XX:XX
+scan off
+exit
+```
+
+</details>
+
+<br/>
+
 Then I asked for the services supported by that old Bluetooth. As expected,
 HFP was one of them.
 
+<details>
+<summary>What else could this little guy do?</summary>
+
+I used `sdptool` to discover the services advertised by the phone.
+
+```bash
+sdptool browse XX:XX:XX:XX:XX:XX
+```
+
+Here's a stripped-down version of what I got:
+
+| Service | RFCOMM Channel |
+| --- | --- |
+| Dial-up Networking | 1 |
+| Voice Gateway | 2 |
+| Object Push | 3 |
+| OBEX File Transfer | 4 |
+| SIM Access | 10 |
+| Phonebook Access PSE | 11 |
+| Serial Port | 12 |
+| Handsfree Audio Gateway | 14 |
+
+Quite a lot of things for a 16-year-old phone, eh?
+
+</details>
+
+<br/>
+
 I did spend some time tinkering with HFP but at some point I felt like this
-was getting unnecessarily complicated for what I wanted to achieve. I just
-wanted to make a damn phone call!
+was getting unnecessarily complicated for what I wanted to achieve.
+
+<details>
+<summary>How complicated are we talking about?</summary>
+
+I captured some of the Bluetooth communication using a tool called `btmon`.
+Here's a trimmed-down version of some of the conversations between my
+Raspberry Pi and the phone during my HFP experiment.
+
+```text
+Pi      → AT+BRSF=144
+Samsung → +BRSF: 481
+
+Pi      → AT+CIND=?
+Samsung → +CIND: ("servi...
+
+Pi      → AT+CIND?
+Samsung → +CIND: 1,0,0,0...
+
+Pi      → AT+CMER=3,0,0,1
+Samsung → OK
+
+Pi      → AT+VGS=15
+```
+
+Some of the things they were discussing:
+
+| Command | Purpose |
+| --- | --- |
+| `AT+BRSF` | Exchange supported features |
+| `AT+CIND=?` | Discover available status indicators |
+| `AT+CIND?` | Read current indicator values |
+| `AT+CMER` | Enable status change notifications |
+| `AT+VGS` | Set speaker volume |
+
+And I was just trying to make a phone call!
+
+</details>
+
+<br/>
 
 Fortunately, there was another service that this little guy supported,
 called Dial-up Networking (DUN). Back in those days, you could actually use
@@ -169,6 +267,31 @@ lets two devices communicate over Bluetooth as if they were connected with a
 physical serial cable.
 
 So I decided to give DUN a shot.
+
+<details>
+<summary>Connecting to the modem over Bluetooth</summary>
+
+From the service discovery earlier, I knew that Dial-up Networking was
+available on RFCOMM channel 1.
+
+```bash
+sudo rfcomm connect 0 XX:XX:XX:XX:XX:XX 1
+```
+
+This gave me a serial device at `/dev/rfcomm0`.
+
+Leaving this running, I opened another terminal and used `picocom` to
+communicate with the phone.
+
+```bash
+sudo picocom -b 115200 /dev/rfcomm0
+```
+
+And now I could actually type things to my phone!
+
+</details>
+
+<br/>
 
 Now it was time to try and say hello from Raspberry Pi to the phone. In a text
 interface provided by a tool called `picocom`, I entered:
@@ -197,8 +320,34 @@ AT+CBC
 AT+CLAC
 ```
 
-Not all had to have an affirmative answer because what I wanted was there:
-making a phone call.
+<details>
+<summary>What did the phone have to say?</summary>
+
+Well, I was particularly interested in the response to `AT+CLAC`, which
+basically asks the phone to list all the AT commands it supports.
+
+```text
+AT+CLAC
++CME ERROR: 3
+```
+
+Which translates to "Operation not allowed".
+
+I also tried a couple of other commands.
+
+| Command | Purpose | Response |
+| --- | --- | --- |
+| `AT+CLCC` | List current calls | Operation not permitted |
+| `AT+CREG?` | Check network registration status | Operation not permitted |
+
+Apparently, this little guy wasn't very fond of being interrogated.
+
+</details>
+
+<br/>
+
+Well, not all my questions were entertained. But the one thing I was
+really interested in was whether I could make a phone call.
 
 Finally, it was time.
 
@@ -235,9 +384,6 @@ Anyways, if you remember, I had started all this because I wanted to take a
 break from my laptop, the Internet and AI agents.
 
 Well.
-
 My room is still a mess.
-
-Lots of flying kisses to AI.
 
 ~ *[Bhaisepati - 25th December]*

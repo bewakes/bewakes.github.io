@@ -117,11 +117,80 @@ got what&apos;s called a MAC address - an identifier for the Bluetooth interface
 the phone - which looked something like this:&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;XX:XX:XX:XX:XX:XX
 &lt;/code&gt;&lt;/pre&gt;
+&lt;details&gt;
+&lt;summary&gt;For the fellow nerds - Pairing the devices&lt;/summary&gt;
+&lt;p&gt;I used &lt;code&gt;bluetoothctl&lt;/code&gt;, a command-line utility for managing Bluetooth devices
+on Linux. The pairing process looks something like this:&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;bluetoothctl
+&lt;/code&gt;&lt;/pre&gt;
+&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;power on
+agent on
+default-agent
+scan on
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Once the phone shows up, you can use its Bluetooth address to pair with
+and trust it.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;pair XX:XX:XX:XX:XX:XX
+trust XX:XX:XX:XX:XX:XX
+info XX:XX:XX:XX:XX:XX
+scan off
+exit
+&lt;/code&gt;&lt;/pre&gt;
+&lt;/details&gt;
+&lt;br/&gt;
 &lt;p&gt;Then I asked for the services supported by that old Bluetooth. As expected,
 HFP was one of them.&lt;/p&gt;
+&lt;details&gt;
+&lt;summary&gt;What else could this little guy do?&lt;/summary&gt;
+&lt;p&gt;I used &lt;code&gt;sdptool&lt;/code&gt; to discover the services advertised by the phone.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;sdptool browse XX:XX:XX:XX:XX:XX
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Here&apos;s a stripped-down version of what I got:&lt;/p&gt;
+&lt;div class=&quot;table-wrap&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Service&lt;/th&gt;&lt;th&gt;RFCOMM Channel&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;Dial-up Networking&lt;/td&gt;&lt;td&gt;1&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Voice Gateway&lt;/td&gt;&lt;td&gt;2&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Object Push&lt;/td&gt;&lt;td&gt;3&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;OBEX File Transfer&lt;/td&gt;&lt;td&gt;4&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;SIM Access&lt;/td&gt;&lt;td&gt;10&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Phonebook Access PSE&lt;/td&gt;&lt;td&gt;11&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Serial Port&lt;/td&gt;&lt;td&gt;12&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;Handsfree Audio Gateway&lt;/td&gt;&lt;td&gt;14&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;Quite a lot of things for a 16-year-old phone, eh?&lt;/p&gt;
+&lt;/details&gt;
+&lt;br/&gt;
 &lt;p&gt;I did spend some time tinkering with HFP but at some point I felt like this
-was getting unnecessarily complicated for what I wanted to achieve. I just
-wanted to make a damn phone call!&lt;/p&gt;
+was getting unnecessarily complicated for what I wanted to achieve.&lt;/p&gt;
+&lt;details&gt;
+&lt;summary&gt;How complicated are we talking about?&lt;/summary&gt;
+&lt;p&gt;I captured some of the Bluetooth communication using a tool called &lt;code&gt;btmon&lt;/code&gt;.
+Here&apos;s a trimmed-down version of some of the conversations between my
+Raspberry Pi and the phone during my HFP experiment.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;Pi      → AT+BRSF=144
+Samsung → +BRSF: 481
+
+Pi      → AT+CIND=?
+Samsung → +CIND: (&amp;quot;servi...
+
+Pi      → AT+CIND?
+Samsung → +CIND: 1,0,0,0...
+
+Pi      → AT+CMER=3,0,0,1
+Samsung → OK
+
+Pi      → AT+VGS=15
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Some of the things they were discussing:&lt;/p&gt;
+&lt;div class=&quot;table-wrap&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Command&lt;/th&gt;&lt;th&gt;Purpose&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;AT+BRSF&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Exchange supported features&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;AT+CIND=?&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Discover available status indicators&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;AT+CIND?&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Read current indicator values&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;AT+CMER&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Enable status change notifications&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;AT+VGS&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Set speaker volume&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;And I was just trying to make a phone call!&lt;/p&gt;
+&lt;/details&gt;
+&lt;br/&gt;
 &lt;p&gt;Fortunately, there was another service that this little guy supported,
 called Dial-up Networking (DUN). Back in those days, you could actually use
 your phone as a modem to connect your computer to the Internet.&lt;/p&gt;
@@ -131,6 +200,20 @@ without having to go through all the hands-free shenanigans.&lt;/p&gt;
 lets two devices communicate over Bluetooth as if they were connected with a
 physical serial cable.&lt;/p&gt;
 &lt;p&gt;So I decided to give DUN a shot.&lt;/p&gt;
+&lt;details&gt;
+&lt;summary&gt;Connecting to the modem over Bluetooth&lt;/summary&gt;
+&lt;p&gt;From the service discovery earlier, I knew that Dial-up Networking was
+available on RFCOMM channel 1.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;sudo rfcomm connect 0 XX:XX:XX:XX:XX:XX 1
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;This gave me a serial device at &lt;code&gt;/dev/rfcomm0&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Leaving this running, I opened another terminal and used &lt;code&gt;picocom&lt;/code&gt; to
+communicate with the phone.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;sudo picocom -b 115200 /dev/rfcomm0
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;And now I could actually type things to my phone!&lt;/p&gt;
+&lt;/details&gt;
+&lt;br/&gt;
 &lt;p&gt;Now it was time to try and say hello from Raspberry Pi to the phone. In a text
 interface provided by a tool called &lt;code&gt;picocom&lt;/code&gt;, I entered:&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;AT
@@ -148,8 +231,24 @@ AT+CSQ
 AT+CBC
 AT+CLAC
 &lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Not all had to have an affirmative answer because what I wanted was there:
-making a phone call.&lt;/p&gt;
+&lt;details&gt;
+&lt;summary&gt;What did the phone have to say?&lt;/summary&gt;
+&lt;p&gt;Well, I was particularly interested in the response to &lt;code&gt;AT+CLAC&lt;/code&gt;, which
+basically asks the phone to list all the AT commands it supports.&lt;/p&gt;
+&lt;pre&gt;&lt;code class=&quot;language-text&quot;&gt;AT+CLAC
++CME ERROR: 3
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Which translates to &amp;quot;Operation not allowed&amp;quot;.&lt;/p&gt;
+&lt;p&gt;I also tried a couple of other commands.&lt;/p&gt;
+&lt;div class=&quot;table-wrap&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Command&lt;/th&gt;&lt;th&gt;Purpose&lt;/th&gt;&lt;th&gt;Response&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;AT+CLCC&lt;/code&gt;&lt;/td&gt;&lt;td&gt;List current calls&lt;/td&gt;&lt;td&gt;Operation not permitted&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;AT+CREG?&lt;/code&gt;&lt;/td&gt;&lt;td&gt;Check network registration status&lt;/td&gt;&lt;td&gt;Operation not permitted&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;Apparently, this little guy wasn&apos;t very fond of being interrogated.&lt;/p&gt;
+&lt;/details&gt;
+&lt;br/&gt;
+&lt;p&gt;Well, not all my questions were entertained. But the one thing I was
+really interested in was whether I could make a phone call.&lt;/p&gt;
 &lt;p&gt;Finally, it was time.&lt;/p&gt;
 &lt;p&gt;I entered my current phone number:&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;ATD98XXXXXXXX;
@@ -171,9 +270,8 @@ from another computer.&lt;/p&gt;
 that I have absolutely no idea about.&lt;/p&gt;
 &lt;p&gt;Anyways, if you remember, I had started all this because I wanted to take a
 break from my laptop, the Internet and AI agents.&lt;/p&gt;
-&lt;p&gt;Well.&lt;/p&gt;
-&lt;p&gt;My room is still a mess.&lt;/p&gt;
-&lt;p&gt;Lots of flying kisses to AI.&lt;/p&gt;
+&lt;p&gt;Well.
+My room is still a mess.&lt;/p&gt;
 &lt;p&gt;~ &lt;em&gt;[Bhaisepati - 25th December]&lt;/em&gt;&lt;/p&gt;
 </content>
   </entry>
