@@ -110,11 +110,9 @@ possibilities.
 **How do I get to dial any number I want from a phone whose keypad is
 broken, without even touching the phone itself?**
 
-When the keypad did not work, I immediately wondered if there was some way I
-could remotely control the phone. Wi-Fi was off the table. No NFC of course.
-And the option to enable PC connectivity was in the very region of the
-touchscreen that didn't work. What's common between the phone and all my
-modern devices is the good old Bluetooth.
+Wi-Fi was off the table. No NFC of course. And the option to enable PC
+connectivity was in the very region of the touchscreen that didn't work. What's
+common between the phone and all my modern devices is the good old Bluetooth.
 
 I tried normal Bluetooth pairing between Corby Pop and my current Pixel phone.
 Success. Step 1 done.
