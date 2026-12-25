@@ -5,8 +5,178 @@
   <link rel="self" type="application/atom+xml" href="https://bewakes.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://bewakes.com/"/>
   <id>https://bewakes.com/</id>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <author><name>bewakes</name></author>
+  <entry>
+    <title>Making calls on a 16-year-old Samsung with a Raspberry Pi</title>
+    <link rel="alternate" type="text/html" href="https://bewakes.com/posts/reviving-16-year-old-corby-pop.html"/>
+    <id>https://bewakes.com/posts/reviving-16-year-old-corby-pop.html</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <category term="tinker"/>
+    <category term="AI"/>
+    <category term="learning"/>
+    <summary>Yesterday, after my eyes started burning due to continuously looking at my laptop screen, I decided I&apos;d take a break. A break from the Internet, from my laptop and from AI agents.…</summary>
+    <content type="html">&lt;p&gt;Yesterday, after my eyes started burning due to continuously looking at my
+laptop screen, I decided I&apos;d take a break. A break from the Internet, from my
+laptop and from AI agents. Deciding to take a break is not the hardest part,
+it is figuring out what to do next. I could read a book but my eyes were already
+strained, I could meditate but I have no such patience, I could just take a
+nap but I had just gotten up like 4 hours ago.&lt;/p&gt;
+&lt;p&gt;Instead, I decided to clean up my room which was hands down the best small
+decision that I had taken in a long time.&lt;/p&gt;
+&lt;p&gt;As I was cleaning up the nooks and corners of my room, I came across a charger
+that looked like this:&lt;/p&gt;
+&lt;img src=&quot;/images/corby-charger.jpg&quot; alt=&quot;Samsung Corby Pop Charger&quot; width=&quot;400&quot;&gt;
+&lt;p&gt;I hadn&apos;t seen such a thing in a long time but I know this charger! It is the
+charger of my old phone which I used to carry around from 2010 to 2015. Anyway,
+what would I do with that charger? I don&apos;t even remember the last time I saw
+a phone with a charging port like that. I remembered the cute little phone and
+kind of missed it badly at that moment.&lt;/p&gt;
+&lt;p&gt;Deep inside, I had a feeling that the phone had to be somewhere in the house. I
+started my search, opening up every storage box and container. This clearly
+defeated the purpose of what I had started with - cleaning up my room - but I
+couldn&apos;t care less. I am finding that phone, even if my room turns into a dump
+site. I can clean it up later, or not!&lt;/p&gt;
+&lt;p&gt;So after about 20 minutes of intense search and messing up my flat further, I
+finally found the phone I was looking for:&lt;/p&gt;
+&lt;img src=&quot;/images/found-phone.jpg&quot; alt=&quot;A 16 year old Samsung Corby Pop&quot; width=&quot;400&quot;&gt;
+&lt;p&gt;Look how small and beautiful it is. Last time I used it, I remember it was
+functional, although the bottom right key didn&apos;t reliably work. I used to have a
+hard time hanging up phone calls and at times, when the other person did not
+hang up, I had to pull the battery out to end the call. But the rest, it
+worked like a charm.&lt;/p&gt;
+&lt;p&gt;I wondered if it would still work. I opened the back and the battery looked
+fine - or at least it hadn&apos;t swollen up. So I plugged in the charger and turned
+on the electrical switch and as I was doing this, I was very cautious and kept
+a bit of a distance from the phone. Who knows, it might just blast off!&lt;/p&gt;
+&lt;p&gt;But luckily and to my happiness, I saw this blinking sign:&lt;/p&gt;
+&lt;img src=&quot;/images/corby-charging.png&quot; alt=&quot;Charging: My phone showing signs of life&quot; width=&quot;400&quot;&gt;
+&lt;p&gt;This is when I knew, &amp;quot;Today&apos;s going to be great&amp;quot;.&lt;/p&gt;
+&lt;p&gt;I then waited for it to fully charge which, according to the phone, it did in
+about 5 minutes. A bit weird for a phone to charge in 5 minutes but who cares!
+I then tried pressing the lower right button to turn the thing on.&lt;/p&gt;
+&lt;p&gt;I tried hard.&lt;/p&gt;
+&lt;p&gt;I pressed hard. My face went red, my thumb almost bent 90 degrees outward.&lt;/p&gt;
+&lt;p&gt;But the phone did not respond.&lt;/p&gt;
+&lt;p&gt;I was sad, but boy, I am not giving up. I &lt;em&gt;am&lt;/em&gt; going to turn this thing on.
+I&apos;ll peel off its cover and press inside the power switch circuit, but I am
+getting this thing &lt;em&gt;turned on&lt;/em&gt;!&lt;/p&gt;
+&lt;p&gt;Before taking any harsh measures, I turned to ChatGPT and detailed my
+situation. It provided me with a bunch of compelling reasons as to why the
+button might not be working and it also gave me a bunch of options to try.
+One of them was to try pressing at various regions of the button like the
+upper edge, lower edge, left, right, etc.&lt;/p&gt;
+&lt;p&gt;My heart leaped with joy when it finally worked by pressing at the lower edge.
+And I could see this:&lt;/p&gt;
+&lt;img src=&quot;/images/corby-boot.gif&quot; alt=&quot;Corby booting up&quot; width=&quot;400&quot;&gt;
+&lt;p&gt;And finally this home screen:&lt;/p&gt;
+&lt;img src=&quot;/images/corby-home.png&quot; alt=&quot;Home screen&quot; width=&quot;400&quot;&gt;
+&lt;p&gt;The touch was a bit unreliable, but it worked alright. See above, it even has
+the memo I had kept there. As I looked more into it, the camera was working,
+there were some antique pictures, music that I used to listen to. I was so
+nostalgic and happy.&lt;/p&gt;
+&lt;p&gt;Now I had to use my other SIM on this phone.&lt;/p&gt;
+&lt;p&gt;I pulled the battery out to expose the SIM slot. I inserted the SIM and turned
+it on. It was again very hard but it turned on after some attempts.&lt;/p&gt;
+&lt;p&gt;The next natural move was to try calling my phone number. I opened the keypad
+but there was a problem. The touch didn&apos;t work for the strip that contained
+the numbers 7, 8, 9. Now am I not in a pickle?&lt;/p&gt;
+&lt;p&gt;As you know, I was extremely determined to get this phone to work, no matter
+what. Again, I didn&apos;t want to dissect it yet. I had a thought, maybe we can
+use Bluetooth to somehow get the numbers to dial? This is going to be fun!&lt;/p&gt;
+&lt;p&gt;So I asked ChatGPT if my idea made any sense and it hinted at a bunch of
+possibilities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How do I get to dial any number I want from a phone whose keypad is
+broken, without even touching the phone itself?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;When the keypad did not work, I immediately wondered if there was some way I
+could remotely control the phone. Wi-Fi was off the table. No NFC of course.
+And the option to enable PC connectivity was in the very region of the
+touchscreen that didn&apos;t work. What&apos;s common between the phone and all my
+modern devices is the good old Bluetooth.&lt;/p&gt;
+&lt;p&gt;I tried normal Bluetooth pairing between Corby Pop and my current Pixel phone.
+Success. Step 1 done.&lt;/p&gt;
+&lt;p&gt;There&apos;s actually something called a Hands-Free Profile (HFP) in Bluetooth which
+essentially defines how a hands-free device, like the one in cars, can
+communicate with a phone. And guess what, Corby Pop actually supported it.
+What&apos;s even more interesting is that some of these communications happen
+through simple text commands, called AT commands.&lt;/p&gt;
+&lt;p&gt;For example, if you want to call someone, you could send something like this:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;ATD98XXXXXXXX;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;That&apos;s it. That&apos;s essentially how you would get your phone to call any number.&lt;/p&gt;
+&lt;p&gt;Now of course you need some tools on a computer that let you send these texts
+to your phone. I have a MacBook which is not the best computer to do these
+low-level tinkerings on - many things are possible but Apple just lays out
+barriers. Fortunately, I had something else perfectly suited for this.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;A Raspberry Pi&lt;/strong&gt;. It&apos;s a tiny computer that fits in the palm of your hand,
+but powerful enough to do a lot of things. A lot of things!&lt;/p&gt;
+&lt;p&gt;Now with the help of ChatGPT and a bunch of hacky-nerdy banging of keyboard on
+my laptop, I was able to pair my Raspberry Pi with Corby Pop. On doing so, I
+got what&apos;s called a MAC address - an identifier for the Bluetooth interface of
+the phone - which looked something like this:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;XX:XX:XX:XX:XX:XX
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Then I asked for the services supported by that old Bluetooth. As expected,
+HFP was one of them.&lt;/p&gt;
+&lt;p&gt;I did spend some time tinkering with HFP but at some point I felt like this
+was getting unnecessarily complicated for what I wanted to achieve. I just
+wanted to make a damn phone call!&lt;/p&gt;
+&lt;p&gt;Fortunately, there was another service that this little guy supported,
+called Dial-up Networking (DUN). Back in those days, you could actually use
+your phone as a modem to connect your computer to the Internet.&lt;/p&gt;
+&lt;p&gt;This too used AT commands, except I could now talk directly to the modem
+without having to go through all the hands-free shenanigans.&lt;/p&gt;
+&lt;p&gt;Both HFP and DUN use something called RFCOMM under the hood, which essentially
+lets two devices communicate over Bluetooth as if they were connected with a
+physical serial cable.&lt;/p&gt;
+&lt;p&gt;So I decided to give DUN a shot.&lt;/p&gt;
+&lt;p&gt;Now it was time to try and say hello from Raspberry Pi to the phone. In a text
+interface provided by a tool called &lt;code&gt;picocom&lt;/code&gt;, I entered:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;AT
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Which is a way of saying &amp;quot;hello&amp;quot; to the phone. And I got back:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;OK
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Which, as you might have guessed correctly, is a way to say &amp;quot;hi&amp;quot; back!&lt;/p&gt;
+&lt;p&gt;Then I did a bunch of other interrogations that basically ask &amp;quot;who are you?&amp;quot;,
+&amp;quot;what&apos;s your model?&amp;quot;, &amp;quot;how&apos;s your network?&amp;quot;, &amp;quot;how&apos;s your battery?&amp;quot;, &amp;quot;what
+else can you do?&amp;quot;, etc., which looked like:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;ATI
+AT+CGMM
+AT+CSQ
+AT+CBC
+AT+CLAC
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Not all had to have an affirmative answer because what I wanted was there:
+making a phone call.&lt;/p&gt;
+&lt;p&gt;Finally, it was time.&lt;/p&gt;
+&lt;p&gt;I entered my current phone number:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;ATD98XXXXXXXX;
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;And pressed Enter.&lt;/p&gt;
+&lt;p&gt;I could see the &amp;quot;Calling Bibek&amp;quot; screen on that old boy, which was lying
+5 meters away from me.&lt;/p&gt;
+&lt;p&gt;And there it was. My other phone was ringing.&lt;/p&gt;
+&lt;p&gt;A phone that I had almost forgotten existed, with a dysfunctional power button
+and a partially working touchscreen, was making a phone call on my command
+from another computer.&lt;/p&gt;
+&lt;p&gt;I could see the &amp;quot;Calling Bibek&amp;quot; screen on that old boy, which was lying
+5 meters away from me.&lt;/p&gt;
+&lt;p&gt;And there it was. My other phone was ringing.&lt;/p&gt;
+&lt;p&gt;A phone that I had almost forgotten existed, with a dysfunctional power button
+and a partially working touchscreen, was making a phone call on my command
+from another computer.&lt;/p&gt;
+&lt;p&gt;I wonder how many other things lying around in my house have capabilities
+that I have absolutely no idea about.&lt;/p&gt;
+&lt;p&gt;Anyways, if you remember, I had started all this because I wanted to take a
+break from my laptop, the Internet and AI agents.&lt;/p&gt;
+&lt;p&gt;Well.&lt;/p&gt;
+&lt;p&gt;My room is still a mess.&lt;/p&gt;
+&lt;p&gt;Lots of flying kisses to AI.&lt;/p&gt;
+&lt;p&gt;~ &lt;em&gt;[Bhaisepati - 25th December]&lt;/em&gt;&lt;/p&gt;
+</content>
+  </entry>
   <entry>
     <title>Do I really need to skydive if I am a hiking person?</title>
     <link rel="alternate" type="text/html" href="https://bewakes.com/posts/do-i-need-to-skydive.html"/>
@@ -541,9 +711,9 @@ $$&lt;/p&gt;
 a - b(2a) = a(1 - 2b) \in S
 $$&lt;/p&gt;
 &lt;p&gt;We see that $S$ is non-empty either way.&lt;/p&gt;
-&lt;p&gt;Let&apos;s recall the &lt;strong&gt;Well ordering principle&lt;/strong&gt; which states:
+&lt;p&gt;Let&apos;s recall the &lt;strong&gt;Well ordering principle&lt;/strong&gt; which states:&lt;br /&gt;
 &lt;em&gt;Every non-empty set of natural numbers contains a minimum element, that is, it is well ordered.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;Following the principle, $S$ must have a minimum element, say $r$.
+&lt;p&gt;Following the principle, $S$ must have a minimum element, say $r$.&lt;br /&gt;
 Let,&lt;/p&gt;
 &lt;p&gt;$$
 r = a - bq \Rightarrow a = bq + r,\quad r \geq 0
@@ -589,8 +759,8 @@ $$&lt;/p&gt;
     <category term="math"/>
     <summary>Two numbers are relatively prime if they have no common divisors except 1. It also means that the numbers have no prime factor in common.</summary>
     <content type="html">&lt;p&gt;Two numbers are relatively prime if they have no common divisors except 1. It also means that the numbers have no prime factor in common.&lt;/p&gt;
-&lt;p&gt;The probability that a number is divisible by 2 is $1/2$.
-The probability that two numbers are both divisible by 2 is $(\frac{1}{2})^2 = \frac{1}{4} = \frac{1}{2^2}$.
+&lt;p&gt;The probability that a number is divisible by 2 is $1/2$.&lt;br /&gt;
+The probability that two numbers are both divisible by 2 is $(\frac{1}{2})^2 = \frac{1}{4} = \frac{1}{2^2}$.&lt;br /&gt;
 And thus, probability that neither of the two numbers are divisible by 2 is:&lt;/p&gt;
 &lt;p&gt;$$
 \left(1 - \frac{1}{2^2} \right)
@@ -1178,7 +1348,7 @@ NOTE: I am a great fan of LinkinPark.&lt;/p&gt;
 &lt;h3 id=&quot;some-more&quot;&gt;Some more..&lt;a class=&quot;heading-anchor&quot; href=&quot;#some-more&quot; aria-label=&quot;Link to this section&quot;&gt;#&lt;/a&gt;&lt;/h3&gt;
 &lt;h4&gt;Static and dynamic linking&lt;/h4&gt;
 &lt;p&gt;I won&apos;t dwell into details about static and dynamic linking. In static linking, the library object file is merged with our object file into a single executable. The executable is fast and it does not require the presence of the library on the system where it is run. But the executable size is large. And also, if there are different programs using the library, same copy of library object is merged into all of the programs, which is quite redundant. The .a files in linux/unix and .lib files in windows are static libraries.&lt;/p&gt;
-&lt;p&gt;In dynamic linking, library object file is not merged with our object file. Instead, it is directly loaded into memory together with our object file and library function definition is referenced within the memory. This allows multiple programs to share the library and also keeps our executable file size smaller and upgrading of code easier. However, the library needs to be present wherever our executable file is moved. Dynamic linking is slower than static linking. Also, it can cause compatibility issues if versions do not match. The .so files in linux/unix and .dll in windows are dynamic libraries.&lt;/p&gt;
+&lt;p&gt;In dynamic linking, library object file is not merged with our object file. Instead, it is directly loaded into memory together with our object file and library function definition is referenced within the memory. This allows multiple programs to share the library and also keeps our executable file size smaller and upgrading of code easier. However, the library needs to be present wherever our executable file is moved. Dynamic linking is slower than static linking. Also, it can cause compatibility issues if versions do not match. The .so files in linux/unix and .dll in windows are dynamic libraries. &lt;/p&gt;
 </content>
   </entry>
   <entry>
@@ -1240,7 +1410,7 @@ prime products.&lt;/p&gt;
 &lt;p&gt;This used to go on in my mind, &amp;quot;I don&apos;t &apos;code&apos;. I just try to write programs to sort elements in array or something very trivial. I don&apos;t think what I do is called &apos;coding&apos;. It&apos;s just sorting elements.&amp;quot;&lt;/p&gt;
 &lt;p&gt;Even though many things went on in my mind out of my curiosity and the peculiarity of the word &apos;coding&apos;, I again used to smile and say, &amp;quot;That&apos;s cool yaar. I think I&apos;ll do the same.&amp;quot;&lt;/p&gt;
 &lt;p&gt;Four years have passed since those moments. It feels good remembering them and that always puts smile on my face.&lt;/p&gt;
-&lt;p&gt;And the important thing is that now I think I know what those terms meant then.&lt;/p&gt;
+&lt;p&gt;And the important thing is that now I think I know what those terms meant then. &lt;/p&gt;
 </content>
   </entry>
   <entry>
@@ -1649,7 +1819,7 @@ as there will be warmth
 &lt;br/&gt;
 for i will be standing,
 &lt;br/&gt;
-closest to the sun...
+closest to the sun... 
 &lt;br/&gt;</content>
   </entry>
 </feed>

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Making calls on a 16-year-old Samsung with a Raspberry Pi — bewakes</title>
+  <meta name="description" content="Yesterday, after my eyes started burning due to continuously looking at my laptop screen, I decided I&#x27;d take a break. A break from the Internet, from my laptop and from AI agents.…" />
+  <meta name="author" content="bewakes" />
+  <link rel="canonical" href="https://bewakes.com/posts/reviving-16-year-old-corby-pop.html" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="alternate" type="application/atom+xml" title="bewakes" href="/feed.xml" />
+
+  <meta property="og:site_name" content="bewakes" />
+  <meta property="og:title" content="Making calls on a 16-year-old Samsung with a Raspberry Pi" />
+  <meta property="og:description" content="Yesterday, after my eyes started burning due to continuously looking at my laptop screen, I decided I&#x27;d take a break. A break from the Internet, from my laptop and from AI agents.…" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://bewakes.com/posts/reviving-16-year-old-corby-pop.html" />
+  <meta property="article:published_time" content="2026-12-25T00:00:00Z" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Making calls on a 16-year-old Samsung with a Raspberry Pi" />
+  <meta name="twitter:description" content="Yesterday, after my eyes started burning due to continuously looking at my laptop screen, I decided I&#x27;d take a break. A break from the Internet, from my laptop and from AI agents.…" />
+
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+
+  <script>
+    MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-title" href="/">bewakes</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/about.html">about</a>
+        <a href="/now.html">now</a>
+        <a href="/archive.html">archive</a>
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container site-main" tabindex="-1">
+    <div class="markdown-content post">
+  <header class="post-header">
+    <h1 class="title">Making calls on a 16-year-old Samsung with a Raspberry Pi</h1>
+    <div class="post-meta">
+      <time datetime="2026-12-25">Dec 25, 2026</time>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span class="reading-time">8 min read</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <ul class="post-tags">
+        <li><a href="/tags/tinker.html">tinker</a></li>
+        <li><a href="/tags/AI.html">AI</a></li>
+        <li><a href="/tags/learning.html">learning</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <article class="article-body">
+    <p>Yesterday, after my eyes started burning due to continuously looking at my
+laptop screen, I decided I'd take a break. A break from the Internet, from my
+laptop and from AI agents. Deciding to take a break is not the hardest part,
+it is figuring out what to do next. I could read a book but my eyes were already
+strained, I could meditate but I have no such patience, I could just take a
+nap but I had just gotten up like 4 hours ago.</p>
+<p>Instead, I decided to clean up my room which was hands down the best small
+decision that I had taken in a long time.</p>
+<p>As I was cleaning up the nooks and corners of my room, I came across a charger
+that looked like this:</p>
+<img src="/images/corby-charger.jpg" alt="Samsung Corby Pop Charger" width="400">
+<p>I hadn't seen such a thing in a long time but I know this charger! It is the
+charger of my old phone which I used to carry around from 2010 to 2015. Anyway,
+what would I do with that charger? I don't even remember the last time I saw
+a phone with a charging port like that. I remembered the cute little phone and
+kind of missed it badly at that moment.</p>
+<p>Deep inside, I had a feeling that the phone had to be somewhere in the house. I
+started my search, opening up every storage box and container. This clearly
+defeated the purpose of what I had started with - cleaning up my room - but I
+couldn't care less. I am finding that phone, even if my room turns into a dump
+site. I can clean it up later, or not!</p>
+<p>So after about 20 minutes of intense search and messing up my flat further, I
+finally found the phone I was looking for:</p>
+<img src="/images/found-phone.jpg" alt="A 16 year old Samsung Corby Pop" width="400">
+<p>Look how small and beautiful it is. Last time I used it, I remember it was
+functional, although the bottom right key didn't reliably work. I used to have a
+hard time hanging up phone calls and at times, when the other person did not
+hang up, I had to pull the battery out to end the call. But the rest, it
+worked like a charm.</p>
+<p>I wondered if it would still work. I opened the back and the battery looked
+fine - or at least it hadn't swollen up. So I plugged in the charger and turned
+on the electrical switch and as I was doing this, I was very cautious and kept
+a bit of a distance from the phone. Who knows, it might just blast off!</p>
+<p>But luckily and to my happiness, I saw this blinking sign:</p>
+<img src="/images/corby-charging.png" alt="Charging: My phone showing signs of life" width="400">
+<p>This is when I knew, &quot;Today's going to be great&quot;.</p>
+<p>I then waited for it to fully charge which, according to the phone, it did in
+about 5 minutes. A bit weird for a phone to charge in 5 minutes but who cares!
+I then tried pressing the lower right button to turn the thing on.</p>
+<p>I tried hard.</p>
+<p>I pressed hard. My face went red, my thumb almost bent 90 degrees outward.</p>
+<p>But the phone did not respond.</p>
+<p>I was sad, but boy, I am not giving up. I <em>am</em> going to turn this thing on.
+I'll peel off its cover and press inside the power switch circuit, but I am
+getting this thing <em>turned on</em>!</p>
+<p>Before taking any harsh measures, I turned to ChatGPT and detailed my
+situation. It provided me with a bunch of compelling reasons as to why the
+button might not be working and it also gave me a bunch of options to try.
+One of them was to try pressing at various regions of the button like the
+upper edge, lower edge, left, right, etc.</p>
+<p>My heart leaped with joy when it finally worked by pressing at the lower edge.
+And I could see this:</p>
+<img src="/images/corby-boot.gif" alt="Corby booting up" width="400">
+<p>And finally this home screen:</p>
+<img src="/images/corby-home.png" alt="Home screen" width="400">
+<p>The touch was a bit unreliable, but it worked alright. See above, it even has
+the memo I had kept there. As I looked more into it, the camera was working,
+there were some antique pictures, music that I used to listen to. I was so
+nostalgic and happy.</p>
+<p>Now I had to use my other SIM on this phone.</p>
+<p>I pulled the battery out to expose the SIM slot. I inserted the SIM and turned
+it on. It was again very hard but it turned on after some attempts.</p>
+<p>The next natural move was to try calling my phone number. I opened the keypad
+but there was a problem. The touch didn't work for the strip that contained
+the numbers 7, 8, 9. Now am I not in a pickle?</p>
+<p>As you know, I was extremely determined to get this phone to work, no matter
+what. Again, I didn't want to dissect it yet. I had a thought, maybe we can
+use Bluetooth to somehow get the numbers to dial? This is going to be fun!</p>
+<p>So I asked ChatGPT if my idea made any sense and it hinted at a bunch of
+possibilities.</p>
+<p><strong>How do I get to dial any number I want from a phone whose keypad is
+broken, without even touching the phone itself?</strong></p>
+<p>When the keypad did not work, I immediately wondered if there was some way I
+could remotely control the phone. Wi-Fi was off the table. No NFC of course.
+And the option to enable PC connectivity was in the very region of the
+touchscreen that didn't work. What's common between the phone and all my
+modern devices is the good old Bluetooth.</p>
+<p>I tried normal Bluetooth pairing between Corby Pop and my current Pixel phone.
+Success. Step 1 done.</p>
+<p>There's actually something called a Hands-Free Profile (HFP) in Bluetooth which
+essentially defines how a hands-free device, like the one in cars, can
+communicate with a phone. And guess what, Corby Pop actually supported it.
+What's even more interesting is that some of these communications happen
+through simple text commands, called AT commands.</p>
+<p>For example, if you want to call someone, you could send something like this:</p>
+<pre><code>ATD98XXXXXXXX;
+</code></pre>
+<p>That's it. That's essentially how you would get your phone to call any number.</p>
+<p>Now of course you need some tools on a computer that let you send these texts
+to your phone. I have a MacBook which is not the best computer to do these
+low-level tinkerings on - many things are possible but Apple just lays out
+barriers. Fortunately, I had something else perfectly suited for this.</p>
+<p><strong>A Raspberry Pi</strong>. It's a tiny computer that fits in the palm of your hand,
+but powerful enough to do a lot of things. A lot of things!</p>
+<p>Now with the help of ChatGPT and a bunch of hacky-nerdy banging of keyboard on
+my laptop, I was able to pair my Raspberry Pi with Corby Pop. On doing so, I
+got what's called a MAC address - an identifier for the Bluetooth interface of
+the phone - which looked something like this:</p>
+<pre><code>XX:XX:XX:XX:XX:XX
+</code></pre>
+<p>Then I asked for the services supported by that old Bluetooth. As expected,
+HFP was one of them.</p>
+<p>I did spend some time tinkering with HFP but at some point I felt like this
+was getting unnecessarily complicated for what I wanted to achieve. I just
+wanted to make a damn phone call!</p>
+<p>Fortunately, there was another service that this little guy supported,
+called Dial-up Networking (DUN). Back in those days, you could actually use
+your phone as a modem to connect your computer to the Internet.</p>
+<p>This too used AT commands, except I could now talk directly to the modem
+without having to go through all the hands-free shenanigans.</p>
+<p>Both HFP and DUN use something called RFCOMM under the hood, which essentially
+lets two devices communicate over Bluetooth as if they were connected with a
+physical serial cable.</p>
+<p>So I decided to give DUN a shot.</p>
+<p>Now it was time to try and say hello from Raspberry Pi to the phone. In a text
+interface provided by a tool called <code>picocom</code>, I entered:</p>
+<pre><code>AT
+</code></pre>
+<p>Which is a way of saying &quot;hello&quot; to the phone. And I got back:</p>
+<pre><code>OK
+</code></pre>
+<p>Which, as you might have guessed correctly, is a way to say &quot;hi&quot; back!</p>
+<p>Then I did a bunch of other interrogations that basically ask &quot;who are you?&quot;,
+&quot;what's your model?&quot;, &quot;how's your network?&quot;, &quot;how's your battery?&quot;, &quot;what
+else can you do?&quot;, etc., which looked like:</p>
+<pre><code>ATI
+AT+CGMM
+AT+CSQ
+AT+CBC
+AT+CLAC
+</code></pre>
+<p>Not all had to have an affirmative answer because what I wanted was there:
+making a phone call.</p>
+<p>Finally, it was time.</p>
+<p>I entered my current phone number:</p>
+<pre><code>ATD98XXXXXXXX;
+</code></pre>
+<p>And pressed Enter.</p>
+<p>I could see the &quot;Calling Bibek&quot; screen on that old boy, which was lying
+5 meters away from me.</p>
+<p>And there it was. My other phone was ringing.</p>
+<p>A phone that I had almost forgotten existed, with a dysfunctional power button
+and a partially working touchscreen, was making a phone call on my command
+from another computer.</p>
+<p>I could see the &quot;Calling Bibek&quot; screen on that old boy, which was lying
+5 meters away from me.</p>
+<p>And there it was. My other phone was ringing.</p>
+<p>A phone that I had almost forgotten existed, with a dysfunctional power button
+and a partially working touchscreen, was making a phone call on my command
+from another computer.</p>
+<p>I wonder how many other things lying around in my house have capabilities
+that I have absolutely no idea about.</p>
+<p>Anyways, if you remember, I had started all this because I wanted to take a
+break from my laptop, the Internet and AI agents.</p>
+<p>Well.</p>
+<p>My room is still a mess.</p>
+<p>Lots of flying kisses to AI.</p>
+<p>~ <em>[Bhaisepati - 25th December]</em></p>
+
+  </article>
+
+  <nav class="post-nav" aria-label="Post navigation">
+    <a class="post-nav-link post-nav-older" href="/posts/do-i-need-to-skydive.html">
+      <span class="post-nav-label">← Older</span>
+      <span class="post-nav-title">Do I really need to skydive if I am a hiking person?</span>
+    </a>
+  </nav>
+</div>
+
+
+    <section class="comments" aria-labelledby="comments-title">
+      <h2 id="comments-title" class="comments-title">Comments</h2>
+      <div id="waline" class="waline"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2017 - 2026 bewakes.</span>
+      <a href="/feed.xml">RSS</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.getElementById('themeToggle');
+      var prismThemes = {
+        light: 'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css',
+        dark: 'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css'
+      };
+
+      function isDark() {
+        return root.classList.contains('dark');
+      }
+
+      function updatePrismTheme() {
+        var link = document.getElementById('prism-theme');
+        if (link) {
+          link.href = isDark() ? prismThemes.dark : prismThemes.light;
+        }
+      }
+
+      function syncToggle() {
+        var dark = isDark();
+        toggle.setAttribute('aria-pressed', String(dark));
+        toggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+        updatePrismTheme();
+      }
+
+      toggle.addEventListener('click', function () {
+        var dark = !isDark();
+        root.classList.toggle('dark', dark);
+        localStorage.setItem('theme', dark ? 'dark' : 'light');
+        syncToggle();
+      });
+
+      syncToggle();
+
+      // Comments are only loaded on post pages when a Waline server is configured.
+      var walineContainer = document.getElementById('waline');
+      var walineServerURL = 'https://bewakes-comments.vercel.app';
+      if (walineContainer && walineServerURL) {
+        var walineCss = document.createElement('link');
+        walineCss.rel = 'stylesheet';
+        walineCss.href = 'https://unpkg.com/@waline/client@v3/dist/waline.css';
+        document.head.appendChild(walineCss);
+
+        import('https://unpkg.com/@waline/client@v3/dist/waline.js').then(function (waline) {
+          waline.init({
+            el: '#waline',
+            serverURL: walineServerURL,
+            lang: 'en',
+            locale: {
+              nick: 'Name',
+              nickError: 'Please enter your name.'
+            },
+            dark: 'html.dark',
+            login: 'disable',
+            meta: ['nick'],
+            requiredMeta: ['nick'],
+            commentSorting: 'oldest',
+            pageSize: 20,
+            emoji: false,
+            search: false,
+            imageUploader: false,
+            texRenderer: false,
+            noRss: true
+          });
+        });
+      }
+
+      // Prism is only needed on pages with code blocks.
+      if (document.querySelector('pre code')) {
+        var prismLink = document.createElement('link');
+        prismLink.rel = 'stylesheet';
+        prismLink.id = 'prism-theme';
+        prismLink.href = isDark() ? prismThemes.dark : prismThemes.light;
+        document.head.appendChild(prismLink);
+
+        var coreScript = document.createElement('script');
+        coreScript.src = 'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js';
+        coreScript.onload = function () {
+          var autoloaderScript = document.createElement('script');
+          autoloaderScript.src = 'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js';
+          autoloaderScript.onload = function () {
+            Prism.plugins.autoloader.languages_path = 'https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/';
+            Prism.highlightAll();
+          };
+          document.body.appendChild(autoloaderScript);
+        };
+        document.body.appendChild(coreScript);
+      }
+
+      // MathJax is only needed on pages that actually contain math.
+      var content = document.querySelector('.markdown-content');
+      if (content && /\$|\\\(|\\\[/.test(content.textContent)) {
+        var mathJaxScript = document.createElement('script');
+        mathJaxScript.id = 'MathJax-script';
+        mathJaxScript.async = true;
+        mathJaxScript.src = 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js';
+        document.head.appendChild(mathJaxScript);
+      }
+    })();
+  </script>
+</body>
+</html>
